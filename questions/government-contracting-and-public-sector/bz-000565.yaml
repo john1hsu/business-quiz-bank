@@ -1,0 +1,19 @@
+id: bz-000565
+area: government-contracting-and-public-sector
+kind: origin
+topic: 'Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending'
+topic_type: Organization
+true_statement: Congress created GAO as the General Accounting Office in the Budget and Accounting Act of 1921, and renamed it the Government Accountability Office in 2004.
+false_statement: Congress created GAO as the General Accounting Office in the Budget and Accounting Act of 1921, and renamed it the Government Accountability Office in 1974.
+explanation: The 2004 rename reflected that performance audits, not voucher checking, had become most of its work. 1974 is when Congress widened its evaluation and budget roles, which started that shift.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/government-accountability-office.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c5b063c1ae37cf979c21b94986ae2d17cc32d3b1
+concepts:
+- kt:government-accountability-office
+- kt:budget-and-accounting-act-of-1921
+difficulty: 2
+created: '2026-11-23'
+status: active

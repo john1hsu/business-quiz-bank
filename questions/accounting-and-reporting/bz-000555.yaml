@@ -1,0 +1,18 @@
+id: bz-000555
+area: accounting-and-reporting
+kind: evidence
+topic: 'Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation'
+topic_type: Practice
+true_statement: Basil Yamey challenged the Sombart and Weber view of double entry as a foundation of capitalism, holding that Renaissance capitalism did not depend on it.
+false_statement: Basil Yamey championed the Sombart and Weber view of double entry as a foundation of capitalism, holding that Renaissance capitalism depended on it.
+explanation: 'Yamey saw double entry as useful but not essential. Later comparative work on Chinese bookkeeping supports him: looser forms of duality served Chinese commerce before about 1850 without holding markets back.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/double-entry-bookkeeping.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 36fa768680f11e6a8c1d21c2938547b234205c1d
+concepts:
+- kt:double-entry-bookkeeping
+difficulty: 3
+created: '2026-11-23'
+status: active

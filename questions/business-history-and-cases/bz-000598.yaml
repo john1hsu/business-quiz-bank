@@ -1,0 +1,20 @@
+id: bz-000598
+area: business-history-and-cases
+kind: origin
+topic: 'Apple Inc.: From Personal Computers to a Platform Ecosystem'
+topic_type: Company
+true_statement: Apple was founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne, working out of the Jobs family garage.
+false_statement: Apple was founded on 1 April 1980 by Steve Jobs, Steve Wozniak and Ronald Wayne, working out of the Jobs family garage.
+explanation: Apple was founded in 1976, incorporated in January 1977 and released the Apple II that April. 1980 is the year of its initial public offering, the largest since Ford's in 1956.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/apple-inc.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: aa75176f32a209f8ad297da54a418a5389e8b01b
+concepts:
+- kt:apple-inc
+- kt:steve-jobs
+- kt:steve-wozniak
+difficulty: 1
+created: '2026-11-23'
+status: active

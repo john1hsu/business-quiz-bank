@@ -1,0 +1,18 @@
+id: bz-000587
+area: leadership-and-management
+kind: mechanism
+topic: Max Weber
+topic_type: Person
+true_statement: Weber's Protestant Ethic argued that Calvinist anxiety about predestination was channeled into methodical work as a calling, which became the spirit of capitalism.
+false_statement: Weber's Protestant Ethic argued that Catholic anxiety about predestination was channeled into methodical work as a calling, which became the spirit of capitalism.
+explanation: 'Predestination is the Calvinist doctrine at the heart of the thesis: uncertain of salvation, believers practised a disciplined worldly asceticism. Weber warned the resulting rational economic order could harden into an iron cage.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/max-weber.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 563aa697c7bbcfb875998c1bce6db941dd204036
+concepts:
+- kt:max-weber
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000564
+area: corporate-finance
+kind: evidence
+topic: 'Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices'
+topic_type: Field
+true_statement: Terrance Odean's study of 10,000 brokerage accounts found investors realized gains far more readily than losses, a habit that lowered their after-tax returns.
+false_statement: Terrance Odean's study of 10,000 brokerage accounts found investors realized losses far more readily than gains, a habit that lowered their after-tax returns.
+explanation: This is the disposition effect. Holding losers forgoes the tax benefit of booking losses, and later returns did not justify the pattern, so the bias has a measurable cost. Rebalancing or trading costs did not explain it.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/behavioral-finance.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: a1946aac12eb46b1a42fbebf0e754fc9896386a3
+concepts:
+- kt:behavioral-finance
+- kt:disposition-effect
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000624
+area: business-ethics-and-governance
+kind: evidence
+topic: Whistleblowing and Whistleblower Protection
+topic_type: Practice
+true_statement: Dyck, Morse and Zingales found that employees uncovered about 19% of frauds at large U.S. companies, more than auditors or the SEC did.
+false_statement: Dyck, Morse and Zingales found that auditors uncovered about 19% of frauds at large U.S. companies, more than employees or the SEC did.
+explanation: Auditors caught about 14% and the SEC 6%, and no single actor caught more than a fifth. Seeing that rewards raised detection in government fraud, the authors urged extending them to corporate fraud.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/whistleblowing.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 9a08e47801c2e7f5efc3ee9a852963d04c476498
+concepts:
+- kt:whistleblowing
+- kt:accounting-fraud
+difficulty: 3
+created: '2026-11-23'
+status: active

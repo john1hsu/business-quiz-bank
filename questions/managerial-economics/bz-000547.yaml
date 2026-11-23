@@ -1,0 +1,20 @@
+id: bz-000547
+area: managerial-economics
+kind: mechanism
+topic: 'Cost Structure: Fixed Versus Variable Costs and Operating Leverage'
+topic_type: Concept
+true_statement: The degree of operating leverage is contribution margin divided by net operating income; multiplied by a percentage change in sales, it predicts the percentage change in operating income.
+false_statement: The degree of operating leverage is net operating income divided by contribution margin; multiplied by a percentage change in sales, it predicts the percentage change in operating income.
+explanation: Contribution margin is always at least as large as operating income, because fixed costs sit between them, so DOL is 1 or more and magnifies sales swings. The inverted ratio would shrink them instead.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/cost-structure.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fac98c641abe3a8013f926be75e1c0bf39e1aaee
+concepts:
+- kt:cost-structure
+- kt:degree-of-operating-leverage
+- kt:operating-leverage
+difficulty: 2
+created: '2026-11-23'
+status: active

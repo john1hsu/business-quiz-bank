@@ -1,0 +1,19 @@
+id: bz-000579
+area: organizational-behavior
+kind: definition
+topic: 'Organizational Behavior: How Individuals and Groups Act Within Organizations'
+topic_type: Field
+true_statement: Micro organizational behavior covers individuals and groups, while macro organizational behavior covers organization-wide design and relations with the environment.
+false_statement: Macro organizational behavior covers individuals and groups, while micro organizational behavior covers organization-wide design and relations with the environment.
+explanation: The split mirrors OB's levels of analysis. The OpenStax text argues the two must be integrated, because structural choices at the macro level shape individual outcomes such as motivation.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/organizational-behavior.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 1a456d7ba4a88f0c8c869552d1fb0e20c4e458fa
+concepts:
+- kt:organizational-behavior
+- kt:organization-theory
+difficulty: 1
+created: '2026-11-23'
+status: active

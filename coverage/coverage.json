@@ -1,69 +1,69 @@
 {
  "totals": {
-  "active": 536
+  "active": 636
  },
  "areas": {
   "accounting-and-reporting": {
-   "active": 39
+   "active": 46
   },
   "business-ethics-and-governance": {
-   "active": 37
+   "active": 46
   },
   "business-history-and-cases": {
-   "active": 39
+   "active": 45
   },
   "business-models": {
-   "active": 39
+   "active": 45
   },
   "consulting-and-problem-solving": {
-   "active": 37
+   "active": 46
   },
   "corporate-finance": {
-   "active": 39
+   "active": 45
   },
   "government-contracting-and-public-sector": {
-   "active": 39
+   "active": 45
   },
   "innovation-and-entrepreneurship": {
-   "active": 39
+   "active": 45
   },
   "leadership-and-management": {
-   "active": 37
+   "active": 46
   },
   "managerial-economics": {
-   "active": 37
+   "active": 46
   },
   "marketing": {
-   "active": 39
+   "active": 45
   },
   "operations-and-supply-chain": {
-   "active": 39
+   "active": 45
   },
   "organizational-behavior": {
-   "active": 39
+   "active": 45
   },
   "strategy": {
-   "active": 37
+   "active": 46
   }
  },
  "kinds": {
   "application": {
-   "active": 63
+   "active": 72
   },
   "definition": {
-   "active": 49
+   "active": 62
   },
   "evidence": {
-   "active": 157
+   "active": 182
   },
   "figure": {
-   "active": 37
+   "active": 45
   },
   "mechanism": {
-   "active": 127
+   "active": 151
   },
   "origin": {
-   "active": 103
+   "active": 124
   }
  },
  "articles": {
@@ -76,6 +76,9 @@
   "articles/accounting-and-reporting/deferred-revenue.md": {
    "active": 3
   },
+  "articles/accounting-and-reporting/double-entry-bookkeeping.md": {
+   "active": 3
+  },
   "articles/accounting-and-reporting/dupont-analysis.md": {
    "active": 3
   },
@@ -84,6 +87,9 @@
   },
   "articles/accounting-and-reporting/fasb-conceptual-framework.md": {
    "active": 3
+  },
+  "articles/accounting-and-reporting/financial-statement-analysis.md": {
+   "active": 1
   },
   "articles/accounting-and-reporting/free-cash-flow.md": {
    "active": 3
@@ -103,6 +109,9 @@
   "articles/accounting-and-reporting/sarbanes-oxley-act.md": {
    "active": 3
   },
+  "articles/accounting-and-reporting/statement-of-cash-flows.md": {
+   "active": 3
+  },
   "articles/accounting-and-reporting/working-capital.md": {
    "active": 3
   },
@@ -114,6 +123,12 @@
   },
   "articles/business-ethics-and-governance/board-of-directors.md": {
    "active": 1
+  },
+  "articles/business-ethics-and-governance/business-ethics.md": {
+   "active": 3
+  },
+  "articles/business-ethics-and-governance/business-judgment-rule.md": {
+   "active": 3
   },
   "articles/business-ethics-and-governance/business-roundtable-statement-on-corporate-purpose.md": {
    "active": 3
@@ -145,6 +160,12 @@
   "articles/business-ethics-and-governance/stakeholder-theory.md": {
    "active": 3
   },
+  "articles/business-ethics-and-governance/whistleblowing.md": {
+   "active": 3
+  },
+  "articles/business-history-and-cases/apple-inc.md": {
+   "active": 3
+  },
   "articles/business-history-and-cases/apple-iphone-launch.md": {
    "active": 3
   },
@@ -158,6 +179,9 @@
    "active": 3
   },
   "articles/business-history-and-cases/general-motors.md": {
+   "active": 3
+  },
+  "articles/business-history-and-cases/hewlett-packard.md": {
    "active": 3
   },
   "articles/business-history-and-cases/ibm-turnaround.md": {
@@ -217,6 +241,12 @@
   "articles/business-models/saas-business-model.md": {
    "active": 3
   },
+  "articles/business-models/servitization.md": {
+   "active": 3
+  },
+  "articles/business-models/sharing-economy.md": {
+   "active": 3
+  },
   "articles/business-models/subscription-business-model.md": {
    "active": 3
   },
@@ -230,6 +260,9 @@
    "active": 3
   },
   "articles/consulting-and-problem-solving/eighty-twenty-rule.md": {
+   "active": 3
+  },
+  "articles/consulting-and-problem-solving/fault-tree-analysis.md": {
    "active": 3
   },
   "articles/consulting-and-problem-solving/five-whys.md": {
@@ -247,6 +280,9 @@
   "articles/consulting-and-problem-solving/kepner-tregoe-method.md": {
    "active": 3
   },
+  "articles/consulting-and-problem-solving/management-consulting.md": {
+   "active": 3
+  },
   "articles/consulting-and-problem-solving/mece-principle.md": {
    "active": 3
   },
@@ -259,6 +295,9 @@
   "articles/consulting-and-problem-solving/root-cause-analysis.md": {
    "active": 3
   },
+  "articles/consulting-and-problem-solving/stakeholder-analysis.md": {
+   "active": 3
+  },
   "articles/consulting-and-problem-solving/structured-problem-solving.md": {
    "active": 3
   },
@@ -268,7 +307,13 @@
   "articles/corporate-finance/asset-pricing.md": {
    "active": 3
   },
+  "articles/corporate-finance/behavioral-finance.md": {
+   "active": 3
+  },
   "articles/corporate-finance/capital-asset-pricing-model.md": {
+   "active": 3
+  },
+  "articles/corporate-finance/capital-budgeting.md": {
    "active": 3
   },
   "articles/corporate-finance/capital-structure.md": {
@@ -310,10 +355,16 @@
   "articles/government-contracting-and-public-sector/contracting-officer.md": {
    "active": 3
   },
+  "articles/government-contracting-and-public-sector/cybersecurity-maturity-model-certification.md": {
+   "active": 3
+  },
   "articles/government-contracting-and-public-sector/defense-federal-acquisition-regulation-supplement.md": {
    "active": 3
   },
   "articles/government-contracting-and-public-sector/federal-acquisition-regulation.md": {
+   "active": 3
+  },
+  "articles/government-contracting-and-public-sector/government-accountability-office.md": {
    "active": 3
   },
   "articles/government-contracting-and-public-sector/government-contract-types.md": {
@@ -376,7 +427,13 @@
   "articles/innovation-and-entrepreneurship/organizational-ambidexterity.md": {
    "active": 3
   },
+  "articles/innovation-and-entrepreneurship/product-market-fit.md": {
+   "active": 3
+  },
   "articles/innovation-and-entrepreneurship/technology-adoption-life-cycle.md": {
+   "active": 3
+  },
+  "articles/innovation-and-entrepreneurship/venture-capital.md": {
    "active": 3
   },
   "articles/leadership-and-management/balanced-scorecard.md": {
@@ -394,10 +451,16 @@
   "articles/leadership-and-management/leadership.md": {
    "active": 3
   },
+  "articles/leadership-and-management/lyndall-urwick.md": {
+   "active": 3
+  },
   "articles/leadership-and-management/management-by-objectives.md": {
    "active": 3
   },
   "articles/leadership-and-management/management-theory.md": {
+   "active": 3
+  },
+  "articles/leadership-and-management/max-weber.md": {
    "active": 3
   },
   "articles/leadership-and-management/okrs.md": {
@@ -418,6 +481,9 @@
   "articles/leadership-and-management/strategy-execution.md": {
    "active": 3
   },
+  "articles/leadership-and-management/transformational-leadership.md": {
+   "active": 3
+  },
   "articles/managerial-economics/adverse-selection.md": {
    "active": 3
   },
@@ -433,7 +499,13 @@
   "articles/managerial-economics/bengt-holmstrom.md": {
    "active": 3
   },
+  "articles/managerial-economics/computer-industry.md": {
+   "active": 3
+  },
   "articles/managerial-economics/contract-theory.md": {
+   "active": 3
+  },
+  "articles/managerial-economics/cost-structure.md": {
    "active": 3
   },
   "articles/managerial-economics/economies-of-scale.md": {
@@ -443,6 +515,9 @@
    "active": 3
   },
   "articles/managerial-economics/information-asymmetry.md": {
+   "active": 3
+  },
+  "articles/managerial-economics/microeconomics.md": {
    "active": 3
   },
   "articles/managerial-economics/moral-hazard.md": {
@@ -472,10 +547,16 @@
   "articles/marketing/customer-lifetime-value.md": {
    "active": 3
   },
+  "articles/marketing/customer-relationship-management.md": {
+   "active": 3
+  },
   "articles/marketing/customer-satisfaction.md": {
    "active": 3
   },
   "articles/marketing/gaps-model-of-service-quality.md": {
+   "active": 3
+  },
+  "articles/marketing/marketing-metrics.md": {
    "active": 3
   },
   "articles/marketing/marketing-mix.md": {
@@ -526,6 +607,12 @@
   "articles/operations-and-supply-chain/material-requirements-planning.md": {
    "active": 3
   },
+  "articles/operations-and-supply-chain/operations-management.md": {
+   "active": 3
+  },
+  "articles/operations-and-supply-chain/supply-chain-management.md": {
+   "active": 3
+  },
   "articles/operations-and-supply-chain/taiichi-ohno.md": {
    "active": 3
   },
@@ -539,6 +626,9 @@
    "active": 3
   },
   "articles/organizational-behavior/change-management.md": {
+   "active": 3
+  },
+  "articles/organizational-behavior/decision-making.md": {
    "active": 3
   },
   "articles/organizational-behavior/devils-advocacy.md": {
@@ -565,6 +655,9 @@
   "articles/organizational-behavior/organization-theory.md": {
    "active": 3
   },
+  "articles/organizational-behavior/organizational-behavior.md": {
+   "active": 3
+  },
   "articles/organizational-behavior/organizational-culture.md": {
    "active": 3
   },
@@ -585,6 +678,12 @@
   },
   "articles/strategy/competitive-advantage.md": {
    "active": 1
+  },
+  "articles/strategy/corporate-decline.md": {
+   "active": 3
+  },
+  "articles/strategy/corporate-turnaround.md": {
+   "active": 3
   },
   "articles/strategy/david-j-teece.md": {
    "active": 3
@@ -608,6 +707,9 @@
    "active": 3
   },
   "articles/strategy/strategic-management.md": {
+   "active": 3
+  },
+  "articles/strategy/strategic-renewal.md": {
    "active": 3
   },
   "articles/strategy/switching-costs.md": {

@@ -1,0 +1,20 @@
+id: bz-000623
+area: business-ethics-and-governance
+kind: application
+topic: Whistleblowing and Whistleblower Protection
+topic_type: Practice
+true_statement: In Digital Realty Trust v. Somers (2018), the Supreme Court held that Dodd-Frank's anti-retaliation protection covers only people who have reported to the SEC.
+false_statement: In Digital Realty Trust v. Somers (2018), the Supreme Court held that Dodd-Frank's anti-retaliation protection also covers people who report only internally.
+explanation: Internal-only reporters must rely on Sarbanes-Oxley or state law instead. Commentators expected the unanimous ruling to push more tipsters straight to the regulator, sharpening worries about bypassing compliance.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/whistleblowing.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 9a08e47801c2e7f5efc3ee9a852963d04c476498
+concepts:
+- kt:whistleblowing
+- kt:dodd-frank-act
+- kt:sarbanes-oxley-act
+difficulty: 2
+created: '2026-11-23'
+status: active

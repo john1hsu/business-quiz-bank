@@ -1,0 +1,20 @@
+id: bz-000614
+area: marketing
+kind: definition
+topic: 'Marketing Metrics: Measuring Marketing Performance and Productivity'
+topic_type: Practice
+true_statement: Gupta and Zeithaml class satisfaction and purchase intention as unobservable customer metrics, and acquisition, retention and cross-selling as observable ones.
+false_statement: Gupta and Zeithaml class acquisition, retention and cross-selling as unobservable customer metrics, and satisfaction and purchase intention as observable ones.
+explanation: Perceptions live in customers' heads and must be surveyed, while behaviour shows up in transactions. The observable measures roll up into customer lifetime value, and stated intentions tend to overstate actual buying.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/marketing-metrics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 787bdb6d2ba3cf556e038fb91e6447cc439218b6
+concepts:
+- kt:marketing-metrics
+- kt:customer-satisfaction
+- kt:customer-lifetime-value
+difficulty: 2
+created: '2026-11-23'
+status: active

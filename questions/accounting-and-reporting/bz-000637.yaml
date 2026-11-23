@@ -1,0 +1,18 @@
+id: bz-000637
+area: accounting-and-reporting
+kind: definition
+topic: 'Financial Statement Analysis: Ratios, Trends and Comparisons for Evaluating Firm Performance'
+topic_type: Practice
+true_statement: Horizontal analysis tracks one line item across periods, while vertical analysis expresses each line as a percentage of a base figure, such as net sales, in the same period.
+false_statement: Vertical analysis tracks one line item across periods, while horizontal analysis expresses each line as a percentage of a base figure, such as net sales, in the same period.
+explanation: Horizontal analysis shows trends, as a dollar and percentage change from a base year; vertical, or common-size, analysis shows structure within one period. Both strip out size so firms and years can be compared.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/financial-statement-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 994becf9787f8b750a93382a9b590797d290f132
+concepts:
+- kt:financial-statement-analysis
+difficulty: 1
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000603
+area: business-models
+kind: application
+topic: 'Sharing Economy: Access-Based Peer-to-Peer Exchange'
+topic_type: BusinessModel
+true_statement: Airbnb holds a guest's payment until check-in and then recognizes its service fee, not the full booking amount, as revenue.
+false_statement: Airbnb holds a guest's payment until check-in and then recognizes the full booking amount, not just its service fee, as revenue.
+explanation: As a marketplace that owns no rooms, Airbnb earns a commission for brokering the stay; the rest of the payment belongs to the host. That asset-light setup is the sharing economy's revenue model.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/sharing-economy.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 5fec0ea7c64dfec66cfac92b6621413ec11b920e
+concepts:
+- kt:sharing-economy
+- kt:airbnb
+- kt:platform-business-model
+difficulty: 2
+created: '2026-11-23'
+status: active

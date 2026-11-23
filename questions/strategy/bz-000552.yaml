@@ -1,0 +1,18 @@
+id: bz-000552
+area: strategy
+kind: evidence
+topic: 'Corporate Decline: Why Established Firms Spiral Toward Failure'
+topic_type: Concept
+true_statement: Thornhill and Amit's study of Canadian bankruptcies found young firms tended to fail from weak general and financial management, older firms from changes in markets and technology.
+false_statement: Thornhill and Amit's study of Canadian bankruptcies found older firms tended to fail from weak general and financial management, young firms from changes in markets and technology.
+explanation: 'Firm age shifts the cause of failure: new firms often lack basic competence, while established firms more often fail to adapt when their environment moves. That fits the view that mature-firm decline is about inertia.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/corporate-decline.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 7a66552d6924f06be133c01e9650ca23e8ee16a0
+concepts:
+- kt:corporate-decline
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,18 @@
+id: bz-000621
+area: organizational-behavior
+kind: evidence
+topic: 'Decision Making in Organizations: Rational, Bounded and Intuitive Choice'
+topic_type: Concept
+true_statement: Kahneman and Klein concluded in 2009 that intuition can be trusted only in a regular environment where the decider has had enough practice and feedback to learn its patterns.
+false_statement: Kahneman and Klein concluded in 2009 that intuition can be trusted whenever the decider feels highly confident, whatever the environment or the decider's experience.
+explanation: They warned that confidence says little about accuracy. Their synthesis backs experienced managers' quick calls in stable, feedback-rich settings but urges caution about gut instinct in one-off strategic bets.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/decision-making.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 1717ce32ec7e970d5233cc5650075244582ba870
+concepts:
+- kt:decision-making
+difficulty: 3
+created: '2026-11-23'
+status: active

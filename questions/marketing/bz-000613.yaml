@@ -1,0 +1,20 @@
+id: bz-000613
+area: marketing
+kind: mechanism
+topic: 'Marketing Metrics: Measuring Marketing Performance and Productivity'
+topic_type: Practice
+true_statement: In Rust and colleagues' chain of marketing productivity, tactical actions change customer attitudes and behaviour, which then build marketing assets such as brand equity.
+false_statement: In Rust and colleagues' chain of marketing productivity, tactical actions build marketing assets such as brand equity, which then change customer attitudes and behaviour.
+explanation: The chain runs from strategy and tactics to customer impact, then to marketing assets, market position, financial results and firm value. Each link has its own metrics, from awareness and satisfaction up to Tobin's q.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/marketing-metrics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 787bdb6d2ba3cf556e038fb91e6447cc439218b6
+concepts:
+- kt:marketing-metrics
+- kt:brand-equity
+- kt:customer-equity
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,18 @@
+id: bz-000551
+area: strategy
+kind: mechanism
+topic: 'Corporate Decline: Why Established Firms Spiral Toward Failure'
+topic_type: Concept
+true_statement: Donald Sull's idea of active inertia holds that struggling incumbents rarely freeze, but instead speed up the activities that once made them successful.
+false_statement: Donald Sull's idea of active inertia holds that struggling incumbents rarely speed up the activities that once made them successful, but instead freeze.
+explanation: Sull's point is that failing firms stay busy doing more of the old thing, as Firestone did by extending bias-ply tire technology after radials arrived. The trap lies in the firm's defining commitments to strategies, processes and values.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/corporate-decline.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 7a66552d6924f06be133c01e9650ca23e8ee16a0
+concepts:
+- kt:corporate-decline
+difficulty: 2
+created: '2026-11-23'
+status: active

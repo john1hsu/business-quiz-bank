@@ -1,0 +1,18 @@
+id: bz-000557
+area: business-history-and-cases
+kind: application
+topic: Hewlett-Packard
+topic_type: Company
+true_statement: After HP shareholders narrowly approved the Compaq merger in March 2002, Walter Hewlett sued, and the Delaware Court of Chancery ruled for HP on both of his claims.
+false_statement: After HP shareholders narrowly approved the Compaq merger in March 2002, Walter Hewlett sued, and the Delaware Court of Chancery ruled for him on both of his claims.
+explanation: Hewlett alleged misleading integration disclosures and pressure on Deutsche Bank to switch its vote. The court found no credible evidence of coercion and judged HP's public statements supportable when made, so the deal went ahead.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/hewlett-packard.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: d8874acbe2709200605561fdbbf30c1268e07b3e
+concepts:
+- kt:hewlett-packard
+difficulty: 2
+created: '2026-11-23'
+status: active

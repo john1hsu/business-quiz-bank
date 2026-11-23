@@ -1,0 +1,20 @@
+id: bz-000616
+area: operations-and-supply-chain
+kind: origin
+topic: 'Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms'
+topic_type: Field
+true_statement: The term supply chain management is credited to Booz Allen Hamilton consultant Keith Oliver, and it first reached print in a 1982 Financial Times article.
+false_statement: The term supply chain management is credited to MIT systems theorist Jay Forrester, and it first reached print in a 1982 Financial Times article.
+explanation: Oliver's team first called its approach integrated inventory management until a Philips manager suggested the supply chain wording. Forrester's 1958 industrial dynamics influenced the field but did not name it.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/supply-chain-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: f04f3755c6f119c97230b65fe1a5773b9ae76e02
+concepts:
+- kt:supply-chain-management
+- kt:keith-oliver
+- kt:industrial-dynamics
+difficulty: 2
+created: '2026-11-23'
+status: active

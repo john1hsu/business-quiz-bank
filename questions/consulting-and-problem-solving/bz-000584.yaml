@@ -1,0 +1,18 @@
+id: bz-000584
+area: consulting-and-problem-solving
+kind: mechanism
+topic: 'Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur'
+topic_type: Framework
+true_statement: In a fault tree, a minimal cut set containing a single basic event marks a single point of failure, while larger cut sets show where redundancy protects the system.
+false_statement: In a fault tree, a minimal cut set containing a single basic event shows where redundancy protects the system, while larger cut sets mark single points of failure.
+explanation: A minimal cut set is the smallest group of basic events that together cause the top event. If one event alone suffices, nothing backs it up; if several must coincide, the system already has layers of protection.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/fault-tree-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: b5cd238f9dc037344cd31da114e4b784874b5b81
+concepts:
+- kt:fault-tree-analysis
+difficulty: 2
+created: '2026-11-23'
+status: active

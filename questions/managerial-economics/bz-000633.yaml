@@ -1,0 +1,19 @@
+id: bz-000633
+area: managerial-economics
+kind: evidence
+topic: 'Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices'
+topic_type: Field
+true_statement: Thaler's 2017 prize citation notes that consumers may punish firms that raise prices on a demand spike while accepting increases driven by higher costs.
+false_statement: Thaler's 2017 prize citation notes that consumers may punish firms that raise prices driven by higher costs while accepting increases on a demand spike.
+explanation: Concern for fairness limits pricing in a way a pure profit-maximising model misses. That is why surge-style increases can cost goodwill even when theory says they clear the market.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/microeconomics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: aa3999818508f294cde24882200ee506dd8f42e4
+concepts:
+- kt:microeconomics
+- kt:behavioral-economics
+difficulty: 2
+created: '2026-11-23'
+status: active

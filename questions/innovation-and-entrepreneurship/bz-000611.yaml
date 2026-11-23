@@ -1,0 +1,19 @@
+id: bz-000611
+area: innovation-and-entrepreneurship
+kind: mechanism
+topic: 'Venture Capital: Funds, Stages and Startup Investing'
+topic_type: Practice
+true_statement: A typical VC fund is a roughly ten-year limited partnership in which the general partner makes the decisions and new investments come mainly in the first five years.
+false_statement: A typical VC fund is a roughly ten-year limited partnership in which the limited partners make the decisions and new investments come mainly in the first five years.
+explanation: Limited partners such as pension funds and endowments supply most of the money but stay passive; the general partner picks and manages deals, paid through management fees and carried interest. That split is itself a principal-agent setup.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/venture-capital.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6901ce5b857f5095da6147686051f3da36e8269d
+concepts:
+- kt:venture-capital
+- kt:principal-agent-problem
+difficulty: 1
+created: '2026-11-23'
+status: active

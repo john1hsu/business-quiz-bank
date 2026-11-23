@@ -1,0 +1,19 @@
+id: bz-000561
+area: business-models
+kind: application
+topic: 'Servitization: From Selling Products to Selling Outcomes'
+topic_type: Strategy
+true_statement: Under Rolls-Royce's power-by-the-hour agreements, airlines pay per engine flying hour and Rolls-Royce bears the cost of shop visits.
+false_statement: Under Rolls-Royce's power-by-the-hour agreements, airlines pay per engine flying hour and the airlines bear the cost of shop visits.
+explanation: The provider keeps the engine to an agreed standard and keeps the gain if it stays on wing longer, so the maintenance risk moves from customer to manufacturer. That shift of risk is what marks a result-oriented service.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/servitization.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 9ecfe3fb08780278ddaaa10c9fb5eab9512caf3b
+concepts:
+- kt:servitization
+- kt:rolls-royce
+difficulty: 2
+created: '2026-11-23'
+status: active

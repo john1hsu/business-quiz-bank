@@ -1,0 +1,19 @@
+id: bz-000554
+area: accounting-and-reporting
+kind: mechanism
+topic: 'Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation'
+topic_type: Practice
+true_statement: A trial balance still balances when an amount is posted to the wrong account on the correct side, so that kind of error passes unnoticed.
+false_statement: A trial balance stops balancing when an amount is posted to the wrong account on the correct side, so that kind of error is caught.
+explanation: The trial balance only checks that total debits equal total credits. A misclassified amount, an omitted transaction or two offsetting mistakes keep the totals equal, which is why reconciliations, controls and audits are layered on top.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/double-entry-bookkeeping.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 36fa768680f11e6a8c1d21c2938547b234205c1d
+concepts:
+- kt:double-entry-bookkeeping
+- kt:trial-balance
+difficulty: 2
+created: '2026-11-23'
+status: active

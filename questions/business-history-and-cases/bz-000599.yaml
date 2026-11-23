@@ -1,0 +1,19 @@
+id: bz-000599
+area: business-history-and-cases
+kind: evidence
+topic: 'Apple Inc.: From Personal Computers to a Platform Ecosystem'
+topic_type: Company
+true_statement: David Yoffie argued that Apple's mind share always exceeded its market share, noting the iMac sold about 6 million units in three years as some 300 million PCs sold.
+false_statement: David Yoffie argued that Apple's market share always exceeded its mind share, noting the iMac sold about 60 million units in three years as some 300 million PCs sold.
+explanation: The iMac was celebrated but sold a small fraction of the PC market, so design leadership alone did not win computers. Apple became a mass-market platform only later, once iTunes ran on Windows PCs.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/apple-inc.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: aa75176f32a209f8ad297da54a418a5389e8b01b
+concepts:
+- kt:apple-inc
+- kt:computer-industry
+difficulty: 2
+created: '2026-11-23'
+status: active

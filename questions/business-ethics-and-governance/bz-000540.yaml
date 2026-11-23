@@ -1,0 +1,20 @@
+id: bz-000540
+area: business-ethics-and-governance
+kind: figure
+topic: 'Business Ethics: Moral Principles Applied to Commercial Conduct'
+topic_type: Field
+true_statement: In the Ethics & Compliance Initiative's U.S. survey, 64% of employees who saw misconduct in 2023 reported it, down from 71% in 2020.
+false_statement: In the Ethics & Compliance Initiative's U.S. survey, 71% of employees who saw misconduct in 2023 reported it, up from 64% in 2020.
+explanation: Reporting fell between the 2020 and 2023 surveys, alongside high perceived retaliation and the weakest views of ethical culture in a decade of data. Falling reporting is a warning sign because hotlines only work if people use them.
+as_of: '2023'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/business-ethics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 85d7464106cbd4fcef5c84509d0be84d8fac3130
+concepts:
+- kt:business-ethics
+- kt:whistleblowing
+difficulty: 2
+created: '2026-11-23'
+status: active

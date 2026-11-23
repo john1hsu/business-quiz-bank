@@ -1,0 +1,18 @@
+id: bz-000560
+area: business-models
+kind: evidence
+topic: 'Servitization: From Selling Products to Selling Outcomes'
+topic_type: Strategy
+true_statement: Andy Neely's 2008 study found servitized manufacturers earned higher revenues than pure manufacturers but lower profits as a share of sales.
+false_statement: Andy Neely's 2008 study found servitized manufacturers earned lower revenues than pure manufacturers but higher profits as a share of sales.
+explanation: Services added sales but not margin, echoing the service paradox in which firms expand services and costs without matching returns. Neely also found servitization paid off in smaller firms rather than larger ones.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/servitization.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 9ecfe3fb08780278ddaaa10c9fb5eab9512caf3b
+concepts:
+- kt:servitization
+difficulty: 3
+created: '2026-11-23'
+status: active

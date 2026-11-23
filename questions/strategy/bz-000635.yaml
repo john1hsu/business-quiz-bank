@@ -1,0 +1,18 @@
+id: bz-000635
+area: strategy
+kind: mechanism
+topic: 'Turnaround Strategy: Retrenchment and Recovery in Declining Firms'
+topic_type: Strategy
+true_statement: Hofer's rule of thumb holds that firms close to break-even should mainly retrench, while firms far below it need portfolio restructuring and revenue-raising moves.
+false_statement: Hofer's rule of thumb holds that firms far below break-even should mainly retrench, while firms close to it need portfolio restructuring and revenue-raising moves.
+explanation: A firm near break-even can recover by cutting costs, but cuts alone cannot close a deep gap. Hofer framed this as operating turnarounds that do things right versus strategic turnarounds that do the right things.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/corporate-turnaround.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fcb8efbfce00da96fbf0f0381b8838920d7ad4e8
+concepts:
+- kt:corporate-turnaround
+difficulty: 2
+created: '2026-11-23'
+status: active

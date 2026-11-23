@@ -1,0 +1,19 @@
+id: bz-000615
+area: marketing
+kind: evidence
+topic: 'Marketing Metrics: Measuring Marketing Performance and Productivity'
+topic_type: Practice
+true_statement: Ambler and Roberts argued that return on marketing investment peaks at a lower spend than profit does, so maximising it can lead to underinvestment.
+false_statement: Ambler and Roberts argued that return on marketing investment peaks at a higher spend than profit does, so maximising it can lead to overinvestment.
+explanation: ROI also ignores long-term brand effects, so chasing it tends to cut spending too soon. Seeing no silver metric, they recommend a dashboard of about 8 to 10 measures, including one cash-flow measure.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/marketing-metrics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 787bdb6d2ba3cf556e038fb91e6447cc439218b6
+concepts:
+- kt:marketing-metrics
+- kt:return-on-marketing-investment
+difficulty: 3
+created: '2026-11-23'
+status: active

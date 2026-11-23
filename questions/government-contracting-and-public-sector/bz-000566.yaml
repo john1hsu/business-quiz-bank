@@ -1,0 +1,19 @@
+id: bz-000566
+area: government-contracting-and-public-sector
+kind: mechanism
+topic: 'Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending'
+topic_type: Organization
+true_statement: The Comptroller General serves a single 15-year term, nominated by the president from at least three names put forward by a bipartisan congressional commission.
+false_statement: The Comptroller General serves a single 10-year term, nominated by the president from at least three names put forward by a bipartisan congressional commission.
+explanation: A long single term, a congressional shortlist and removal only by impeachment or joint resolution are meant to insulate GAO's head from the executive branch it audits.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/government-accountability-office.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c5b063c1ae37cf979c21b94986ae2d17cc32d3b1
+concepts:
+- kt:government-accountability-office
+- kt:comptroller-general-of-the-united-states
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000585
+area: consulting-and-problem-solving
+kind: definition
+topic: 'Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur'
+topic_type: Framework
+true_statement: Fault tree analysis is deductive, working back from one undesired top event, while FMEA is inductive and works up from individual component failures.
+false_statement: Fault tree analysis is inductive, working up from individual component failures, while FMEA is deductive and works back from one undesired top event.
+explanation: Because FTA starts from a defined failure and uses AND/OR logic, it captures combinations of faults, which FMEA's one-failure-at-a-time view misses. That is why hospital safety teams found fault trees added value.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/fault-tree-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: b5cd238f9dc037344cd31da114e4b784874b5b81
+concepts:
+- kt:fault-tree-analysis
+- kt:failure-mode-and-effects-analysis
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000563
+area: corporate-finance
+kind: mechanism
+topic: 'Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices'
+topic_type: Field
+true_statement: Prospect theory's value function is concave for gains, convex for losses and steeper for losses, all measured relative to a reference point.
+false_statement: Prospect theory's value function is convex for gains, concave for losses and steeper for gains, all measured relative to a reference point.
+explanation: 'The steeper loss side is loss aversion: a loss hurts more than an equal gain pleases. Valuing changes from a reference point, not final wealth, is what Tversky and Kahneman''s 1979 paper changed from expected utility theory.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/behavioral-finance.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: a1946aac12eb46b1a42fbebf0e754fc9896386a3
+concepts:
+- kt:behavioral-finance
+- kt:prospect-theory
+difficulty: 2
+created: '2026-11-23'
+status: active

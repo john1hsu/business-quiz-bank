@@ -1,0 +1,18 @@
+id: bz-000601
+area: business-models
+kind: mechanism
+topic: 'Sharing Economy: Access-Based Peer-to-Peer Exchange'
+topic_type: BusinessModel
+true_statement: Sharing-economy suppliers face low fixed costs because they reuse personal assets like cars and spare rooms, so entry is easy and supply can expand quickly.
+false_statement: Sharing-economy suppliers face high fixed costs because they must buy dedicated assets like cars and spare rooms, so entry is hard and supply expands slowly.
+explanation: The FTC staff listed low supplier fixed costs among the model's core economic features. Because the asset is already owned, supply can swell on demand, which is what makes these platforms threatening to incumbents with fixed capacity.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/sharing-economy.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 5fec0ea7c64dfec66cfac92b6621413ec11b920e
+concepts:
+- kt:sharing-economy
+difficulty: 1
+created: '2026-11-23'
+status: active

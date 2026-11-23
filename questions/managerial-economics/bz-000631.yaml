@@ -1,0 +1,19 @@
+id: bz-000631
+area: managerial-economics
+kind: origin
+topic: 'Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices'
+topic_type: Field
+true_statement: Alfred Marshall formalised consumer surplus, which he called consumers' rent, as the gap between what a buyer would be willing to pay and what they actually pay.
+false_statement: Alfred Marshall formalised consumer surplus, which he called consumers' rent, as the gap between the price a seller receives and what the good cost to produce.
+explanation: Marshall measured utility in money as willingness to pay, so the surplus is the buyer's gain from paying less than the most they would. The false version describes the seller's side of a trade, not the buyer's.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/microeconomics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: aa3999818508f294cde24882200ee506dd8f42e4
+concepts:
+- kt:microeconomics
+- kt:alfred-marshall
+difficulty: 1
+created: '2026-11-23'
+status: active

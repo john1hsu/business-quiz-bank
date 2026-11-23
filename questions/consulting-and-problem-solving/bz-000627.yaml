@@ -1,0 +1,18 @@
+id: bz-000627
+area: consulting-and-problem-solving
+kind: evidence
+topic: 'Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience'
+topic_type: Practice
+true_statement: Paul Nutt's analysis of 400 strategic decisions found about half failed, with much of the failure traced to decision makers ignoring stakeholders' interests and information.
+false_statement: Paul Nutt's analysis of 400 strategic decisions found about half failed, with much of the failure traced to decision makers consulting too many stakeholders.
+explanation: Nutt's study is part of the case for stakeholder analysis. Bryson concedes, though, that there is little systematic evidence that formal analyses reliably improve outcomes or which techniques work best.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/stakeholder-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6c3d4a2ea18fc1e42182176a1c12f61dcceece4f
+concepts:
+- kt:stakeholder-analysis
+difficulty: 3
+created: '2026-11-23'
+status: active

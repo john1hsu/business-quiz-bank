@@ -1,0 +1,21 @@
+id: bz-000628
+area: leadership-and-management
+kind: origin
+topic: 'Transformational Leadership: Vision, Inspiration and the Four I''s'
+topic_type: Theory
+true_statement: James MacGregor Burns distinguished transforming from transactional leaders in 1978, and Bernard Bass turned that distinction into a measurable theory in 1985.
+false_statement: Bernard Bass distinguished transforming from transactional leaders in 1978, and James MacGregor Burns turned that distinction into a measurable theory in 1985.
+explanation: Burns supplied the idea; Bass made it testable, largely through his survey instrument, the Multifactor Leadership Questionnaire. Both build on Weber's earlier analysis of charismatic authority.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/transformational-leadership.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6013be42b2204c08cbc93899bd9133cbd4b83afe
+concepts:
+- kt:transformational-leadership
+- kt:james-macgregor-burns
+- kt:bernard-bass
+- kt:multifactor-leadership-questionnaire
+difficulty: 1
+created: '2026-11-23'
+status: active

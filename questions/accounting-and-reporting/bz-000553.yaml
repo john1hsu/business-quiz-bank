@@ -1,0 +1,19 @@
+id: bz-000553
+area: accounting-and-reporting
+kind: origin
+topic: 'Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation'
+topic_type: Practice
+true_statement: Luca Pacioli's Summa, printed in Venice in 1494, holds the earliest printed bookkeeping text, describing a method merchants already used rather than one he invented.
+false_statement: Luca Pacioli's Summa, printed in Venice in 1534, holds the earliest printed bookkeeping text, describing a method merchants already used rather than one he invented.
+explanation: Pacioli set out the Venetian method in 1494; 1534 is the year of Domenico Manzoni's book, which his treatise inspired. Historians trace the practice itself back to twelfth-century north Italian bankers.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/double-entry-bookkeeping.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 36fa768680f11e6a8c1d21c2938547b234205c1d
+concepts:
+- kt:double-entry-bookkeeping
+- kt:luca-pacioli
+difficulty: 1
+created: '2026-11-23'
+status: active

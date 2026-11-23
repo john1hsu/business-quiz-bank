@@ -1,0 +1,19 @@
+id: bz-000591
+area: managerial-economics
+kind: figure
+topic: 'Computer Industry: Platforms, Modularity and Vertical Disintegration'
+topic_type: Industry
+true_statement: IDC's preliminary 2025 figures gave Lenovo a 24.9% share of worldwide PC shipments, ahead of HP Inc. at 20.2%.
+false_statement: IDC's preliminary 2025 figures gave HP Inc. a 24.9% share of worldwide PC shipments, ahead of Lenovo at 20.2%.
+explanation: Lenovo, which bought IBM's PC business, led a concentrated, scale-driven market, with Dell, Apple and Asus behind HP. Shipments totalled about 284.7 million units that year.
+as_of: '2025'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/computer-industry.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 8ae22c680ce34ded27fa5b30dd731cc271217e9f
+concepts:
+- kt:computer-industry
+difficulty: 2
+created: '2026-11-23'
+status: active

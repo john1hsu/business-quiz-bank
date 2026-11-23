@@ -1,0 +1,19 @@
+id: bz-000604
+area: corporate-finance
+kind: origin
+topic: 'Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects'
+topic_type: Practice
+true_statement: Capital budgeting as a named top-management discipline is usually traced to Joel Dean's 1951 monograph on policy for plant, equipment and product development.
+false_statement: Capital budgeting as a named top-management discipline is usually traced to Joel Dean's 1971 monograph on policy for plant, equipment and product development.
+explanation: Dean's 1951 Columbia University Press book framed investment choices as a policy question for senior management, not a string of isolated engineering approvals. Discounting itself is much older.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/capital-budgeting.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 09aa68861861ccf6708799a60a2d962ded8bf7b5
+concepts:
+- kt:capital-budgeting
+- kt:joel-dean
+difficulty: 2
+created: '2026-11-23'
+status: active

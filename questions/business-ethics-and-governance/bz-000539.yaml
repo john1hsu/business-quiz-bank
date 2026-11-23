@@ -1,0 +1,19 @@
+id: bz-000539
+area: business-ethics-and-governance
+kind: evidence
+topic: 'Business Ethics: Moral Principles Applied to Commercial Conduct'
+topic_type: Field
+true_statement: Kish-Gephart, Harrison and Treviño's 2010 meta-analysis sorted causes of unethical choices into bad apples (individuals), bad cases (the moral issue) and bad barrels (the organization).
+false_statement: Kish-Gephart, Harrison and Treviño's 2010 meta-analysis sorted causes of unethical choices into bad apples (the organization), bad cases (the moral issue) and bad barrels (individuals).
+explanation: The apple is the person and the barrel is the environment that holds them. Finding that the barrel matters is why codes and training aimed only at individuals fall short when incentives and culture push the other way.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/business-ethics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 85d7464106cbd4fcef5c84509d0be84d8fac3130
+concepts:
+- kt:business-ethics
+- kt:behavioral-ethics
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000573
+area: marketing
+kind: figure
+topic: 'Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships'
+topic_type: Practice
+true_statement: In a 2002 Harvard Business Review article, Bain's Rigby, Reichheld and Schefter reported that 55% of CRM projects failed to deliver the results expected.
+false_statement: In a 2002 Harvard Business Review article, Bain's Rigby, Reichheld and Schefter reported that 15% of CRM projects failed to deliver the results expected.
+explanation: 'Their diagnosis was sequencing: firms bought software before deciding which customers to serve and how, when technology should support a customer strategy, not define it.'
+as_of: '2002'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/customer-relationship-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 64ee1d81e7625a98e821d858276f86841a5ac784
+concepts:
+- kt:customer-relationship-management
+difficulty: 2
+created: '2026-11-23'
+status: active

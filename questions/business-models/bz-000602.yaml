@@ -1,0 +1,19 @@
+id: bz-000602
+area: business-models
+kind: evidence
+topic: 'Sharing Economy: Access-Based Peer-to-Peer Exchange'
+topic_type: BusinessModel
+true_statement: Zervas, Proserpio and Byers found that Airbnb's growth in Texas hurt lower-priced hotels and those without conference facilities the most.
+false_statement: Zervas, Proserpio and Byers found that Airbnb's growth in Texas hurt luxury hotels and those with conference facilities the most.
+explanation: Budget hotels without business-travel facilities compete most directly with peer rentals. Hotels mainly responded by pricing less aggressively at peaks like SXSW, when Airbnb supply jumped, which helps even travellers who never use it.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/sharing-economy.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 5fec0ea7c64dfec66cfac92b6621413ec11b920e
+concepts:
+- kt:sharing-economy
+- kt:airbnb
+difficulty: 3
+created: '2026-11-23'
+status: active

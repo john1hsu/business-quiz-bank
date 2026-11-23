@@ -1,0 +1,19 @@
+id: bz-000625
+area: consulting-and-problem-solving
+kind: mechanism
+topic: 'Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience'
+topic_type: Practice
+true_statement: In Mitchell, Agle and Wood's salience model, stakeholders with power, legitimacy and urgency are definitive, while those holding just one attribute are latent.
+false_statement: In Mitchell, Agle and Wood's salience model, stakeholders with power, legitimacy and urgency are latent, while those holding just one attribute are definitive.
+explanation: The more attributes a stakeholder holds, the more managerial attention it commands; two attributes make it expectant. Because the attributes are socially constructed, salience can rise or fall as an issue evolves.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/stakeholder-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6c3d4a2ea18fc1e42182176a1c12f61dcceece4f
+concepts:
+- kt:stakeholder-analysis
+- kt:stakeholder-salience-model
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000562
+area: corporate-finance
+kind: definition
+topic: 'Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices'
+topic_type: Field
+true_statement: 'Barberis and Thaler''s 2002 survey framed behavioral finance as resting on two pillars: limits to arbitrage and psychology.'
+false_statement: 'Barberis and Thaler''s 2002 survey framed behavioral finance as resting on two pillars: limits to arbitrage and market efficiency.'
+explanation: Psychology explains why some investors err, and limits to arbitrage explain why rational traders may fail to correct the resulting mispricing. Market efficiency is the view the field contrasts with, not one of its pillars.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/behavioral-finance.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: a1946aac12eb46b1a42fbebf0e754fc9896386a3
+concepts:
+- kt:behavioral-finance
+- kt:limits-to-arbitrage
+difficulty: 1
+created: '2026-11-23'
+status: active

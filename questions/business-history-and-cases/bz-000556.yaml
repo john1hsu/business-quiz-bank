@@ -1,0 +1,20 @@
+id: bz-000556
+area: business-history-and-cases
+kind: definition
+topic: Hewlett-Packard
+topic_type: Company
+true_statement: Management by walking around, part of the HP Way, had the founders regularly tour factory floors and labs, on the view that nothing replaces one-to-one talk with staff.
+false_statement: Management by objectives, part of the HP Way, had the founders regularly tour factory floors and labs, on the view that nothing replaces one-to-one talk with staff.
+explanation: 'HP used both practices, but they are different ideas: walking around is about personal presence and informal conversation, while management by objectives is about agreeing goals and measuring against them.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/hewlett-packard.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: d8874acbe2709200605561fdbbf30c1268e07b3e
+concepts:
+- kt:hewlett-packard
+- kt:management-by-walking-around
+- kt:management-by-objectives
+difficulty: 1
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000568
+area: innovation-and-entrepreneurship
+kind: origin
+topic: 'Product-Market Fit: When Customer Demand Pulls a Startup Forward'
+topic_type: Concept
+true_statement: In his 2007 essay The Only Thing That Matters, Marc Andreessen argued that of a startup's team, product and market, the market matters most.
+false_statement: In his 2007 essay The Only Thing That Matters, Marc Andreessen argued that of a startup's team, product and market, the team matters most.
+explanation: Andreessen drew on Andy Rachleff's view that lack of a market is the leading cause of startup death. In a strong market customers pull the product out of the company; in a weak one even a great team stalls.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/product-market-fit.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c57b93912102256a54cc1d344bbdf93019f87a7f
+concepts:
+- kt:product-market-fit
+- kt:the-only-thing-that-matters-2007
+- kt:andy-rachleff
+difficulty: 1
+created: '2026-11-23'
+status: active

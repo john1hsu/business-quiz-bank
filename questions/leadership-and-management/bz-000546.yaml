@@ -1,0 +1,19 @@
+id: bz-000546
+area: leadership-and-management
+kind: evidence
+topic: Lyndall Urwick
+topic_type: Person
+true_statement: Smith and Boyns found that Urwick made Fayol central to British management theory, yet this changed actual practice in engineering firms far less.
+false_statement: Smith and Boyns found that Urwick made Fayol central to British management practice in engineering firms, yet this changed theory far less.
+explanation: 'Their archival study shows a gap between ideas and adoption: Urwick and the British neoclassical school carried Fayol''s principles into the literature from the 1920s to the 1970s, but firms changed much less.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/lyndall-urwick.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 7c540997b32806e9a0719e5acd3679097b1e610b
+concepts:
+- kt:lyndall-urwick
+- kt:henri-fayol
+difficulty: 3
+created: '2026-11-23'
+status: active

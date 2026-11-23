@@ -1,0 +1,19 @@
+id: bz-000574
+area: operations-and-supply-chain
+kind: origin
+topic: 'Operations Management: Cost, Quality and Delivery in Producing Goods and Services'
+topic_type: Field
+true_statement: In a 1969 Harvard Business Review article, Wickham Skinner argued that manufacturing was a neglected missing link in corporate strategy.
+false_statement: In a 1989 Harvard Business Review article, Wickham Skinner argued that manufacturing was a neglected missing link in corporate strategy.
+explanation: Skinner's 1969 piece stressed that production systems force trade-offs and named the decision areas where they must be settled. It laid the groundwork for manufacturing strategy and later operations strategy, well before the 1980s quality crisis.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/operations-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 0ddec182ffcd4ae58198deaa6e075b117463fb76
+concepts:
+- kt:operations-management
+- kt:operations-strategy
+difficulty: 2
+created: '2026-11-23'
+status: active

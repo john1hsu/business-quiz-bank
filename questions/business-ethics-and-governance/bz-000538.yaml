@@ -1,0 +1,19 @@
+id: bz-000538
+area: business-ethics-and-governance
+kind: origin
+topic: 'Business Ethics: Moral Principles Applied to Commercial Conduct'
+topic_type: Field
+true_statement: Philip French's 1979 argument that corporations can be moral agents in their own right is regarded as a seminal contribution to academic business ethics.
+false_statement: Milton Friedman's 1979 argument that corporations can be moral agents in their own right is regarded as a seminal contribution to academic business ethics.
+explanation: 'French made the case for corporate moral agency in 1979, as philosophers were building business ethics into a discipline. Friedman is known for a different 1970 claim: that managers should maximize shareholder wealth.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/business-ethics.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 85d7464106cbd4fcef5c84509d0be84d8fac3130
+concepts:
+- kt:business-ethics
+- kt:corporate-moral-agency
+difficulty: 2
+created: '2026-11-23'
+status: active

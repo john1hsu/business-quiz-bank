@@ -1,0 +1,19 @@
+id: bz-000576
+area: operations-and-supply-chain
+kind: application
+topic: 'Operations Management: Cost, Quality and Delivery in Producing Goods and Services'
+topic_type: Field
+true_statement: A Skinner co-authored study of HP's Herrenberg server plant found that shifting the workforce, not the equipment, was the hardest part of each change of focus.
+false_statement: A Skinner co-authored study of HP's Herrenberg server plant found that shifting the equipment, not the workforce, was the hardest part of each change of focus.
+explanation: From about 1990 to 2005 the plant moved from innovation factory to mass production to a solutions factory. Annual manufacturing policy reviews kept it aligned with strategy, but people's skills and habits were slowest to change.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/operations-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 0ddec182ffcd4ae58198deaa6e075b117463fb76
+concepts:
+- kt:operations-management
+- kt:focused-factory
+difficulty: 3
+created: '2026-11-23'
+status: active

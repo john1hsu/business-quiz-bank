@@ -1,0 +1,19 @@
+id: bz-000572
+area: marketing
+kind: definition
+topic: 'Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships'
+topic_type: Practice
+true_statement: Collaborative CRM shares customer data across organisations, while analytical CRM collects and models customer data to guide market and strategic decisions.
+false_statement: Analytical CRM shares customer data across organisations, while collaborative CRM collects and models customer data to guide market and strategic decisions.
+explanation: 'The three software families differ by job: operational CRM automates sales, marketing and service workflows, analytical CRM turns data into decisions, and collaborative CRM pools data across firms for insight none could reach alone.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/customer-relationship-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 64ee1d81e7625a98e821d858276f86841a5ac784
+concepts:
+- kt:customer-relationship-management
+- kt:customer-data-analytics
+difficulty: 2
+created: '2026-11-23'
+status: active

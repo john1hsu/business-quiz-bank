@@ -1,0 +1,19 @@
+id: bz-000544
+area: leadership-and-management
+kind: mechanism
+topic: Lyndall Urwick
+topic_type: Person
+true_statement: Urwick's 1956 span-of-control rule capped a superior at five or six direct subordinates, but only where those subordinates' work interlocks.
+false_statement: Urwick's 1956 span-of-control rule capped a superior at five or six direct subordinates, whether or not those subordinates' work interlocks.
+explanation: The limit rests on coordination load, which only bites when reports depend on one another. Critics later noted such interlocks are often rare in practice, which weakens any fixed number.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/lyndall-urwick.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 7c540997b32806e9a0719e5acd3679097b1e610b
+concepts:
+- kt:lyndall-urwick
+- kt:span-of-control
+difficulty: 2
+created: '2026-11-23'
+status: active

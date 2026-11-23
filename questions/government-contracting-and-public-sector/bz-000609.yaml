@@ -1,0 +1,20 @@
+id: bz-000609
+area: government-contracting-and-public-sector
+kind: figure
+topic: 'Cybersecurity Maturity Model Certification (CMMC): Verifying Defense Contractors'' Cyber Hygiene'
+topic_type: Regulation
+true_statement: As of December 2025, 92 CMMC third-party assessment organizations had been authorized, while DoD relied on about 200,000 companies.
+false_statement: As of December 2025, 920 CMMC third-party assessment organizations had been authorized, while DoD relied on about 200,000 companies.
+explanation: The thin assessor market is CMMC's main bottleneck, since about three-quarters of the supplier base is small. Scarce assessor capacity was one reason DoD suspended Phase 2 in July 2026.
+as_of: '2025'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/cybersecurity-maturity-model-certification.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 98326854460e70af5b6770d568a536430d539e39
+concepts:
+- kt:cybersecurity-maturity-model-certification
+- kt:defense-industrial-base
+difficulty: 2
+created: '2026-11-23'
+status: active

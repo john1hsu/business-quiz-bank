@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 536,
- "active": 536,
+ "count": 636,
+ "active": 636,
  "questions": [
   {
    "id": "bz-000001",
@@ -8755,6 +8755,1608 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://john1hsu.github.io/business-knowledge-graph/articles/competitive-advantage.html"
+  },
+  {
+   "id": "bz-000538",
+   "area": "business-ethics-and-governance",
+   "kind": "origin",
+   "topic": "Business Ethics: Moral Principles Applied to Commercial Conduct",
+   "t": "Philip French's 1979 argument that corporations can be moral agents in their own right is regarded as a seminal contribution to academic business ethics.",
+   "f": "Milton Friedman's 1979 argument that corporations can be moral agents in their own right is regarded as a seminal contribution to academic business ethics.",
+   "x": "French made the case for corporate moral agency in 1979, as philosophers were building business ethics into a discipline. Friedman is known for a different 1970 claim: that managers should maximize shareholder wealth.",
+   "concepts": [
+    "kt:business-ethics",
+    "kt:corporate-moral-agency"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-ethics.html"
+  },
+  {
+   "id": "bz-000539",
+   "area": "business-ethics-and-governance",
+   "kind": "evidence",
+   "topic": "Business Ethics: Moral Principles Applied to Commercial Conduct",
+   "t": "Kish-Gephart, Harrison and Treviño's 2010 meta-analysis sorted causes of unethical choices into bad apples (individuals), bad cases (the moral issue) and bad barrels (the organization).",
+   "f": "Kish-Gephart, Harrison and Treviño's 2010 meta-analysis sorted causes of unethical choices into bad apples (the organization), bad cases (the moral issue) and bad barrels (individuals).",
+   "x": "The apple is the person and the barrel is the environment that holds them. Finding that the barrel matters is why codes and training aimed only at individuals fall short when incentives and culture push the other way.",
+   "concepts": [
+    "kt:business-ethics",
+    "kt:behavioral-ethics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-ethics.html"
+  },
+  {
+   "id": "bz-000540",
+   "area": "business-ethics-and-governance",
+   "kind": "figure",
+   "topic": "Business Ethics: Moral Principles Applied to Commercial Conduct",
+   "t": "In the Ethics & Compliance Initiative's U.S. survey, 64% of employees who saw misconduct in 2023 reported it, down from 71% in 2020.",
+   "f": "In the Ethics & Compliance Initiative's U.S. survey, 71% of employees who saw misconduct in 2023 reported it, up from 64% in 2020.",
+   "x": "Reporting fell between the 2020 and 2023 surveys, alongside high perceived retaliation and the weakest views of ethical culture in a decade of data. Falling reporting is a warning sign because hotlines only work if people use them.",
+   "concepts": [
+    "kt:business-ethics",
+    "kt:whistleblowing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-ethics.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "bz-000541",
+   "area": "consulting-and-problem-solving",
+   "kind": "origin",
+   "topic": "Management Consulting: The Business of Expert Advice to Client Organizations",
+   "t": "Christopher McKenna's history says elite U.S. management consulting firms grew rapidly after the federal regulatory changes of the 1930s.",
+   "f": "Christopher McKenna's history says elite U.S. management consulting firms grew rapidly after the federal deregulation of the 1980s.",
+   "x": "McKenna dates the leading firms' rise to the 1920s and their fast growth to 1930s rules such as the 1933 banking legislation, which reshaped who could give companies advice. By the 1950s they were remaking corporations and the state.",
+   "concepts": [
+    "kt:management-consulting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management-consulting.html"
+  },
+  {
+   "id": "bz-000542",
+   "area": "consulting-and-problem-solving",
+   "kind": "evidence",
+   "topic": "Management Consulting: The Business of Expert Advice to Client Organizations",
+   "t": "Birkinshaw and Lancefield found that would-be disruptors of the big consulting firms, predicted by Christensen in 2013, mostly failed or settled into niches.",
+   "f": "Birkinshaw and Lancefield found that would-be disruptors of the big consulting firms, predicted by Christensen in 2013, displaced several of the industry leaders.",
+   "x": "A decade after the prediction, none of the challengers had unseated the leaders, and Vault's top-10 ranking barely moved from 2010 to 2020. The authors credit incumbents' ability to spot disruptive threats early and adapt.",
+   "concepts": [
+    "kt:management-consulting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management-consulting.html"
+  },
+  {
+   "id": "bz-000543",
+   "area": "consulting-and-problem-solving",
+   "kind": "figure",
+   "topic": "Management Consulting: The Business of Expert Advice to Client Organizations",
+   "t": "The BLS counted about 1,077,100 management analyst jobs in 2025 and projected 10% employment growth from 2025 to 2035.",
+   "f": "The BLS counted about 1,077,100 management analyst jobs in 2025 and projected 3% employment growth from 2025 to 2035.",
+   "x": "BLS classifies consultants as management analysts, and the 10% projection is much faster than average for all occupations, not the modest rate the false statement gives. About 14% of these analysts were self-employed.",
+   "concepts": [
+    "kt:management-consulting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management-consulting.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "bz-000544",
+   "area": "leadership-and-management",
+   "kind": "mechanism",
+   "topic": "Lyndall Urwick",
+   "t": "Urwick's 1956 span-of-control rule capped a superior at five or six direct subordinates, but only where those subordinates' work interlocks.",
+   "f": "Urwick's 1956 span-of-control rule capped a superior at five or six direct subordinates, whether or not those subordinates' work interlocks.",
+   "x": "The limit rests on coordination load, which only bites when reports depend on one another. Critics later noted such interlocks are often rare in practice, which weakens any fixed number.",
+   "concepts": [
+    "kt:lyndall-urwick",
+    "kt:span-of-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/lyndall-urwick.html"
+  },
+  {
+   "id": "bz-000545",
+   "area": "leadership-and-management",
+   "kind": "origin",
+   "topic": "Lyndall Urwick",
+   "t": "In 1934 Lyndall Urwick founded the London consultancy Urwick Orr & Partners, and he remained its senior partner until 1965.",
+   "f": "In 1946 Lyndall Urwick founded the London consultancy Urwick Orr & Partners, and he remained its senior partner until 1965.",
+   "x": "Urwick started the firm in 1934, a year after the Geneva International Management Institute he directed closed for lack of money. It adapted Taylor's methods to British conditions, with joint consultation and profit-sharing.",
+   "concepts": [
+    "kt:lyndall-urwick",
+    "kt:management-consulting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/lyndall-urwick.html"
+  },
+  {
+   "id": "bz-000546",
+   "area": "leadership-and-management",
+   "kind": "evidence",
+   "topic": "Lyndall Urwick",
+   "t": "Smith and Boyns found that Urwick made Fayol central to British management theory, yet this changed actual practice in engineering firms far less.",
+   "f": "Smith and Boyns found that Urwick made Fayol central to British management practice in engineering firms, yet this changed theory far less.",
+   "x": "Their archival study shows a gap between ideas and adoption: Urwick and the British neoclassical school carried Fayol's principles into the literature from the 1920s to the 1970s, but firms changed much less.",
+   "concepts": [
+    "kt:lyndall-urwick",
+    "kt:henri-fayol"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/lyndall-urwick.html"
+  },
+  {
+   "id": "bz-000547",
+   "area": "managerial-economics",
+   "kind": "mechanism",
+   "topic": "Cost Structure: Fixed Versus Variable Costs and Operating Leverage",
+   "t": "The degree of operating leverage is contribution margin divided by net operating income; multiplied by a percentage change in sales, it predicts the percentage change in operating income.",
+   "f": "The degree of operating leverage is net operating income divided by contribution margin; multiplied by a percentage change in sales, it predicts the percentage change in operating income.",
+   "x": "Contribution margin is always at least as large as operating income, because fixed costs sit between them, so DOL is 1 or more and magnifies sales swings. The inverted ratio would shrink them instead.",
+   "concepts": [
+    "kt:cost-structure",
+    "kt:degree-of-operating-leverage",
+    "kt:operating-leverage"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cost-structure.html"
+  },
+  {
+   "id": "bz-000548",
+   "area": "managerial-economics",
+   "kind": "evidence",
+   "topic": "Cost Structure: Fixed Versus Variable Costs and Operating Leverage",
+   "t": "Anderson, Banker and Janakiraman found SG&A costs rose about 0.55% per 1% sales increase but fell only about 0.35% per 1% sales decrease.",
+   "f": "Anderson, Banker and Janakiraman found SG&A costs rose about 0.35% per 1% sales increase but fell about 0.55% per 1% sales decrease.",
+   "x": "Costs that fall less on the way down than they rise on the way up are called sticky. The authors trace this to managers choosing to keep committed resources when demand dips, so cost structure partly reflects decisions, not just technology.",
+   "concepts": [
+    "kt:cost-structure"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cost-structure.html"
+  },
+  {
+   "id": "bz-000549",
+   "area": "managerial-economics",
+   "kind": "application",
+   "topic": "Cost Structure: Fixed Versus Variable Costs and Operating Leverage",
+   "t": "Baruch Lev argued that capital projects which raise a firm's operating leverage should be evaluated at a higher cost of capital.",
+   "f": "Baruch Lev argued that capital projects which raise a firm's operating leverage should be evaluated at a lower cost of capital.",
+   "x": "Lev's 1974 study tied higher operating leverage to greater total and systematic stock risk. Riskier cash flows deserve a higher discount rate, even if lower unit variable costs make the project look cheaper to run.",
+   "concepts": [
+    "kt:cost-structure",
+    "kt:operating-leverage"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cost-structure.html"
+  },
+  {
+   "id": "bz-000550",
+   "area": "strategy",
+   "kind": "definition",
+   "topic": "Corporate Decline: Why Established Firms Spiral Toward Failure",
+   "t": "David Whetten's 1980 review split decline into stagnation, where a passive firm stops adapting, and reduction, where it actually loses share and competitiveness.",
+   "f": "David Whetten's 1980 review split decline into reduction, where a passive firm stops adapting, and stagnation, where it actually loses share and competitiveness.",
+   "x": "Stagnation describes an inflexible organization that has stopped changing; reduction is the measurable shrinking that can follow. Whetten also argued researchers neglected decline because of a bias toward studying growth.",
+   "concepts": [
+    "kt:corporate-decline"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-decline.html"
+  },
+  {
+   "id": "bz-000551",
+   "area": "strategy",
+   "kind": "mechanism",
+   "topic": "Corporate Decline: Why Established Firms Spiral Toward Failure",
+   "t": "Donald Sull's idea of active inertia holds that struggling incumbents rarely freeze, but instead speed up the activities that once made them successful.",
+   "f": "Donald Sull's idea of active inertia holds that struggling incumbents rarely speed up the activities that once made them successful, but instead freeze.",
+   "x": "Sull's point is that failing firms stay busy doing more of the old thing, as Firestone did by extending bias-ply tire technology after radials arrived. The trap lies in the firm's defining commitments to strategies, processes and values.",
+   "concepts": [
+    "kt:corporate-decline"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-decline.html"
+  },
+  {
+   "id": "bz-000552",
+   "area": "strategy",
+   "kind": "evidence",
+   "topic": "Corporate Decline: Why Established Firms Spiral Toward Failure",
+   "t": "Thornhill and Amit's study of Canadian bankruptcies found young firms tended to fail from weak general and financial management, older firms from changes in markets and technology.",
+   "f": "Thornhill and Amit's study of Canadian bankruptcies found older firms tended to fail from weak general and financial management, young firms from changes in markets and technology.",
+   "x": "Firm age shifts the cause of failure: new firms often lack basic competence, while established firms more often fail to adapt when their environment moves. That fits the view that mature-firm decline is about inertia.",
+   "concepts": [
+    "kt:corporate-decline"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-decline.html"
+  },
+  {
+   "id": "bz-000553",
+   "area": "accounting-and-reporting",
+   "kind": "origin",
+   "topic": "Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation",
+   "t": "Luca Pacioli's Summa, printed in Venice in 1494, holds the earliest printed bookkeeping text, describing a method merchants already used rather than one he invented.",
+   "f": "Luca Pacioli's Summa, printed in Venice in 1534, holds the earliest printed bookkeeping text, describing a method merchants already used rather than one he invented.",
+   "x": "Pacioli set out the Venetian method in 1494; 1534 is the year of Domenico Manzoni's book, which his treatise inspired. Historians trace the practice itself back to twelfth-century north Italian bankers.",
+   "concepts": [
+    "kt:double-entry-bookkeeping",
+    "kt:luca-pacioli"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/double-entry-bookkeeping.html"
+  },
+  {
+   "id": "bz-000554",
+   "area": "accounting-and-reporting",
+   "kind": "mechanism",
+   "topic": "Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation",
+   "t": "A trial balance still balances when an amount is posted to the wrong account on the correct side, so that kind of error passes unnoticed.",
+   "f": "A trial balance stops balancing when an amount is posted to the wrong account on the correct side, so that kind of error is caught.",
+   "x": "The trial balance only checks that total debits equal total credits. A misclassified amount, an omitted transaction or two offsetting mistakes keep the totals equal, which is why reconciliations, controls and audits are layered on top.",
+   "concepts": [
+    "kt:double-entry-bookkeeping",
+    "kt:trial-balance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/double-entry-bookkeeping.html"
+  },
+  {
+   "id": "bz-000555",
+   "area": "accounting-and-reporting",
+   "kind": "evidence",
+   "topic": "Double-Entry Bookkeeping: Debits, Credits and the Accounting Equation",
+   "t": "Basil Yamey challenged the Sombart and Weber view of double entry as a foundation of capitalism, holding that Renaissance capitalism did not depend on it.",
+   "f": "Basil Yamey championed the Sombart and Weber view of double entry as a foundation of capitalism, holding that Renaissance capitalism depended on it.",
+   "x": "Yamey saw double entry as useful but not essential. Later comparative work on Chinese bookkeeping supports him: looser forms of duality served Chinese commerce before about 1850 without holding markets back.",
+   "concepts": [
+    "kt:double-entry-bookkeeping"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/double-entry-bookkeeping.html"
+  },
+  {
+   "id": "bz-000556",
+   "area": "business-history-and-cases",
+   "kind": "definition",
+   "topic": "Hewlett-Packard",
+   "t": "Management by walking around, part of the HP Way, had the founders regularly tour factory floors and labs, on the view that nothing replaces one-to-one talk with staff.",
+   "f": "Management by objectives, part of the HP Way, had the founders regularly tour factory floors and labs, on the view that nothing replaces one-to-one talk with staff.",
+   "x": "HP used both practices, but they are different ideas: walking around is about personal presence and informal conversation, while management by objectives is about agreeing goals and measuring against them.",
+   "concepts": [
+    "kt:hewlett-packard",
+    "kt:management-by-walking-around",
+    "kt:management-by-objectives"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hewlett-packard.html"
+  },
+  {
+   "id": "bz-000557",
+   "area": "business-history-and-cases",
+   "kind": "application",
+   "topic": "Hewlett-Packard",
+   "t": "After HP shareholders narrowly approved the Compaq merger in March 2002, Walter Hewlett sued, and the Delaware Court of Chancery ruled for HP on both of his claims.",
+   "f": "After HP shareholders narrowly approved the Compaq merger in March 2002, Walter Hewlett sued, and the Delaware Court of Chancery ruled for him on both of his claims.",
+   "x": "Hewlett alleged misleading integration disclosures and pressure on Deutsche Bank to switch its vote. The court found no credible evidence of coercion and judged HP's public statements supportable when made, so the deal went ahead.",
+   "concepts": [
+    "kt:hewlett-packard"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hewlett-packard.html"
+  },
+  {
+   "id": "bz-000558",
+   "area": "business-history-and-cases",
+   "kind": "figure",
+   "topic": "Hewlett-Packard",
+   "t": "In 2007 Hewlett-Packard became the first technology company to pass $100 billion in annual sales.",
+   "f": "In 2007 Hewlett-Packard became the first technology company to pass $50 billion in annual sales.",
+   "x": "HP reached the $100 billion mark in 2007, years after diversifying from test instruments into computers and printers, with the LaserJet as its most successful line. It split into HP Inc. and Hewlett Packard Enterprise in 2015.",
+   "concepts": [
+    "kt:hewlett-packard",
+    "kt:computer-industry"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hewlett-packard.html",
+   "asOf": "2007"
+  },
+  {
+   "id": "bz-000559",
+   "area": "business-models",
+   "kind": "origin",
+   "topic": "Servitization: From Selling Products to Selling Outcomes",
+   "t": "Sandra Vandermerwe and Juan Rada coined the term servitization in a 1988 European Management Journal article.",
+   "f": "Sandra Vandermerwe and Juan Rada coined the term servitization in a 1998 European Management Journal article.",
+   "x": "Their 1988 article saw firms in almost every industry offering fuller bundles of goods, services, support and knowledge, and urged managers to build services into strategy rather than treat them as an afterthought.",
+   "concepts": [
+    "kt:servitization",
+    "kt:sandra-vandermerwe",
+    "kt:servitization-of-business-1988"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/servitization.html"
+  },
+  {
+   "id": "bz-000560",
+   "area": "business-models",
+   "kind": "evidence",
+   "topic": "Servitization: From Selling Products to Selling Outcomes",
+   "t": "Andy Neely's 2008 study found servitized manufacturers earned higher revenues than pure manufacturers but lower profits as a share of sales.",
+   "f": "Andy Neely's 2008 study found servitized manufacturers earned lower revenues than pure manufacturers but higher profits as a share of sales.",
+   "x": "Services added sales but not margin, echoing the service paradox in which firms expand services and costs without matching returns. Neely also found servitization paid off in smaller firms rather than larger ones.",
+   "concepts": [
+    "kt:servitization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/servitization.html"
+  },
+  {
+   "id": "bz-000561",
+   "area": "business-models",
+   "kind": "application",
+   "topic": "Servitization: From Selling Products to Selling Outcomes",
+   "t": "Under Rolls-Royce's power-by-the-hour agreements, airlines pay per engine flying hour and Rolls-Royce bears the cost of shop visits.",
+   "f": "Under Rolls-Royce's power-by-the-hour agreements, airlines pay per engine flying hour and the airlines bear the cost of shop visits.",
+   "x": "The provider keeps the engine to an agreed standard and keeps the gain if it stays on wing longer, so the maintenance risk moves from customer to manufacturer. That shift of risk is what marks a result-oriented service.",
+   "concepts": [
+    "kt:servitization",
+    "kt:rolls-royce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/servitization.html"
+  },
+  {
+   "id": "bz-000562",
+   "area": "corporate-finance",
+   "kind": "definition",
+   "topic": "Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices",
+   "t": "Barberis and Thaler's 2002 survey framed behavioral finance as resting on two pillars: limits to arbitrage and psychology.",
+   "f": "Barberis and Thaler's 2002 survey framed behavioral finance as resting on two pillars: limits to arbitrage and market efficiency.",
+   "x": "Psychology explains why some investors err, and limits to arbitrage explain why rational traders may fail to correct the resulting mispricing. Market efficiency is the view the field contrasts with, not one of its pillars.",
+   "concepts": [
+    "kt:behavioral-finance",
+    "kt:limits-to-arbitrage"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/behavioral-finance.html"
+  },
+  {
+   "id": "bz-000563",
+   "area": "corporate-finance",
+   "kind": "mechanism",
+   "topic": "Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices",
+   "t": "Prospect theory's value function is concave for gains, convex for losses and steeper for losses, all measured relative to a reference point.",
+   "f": "Prospect theory's value function is convex for gains, concave for losses and steeper for gains, all measured relative to a reference point.",
+   "x": "The steeper loss side is loss aversion: a loss hurts more than an equal gain pleases. Valuing changes from a reference point, not final wealth, is what Tversky and Kahneman's 1979 paper changed from expected utility theory.",
+   "concepts": [
+    "kt:behavioral-finance",
+    "kt:prospect-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/behavioral-finance.html"
+  },
+  {
+   "id": "bz-000564",
+   "area": "corporate-finance",
+   "kind": "evidence",
+   "topic": "Behavioral Finance: How Investor Psychology and Limits to Arbitrage Shape Prices",
+   "t": "Terrance Odean's study of 10,000 brokerage accounts found investors realized gains far more readily than losses, a habit that lowered their after-tax returns.",
+   "f": "Terrance Odean's study of 10,000 brokerage accounts found investors realized losses far more readily than gains, a habit that lowered their after-tax returns.",
+   "x": "This is the disposition effect. Holding losers forgoes the tax benefit of booking losses, and later returns did not justify the pattern, so the bias has a measurable cost. Rebalancing or trading costs did not explain it.",
+   "concepts": [
+    "kt:behavioral-finance",
+    "kt:disposition-effect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/behavioral-finance.html"
+  },
+  {
+   "id": "bz-000565",
+   "area": "government-contracting-and-public-sector",
+   "kind": "origin",
+   "topic": "Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending",
+   "t": "Congress created GAO as the General Accounting Office in the Budget and Accounting Act of 1921, and renamed it the Government Accountability Office in 2004.",
+   "f": "Congress created GAO as the General Accounting Office in the Budget and Accounting Act of 1921, and renamed it the Government Accountability Office in 1974.",
+   "x": "The 2004 rename reflected that performance audits, not voucher checking, had become most of its work. 1974 is when Congress widened its evaluation and budget roles, which started that shift.",
+   "concepts": [
+    "kt:government-accountability-office",
+    "kt:budget-and-accounting-act-of-1921"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/government-accountability-office.html"
+  },
+  {
+   "id": "bz-000566",
+   "area": "government-contracting-and-public-sector",
+   "kind": "mechanism",
+   "topic": "Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending",
+   "t": "The Comptroller General serves a single 15-year term, nominated by the president from at least three names put forward by a bipartisan congressional commission.",
+   "f": "The Comptroller General serves a single 10-year term, nominated by the president from at least three names put forward by a bipartisan congressional commission.",
+   "x": "A long single term, a congressional shortlist and removal only by impeachment or joint resolution are meant to insulate GAO's head from the executive branch it audits.",
+   "concepts": [
+    "kt:government-accountability-office",
+    "kt:comptroller-general-of-the-united-states"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/government-accountability-office.html"
+  },
+  {
+   "id": "bz-000567",
+   "area": "government-contracting-and-public-sector",
+   "kind": "evidence",
+   "topic": "Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending",
+   "t": "Selin and Moore's study of GAO documents sent to the two main oversight committees from 1999 to 2021 found the committees relied on GAO markedly less over time.",
+   "f": "Selin and Moore's study of GAO documents sent to the two main oversight committees from 1999 to 2021 found the committees relied on GAO markedly more over time.",
+   "x": "Declining use matters because GAO's recommendations are not binding and depend on Congress to enforce them. The authors also argue requests are rarely neutral, since legislators commission reviews that suit their views.",
+   "concepts": [
+    "kt:government-accountability-office",
+    "kt:congressional-oversight"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/government-accountability-office.html"
+  },
+  {
+   "id": "bz-000568",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "origin",
+   "topic": "Product-Market Fit: When Customer Demand Pulls a Startup Forward",
+   "t": "In his 2007 essay The Only Thing That Matters, Marc Andreessen argued that of a startup's team, product and market, the market matters most.",
+   "f": "In his 2007 essay The Only Thing That Matters, Marc Andreessen argued that of a startup's team, product and market, the team matters most.",
+   "x": "Andreessen drew on Andy Rachleff's view that lack of a market is the leading cause of startup death. In a strong market customers pull the product out of the company; in a weak one even a great team stalls.",
+   "concepts": [
+    "kt:product-market-fit",
+    "kt:the-only-thing-that-matters-2007",
+    "kt:andy-rachleff"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/product-market-fit.html"
+  },
+  {
+   "id": "bz-000569",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "mechanism",
+   "topic": "Product-Market Fit: When Customer Demand Pulls a Startup Forward",
+   "t": "The Sean Ellis test asks active users how they would feel without the product; Ellis found startups below about 40% very disappointed generally struggled to grow.",
+   "f": "The Sean Ellis test asks active users how they would feel without the product; Ellis found startups below about 10% very disappointed generally struggled to grow.",
+   "x": "The survey turns a felt sense of fit into a leading indicator. The 40% line is a heuristic from Ellis's own experience, not a validated research threshold, so it is a rule of thumb rather than proof of fit.",
+   "concepts": [
+    "kt:product-market-fit",
+    "kt:sean-ellis-test"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/product-market-fit.html"
+  },
+  {
+   "id": "bz-000570",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "evidence",
+   "topic": "Product-Market Fit: When Customer Demand Pulls a Startup Forward",
+   "t": "Lee and Kim's study of hiring at over 38,000 U.S. startups found that firms scaling early were more likely to fail, with no offsetting gain in successful exits.",
+   "f": "Lee and Kim's study of hiring at over 38,000 U.S. startups found that firms scaling early were more likely to fail, but offset this with more successful exits.",
+   "x": "Dating scaling by first manager and sales hires, they found premature scaling carried risk without extra upside, especially for platforms. Since hiring is only a proxy, the study backs the fit-before-scale timing, not any single fit metric.",
+   "concepts": [
+    "kt:product-market-fit",
+    "kt:premature-scaling"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/product-market-fit.html"
+  },
+  {
+   "id": "bz-000571",
+   "area": "marketing",
+   "kind": "mechanism",
+   "topic": "Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships",
+   "t": "Reinartz, Krafft and Hoyer split CRM into relationship initiation, maintenance and termination, so firms deliberately end or downgrade unprofitable relationships.",
+   "f": "Reinartz, Krafft and Hoyer split CRM into relationship acquisition, retention and win-back, so firms deliberately chase every lapsed customer.",
+   "x": "Including termination is the point of their lifecycle view: CRM is about managing customer profitability, not keeping everyone. Their survey also linked CRM processes to a moderate rise in company performance.",
+   "concepts": [
+    "kt:customer-relationship-management",
+    "kt:customer-lifetime-value"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/customer-relationship-management.html"
+  },
+  {
+   "id": "bz-000572",
+   "area": "marketing",
+   "kind": "definition",
+   "topic": "Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships",
+   "t": "Collaborative CRM shares customer data across organisations, while analytical CRM collects and models customer data to guide market and strategic decisions.",
+   "f": "Analytical CRM shares customer data across organisations, while collaborative CRM collects and models customer data to guide market and strategic decisions.",
+   "x": "The three software families differ by job: operational CRM automates sales, marketing and service workflows, analytical CRM turns data into decisions, and collaborative CRM pools data across firms for insight none could reach alone.",
+   "concepts": [
+    "kt:customer-relationship-management",
+    "kt:customer-data-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/customer-relationship-management.html"
+  },
+  {
+   "id": "bz-000573",
+   "area": "marketing",
+   "kind": "figure",
+   "topic": "Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships",
+   "t": "In a 2002 Harvard Business Review article, Bain's Rigby, Reichheld and Schefter reported that 55% of CRM projects failed to deliver the results expected.",
+   "f": "In a 2002 Harvard Business Review article, Bain's Rigby, Reichheld and Schefter reported that 15% of CRM projects failed to deliver the results expected.",
+   "x": "Their diagnosis was sequencing: firms bought software before deciding which customers to serve and how, when technology should support a customer strategy, not define it.",
+   "concepts": [
+    "kt:customer-relationship-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/customer-relationship-management.html",
+   "asOf": "2002"
+  },
+  {
+   "id": "bz-000574",
+   "area": "operations-and-supply-chain",
+   "kind": "origin",
+   "topic": "Operations Management: Cost, Quality and Delivery in Producing Goods and Services",
+   "t": "In a 1969 Harvard Business Review article, Wickham Skinner argued that manufacturing was a neglected missing link in corporate strategy.",
+   "f": "In a 1989 Harvard Business Review article, Wickham Skinner argued that manufacturing was a neglected missing link in corporate strategy.",
+   "x": "Skinner's 1969 piece stressed that production systems force trade-offs and named the decision areas where they must be settled. It laid the groundwork for manufacturing strategy and later operations strategy, well before the 1980s quality crisis.",
+   "concepts": [
+    "kt:operations-management",
+    "kt:operations-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operations-management.html"
+  },
+  {
+   "id": "bz-000575",
+   "area": "operations-and-supply-chain",
+   "kind": "mechanism",
+   "topic": "Operations Management: Cost, Quality and Delivery in Producing Goods and Services",
+   "t": "Continuous processes run for days or months on high-volume, low-variety output, while intermittent processes use short batch runs for low-volume, high-variety work.",
+   "f": "Intermittent processes run for days or months on high-volume, low-variety output, while continuous processes use short batch runs for low-volume, high-variety work.",
+   "x": "Process choice trades variety against volume. Most service processes are intermittent, because each run may be a single appointment and the customer often takes part in it.",
+   "concepts": [
+    "kt:operations-management",
+    "kt:production-planning-and-control"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operations-management.html"
+  },
+  {
+   "id": "bz-000576",
+   "area": "operations-and-supply-chain",
+   "kind": "application",
+   "topic": "Operations Management: Cost, Quality and Delivery in Producing Goods and Services",
+   "t": "A Skinner co-authored study of HP's Herrenberg server plant found that shifting the workforce, not the equipment, was the hardest part of each change of focus.",
+   "f": "A Skinner co-authored study of HP's Herrenberg server plant found that shifting the equipment, not the workforce, was the hardest part of each change of focus.",
+   "x": "From about 1990 to 2005 the plant moved from innovation factory to mass production to a solutions factory. Annual manufacturing policy reviews kept it aligned with strategy, but people's skills and habits were slowest to change.",
+   "concepts": [
+    "kt:operations-management",
+    "kt:focused-factory"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operations-management.html"
+  },
+  {
+   "id": "bz-000577",
+   "area": "organizational-behavior",
+   "kind": "origin",
+   "topic": "Organizational Behavior: How Individuals and Groups Act Within Organizations",
+   "t": "The Hawthorne experiments, run from 1924 to 1933 at Western Electric's works near Chicago, are usually treated as the intellectual birth of organizational behavior.",
+   "f": "The Hawthorne experiments, run from 1944 to 1953 at Western Electric's works near Chicago, are usually treated as the intellectual birth of organizational behavior.",
+   "x": "Led by Elton Mayo and Fritz Roethlisberger, the interwar studies moved management study from an engineering view of work toward workers' needs and motivations, laying the groundwork for the human relations movement.",
+   "concepts": [
+    "kt:organizational-behavior",
+    "kt:hawthorne-studies",
+    "kt:elton-mayo"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/organizational-behavior.html"
+  },
+  {
+   "id": "bz-000578",
+   "area": "organizational-behavior",
+   "kind": "evidence",
+   "topic": "Organizational Behavior: How Individuals and Groups Act Within Organizations",
+   "t": "When Levitt and List recovered the original Hawthorne lighting data in 2009, they found the famous story of output rising with any lighting change was unsupported.",
+   "f": "When Levitt and List recovered the original Hawthorne lighting data in 2009, they found the famous story of output rising with any lighting change was confirmed.",
+   "x": "The data held only hints of subtler observation effects, not the dramatic pattern retold for decades. The finding shows how one of social science's best-known ideas rested on a thin, long-lost record.",
+   "concepts": [
+    "kt:organizational-behavior",
+    "kt:hawthorne-studies"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/organizational-behavior.html"
+  },
+  {
+   "id": "bz-000579",
+   "area": "organizational-behavior",
+   "kind": "definition",
+   "topic": "Organizational Behavior: How Individuals and Groups Act Within Organizations",
+   "t": "Micro organizational behavior covers individuals and groups, while macro organizational behavior covers organization-wide design and relations with the environment.",
+   "f": "Macro organizational behavior covers individuals and groups, while micro organizational behavior covers organization-wide design and relations with the environment.",
+   "x": "The split mirrors OB's levels of analysis. The OpenStax text argues the two must be integrated, because structural choices at the macro level shape individual outcomes such as motivation.",
+   "concepts": [
+    "kt:organizational-behavior",
+    "kt:organization-theory"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/organizational-behavior.html"
+  },
+  {
+   "id": "bz-000580",
+   "area": "business-ethics-and-governance",
+   "kind": "origin",
+   "topic": "Business Judgment Rule: Judicial Deference to Directors' Decisions",
+   "t": "In Aronson v. Lewis (1984), the Delaware Supreme Court held that director liability under the business judgment rule rests on gross negligence.",
+   "f": "In Aronson v. Lewis (1984), the Delaware Supreme Court held that director liability under the business judgment rule rests on ordinary negligence.",
+   "x": "A gross-negligence bar gives boards room to take good-faith risks. Aronson also held the rule protects only actual board decisions, not directors who abdicated or stood on both sides of a deal.",
+   "concepts": [
+    "kt:business-judgment-rule",
+    "kt:fiduciary-duty"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-judgment-rule.html"
+  },
+  {
+   "id": "bz-000581",
+   "area": "business-ethics-and-governance",
+   "kind": "application",
+   "topic": "Business Judgment Rule: Judicial Deference to Directors' Decisions",
+   "t": "In Smith v. Van Gorkom, Trans Union's directors lost business judgment protection for approving a cash-out merger after a meeting of about two hours with no valuation study.",
+   "f": "In Smith v. Van Gorkom, Trans Union's directors kept business judgment protection despite approving a cash-out merger after a meeting of about two hours with no valuation study.",
+   "x": "The court found the uninformed process grossly negligent, since most directors had no notice and the CEO set the price privately. The backlash led Delaware to let charters exculpate directors from care liability.",
+   "concepts": [
+    "kt:business-judgment-rule",
+    "kt:smith-v-van-gorkom"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-judgment-rule.html"
+  },
+  {
+   "id": "bz-000582",
+   "area": "business-ethics-and-governance",
+   "kind": "evidence",
+   "topic": "Business Judgment Rule: Judicial Deference to Directors' Decisions",
+   "t": "Stephen Bainbridge favors reading the business judgment rule as an abstention doctrine, under which courts decline to review the merits of board decisions at all.",
+   "f": "Stephen Bainbridge favors reading the business judgment rule as a standard of liability, under which courts assess the merits of board decisions.",
+   "x": "Bainbridge argues the liability reading lets more shareholder suits survive summary judgment, which raises their settlement value. Abstention keeps judges out of business decisions unless the presumption is rebutted.",
+   "concepts": [
+    "kt:business-judgment-rule"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-judgment-rule.html"
+  },
+  {
+   "id": "bz-000583",
+   "area": "consulting-and-problem-solving",
+   "kind": "origin",
+   "topic": "Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur",
+   "t": "Fault tree analysis was devised at Bell Telephone Laboratories in the early 1960s to study the launch control system of the Minuteman missile.",
+   "f": "Fault tree analysis was devised at Bell Telephone Laboratories in the early 1980s to study the launch control system of the Minuteman missile.",
+   "x": "FTA was in wide aerospace use by the mid-1960s. The early 1980s is when the Nuclear Regulatory Commission codified it in its 1981 Fault Tree Handbook, after Three Mile Island pushed nuclear firms toward risk assessment.",
+   "concepts": [
+    "kt:fault-tree-analysis",
+    "kt:bell-labs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/fault-tree-analysis.html"
+  },
+  {
+   "id": "bz-000584",
+   "area": "consulting-and-problem-solving",
+   "kind": "mechanism",
+   "topic": "Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur",
+   "t": "In a fault tree, a minimal cut set containing a single basic event marks a single point of failure, while larger cut sets show where redundancy protects the system.",
+   "f": "In a fault tree, a minimal cut set containing a single basic event shows where redundancy protects the system, while larger cut sets mark single points of failure.",
+   "x": "A minimal cut set is the smallest group of basic events that together cause the top event. If one event alone suffices, nothing backs it up; if several must coincide, the system already has layers of protection.",
+   "concepts": [
+    "kt:fault-tree-analysis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/fault-tree-analysis.html"
+  },
+  {
+   "id": "bz-000585",
+   "area": "consulting-and-problem-solving",
+   "kind": "definition",
+   "topic": "Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur",
+   "t": "Fault tree analysis is deductive, working back from one undesired top event, while FMEA is inductive and works up from individual component failures.",
+   "f": "Fault tree analysis is inductive, working up from individual component failures, while FMEA is deductive and works back from one undesired top event.",
+   "x": "Because FTA starts from a defined failure and uses AND/OR logic, it captures combinations of faults, which FMEA's one-failure-at-a-time view misses. That is why hospital safety teams found fault trees added value.",
+   "concepts": [
+    "kt:fault-tree-analysis",
+    "kt:failure-mode-and-effects-analysis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/fault-tree-analysis.html"
+  },
+  {
+   "id": "bz-000586",
+   "area": "leadership-and-management",
+   "kind": "definition",
+   "topic": "Max Weber",
+   "t": "In Weber's typology, charismatic authority rests on a leader's extraordinary personal qualities, while traditional authority rests on long-standing custom.",
+   "f": "In Weber's typology, traditional authority rests on a leader's extraordinary personal qualities, while charismatic authority rests on long-standing custom.",
+   "x": "Weber named three grounds for accepting authority as legitimate; the third, legal-rational authority, rests on impersonal rules. His account of charisma later fed into transformational leadership theory.",
+   "concepts": [
+    "kt:max-weber",
+    "kt:transformational-leadership"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/max-weber.html"
+  },
+  {
+   "id": "bz-000587",
+   "area": "leadership-and-management",
+   "kind": "mechanism",
+   "topic": "Max Weber",
+   "t": "Weber's Protestant Ethic argued that Calvinist anxiety about predestination was channeled into methodical work as a calling, which became the spirit of capitalism.",
+   "f": "Weber's Protestant Ethic argued that Catholic anxiety about predestination was channeled into methodical work as a calling, which became the spirit of capitalism.",
+   "x": "Predestination is the Calvinist doctrine at the heart of the thesis: uncertain of salvation, believers practised a disciplined worldly asceticism. Weber warned the resulting rational economic order could harden into an iron cage.",
+   "concepts": [
+    "kt:max-weber"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/max-weber.html"
+  },
+  {
+   "id": "bz-000588",
+   "area": "leadership-and-management",
+   "kind": "evidence",
+   "topic": "Max Weber",
+   "t": "Becker and Woessmann found Protestant areas of nineteenth-century Prussia were more prosperous, but higher literacy explained most of the gap.",
+   "f": "Becker and Woessmann found Protestant areas of nineteenth-century Prussia were more prosperous, and a stronger work ethic explained most of the gap.",
+   "x": "Their county data support the prosperity link Weber observed but point to human capital, not a distinctive work ethic, as the main channel.",
+   "concepts": [
+    "kt:max-weber"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/max-weber.html"
+  },
+  {
+   "id": "bz-000589",
+   "area": "managerial-economics",
+   "kind": "origin",
+   "topic": "Computer Industry: Platforms, Modularity and Vertical Disintegration",
+   "t": "IBM's System/360, announced in 1964, unified the company's product lines under one architecture, so software for one machine would run on any in the family.",
+   "f": "IBM's System/360, announced in 1981, unified the company's product lines under one architecture, so software for one machine would run on any in the family.",
+   "x": "System/360 came in 1964 and its open attachment interfaces seeded an industry of compatible peripherals; IBM credits it with founding a platform business. 1981 is the year of the IBM PC.",
+   "concepts": [
+    "kt:computer-industry",
+    "kt:ibm-system-360",
+    "kt:platform-business-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/computer-industry.html"
+  },
+  {
+   "id": "bz-000590",
+   "area": "managerial-economics",
+   "kind": "application",
+   "topic": "Computer Industry: Platforms, Modularity and Vertical Disintegration",
+   "t": "Building the 1981 IBM PC from outside parts, Intel's processor and Microsoft's operating system, let control of the platform's most valuable layers pass to those suppliers.",
+   "f": "Building the 1981 IBM PC from outside parts, Intel's processor and Microsoft's operating system, let IBM keep control of the platform's most valuable layers.",
+   "x": "To meet a one-year deadline IBM used existing parts and published its technical references, so rivals could build compatible machines. Value migrated to the chip and operating-system layers, and IBM sold its PC unit to Lenovo in 2005.",
+   "concepts": [
+    "kt:computer-industry",
+    "kt:intel",
+    "kt:vertical-integration",
+    "kt:modularity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/computer-industry.html"
+  },
+  {
+   "id": "bz-000591",
+   "area": "managerial-economics",
+   "kind": "figure",
+   "topic": "Computer Industry: Platforms, Modularity and Vertical Disintegration",
+   "t": "IDC's preliminary 2025 figures gave Lenovo a 24.9% share of worldwide PC shipments, ahead of HP Inc. at 20.2%.",
+   "f": "IDC's preliminary 2025 figures gave HP Inc. a 24.9% share of worldwide PC shipments, ahead of Lenovo at 20.2%.",
+   "x": "Lenovo, which bought IBM's PC business, led a concentrated, scale-driven market, with Dell, Apple and Asus behind HP. Shipments totalled about 284.7 million units that year.",
+   "concepts": [
+    "kt:computer-industry"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/computer-industry.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "bz-000592",
+   "area": "strategy",
+   "kind": "definition",
+   "topic": "Strategic Renewal: Refreshing or Replacing a Firm's Attributes to Sustain Long-Term Prospects",
+   "t": "Agarwal and Helfat (2009) defined strategic renewal as refreshing or replacing the organizational attributes that could substantially affect a firm's long-term prospects.",
+   "f": "Agarwal and Helfat (2009) defined strategic renewal as creating new businesses outside a firm's core, making it a subset of corporate venturing.",
+   "x": "Renewal transforms the core capabilities a firm competes with and breaks path dependence. It is a subset of strategic change, distinct from corporate venturing, which creates new businesses, and from positioning within one business.",
+   "concepts": [
+    "kt:strategic-renewal"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/strategic-renewal.html"
+  },
+  {
+   "id": "bz-000593",
+   "area": "strategy",
+   "kind": "mechanism",
+   "topic": "Strategic Renewal: Refreshing or Replacing a Firm's Attributes to Sustain Long-Term Prospects",
+   "t": "In Thomas, Huff and Huff's 1992 renewal model, inertia is commitment to the current strategy and stress is accumulated dissatisfaction signalling a need to change.",
+   "f": "In Thomas, Huff and Huff's 1992 renewal model, stress is commitment to the current strategy and inertia is accumulated dissatisfaction signalling a need to change.",
+   "x": "The interplay of the two forces moves a firm between routine renewal that keeps its strategy and a radical reconceptualization of what it does. Stress builds until it overcomes the pull of inertia.",
+   "concepts": [
+    "kt:strategic-renewal"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/strategic-renewal.html"
+  },
+  {
+   "id": "bz-000594",
+   "area": "strategy",
+   "kind": "evidence",
+   "topic": "Strategic Renewal: Refreshing or Replacing a Firm's Attributes to Sustain Long-Term Prospects",
+   "t": "Schmitt, Raisch and Volberda argue that either/or framings of strategic renewal exaggerate differences between perspectives, and propose a both/and paradox lens instead.",
+   "f": "Schmitt, Raisch and Volberda argue that both/and framings of strategic renewal blur differences between perspectives, and propose a strict either/or lens instead.",
+   "x": "Renewal often needs top-down and bottom-up initiative, or learning and resource reconfiguration, at once. Their review also faults the field for fragmented definitions and mostly static studies of what is a process.",
+   "concepts": [
+    "kt:strategic-renewal",
+    "kt:organizational-learning",
+    "kt:dynamic-capabilities"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/strategic-renewal.html"
+  },
+  {
+   "id": "bz-000595",
+   "area": "accounting-and-reporting",
+   "kind": "origin",
+   "topic": "Statement of Cash Flows: Sources and Uses of Cash by Activity",
+   "t": "The statement of cash flows became mandatory in the U.S. when FASB issued SFAS 95 in November 1987, replacing the statement of changes in financial position.",
+   "f": "The statement of cash flows became mandatory in the U.S. when FASB issued SFAS 95 in November 1997, replacing the statement of changes in financial position.",
+   "x": "The older statement, required by APB Opinion 19, often tracked funds defined as working capital, and companies defined funds inconsistently. SFAS 95 now lives in ASC Topic 230; IAS 7 is the international equivalent.",
+   "concepts": [
+    "kt:statement-of-cash-flows",
+    "kt:statement-of-changes-in-financial-position",
+    "kt:gaap"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/statement-of-cash-flows.html"
+  },
+  {
+   "id": "bz-000596",
+   "area": "accounting-and-reporting",
+   "kind": "mechanism",
+   "topic": "Statement of Cash Flows: Sources and Uses of Cash by Activity",
+   "t": "FASB has always encouraged the direct method for operating cash flow, but preparers overwhelmingly use the indirect method, which starts from profit.",
+   "f": "FASB has always encouraged the indirect method for operating cash flow, but preparers overwhelmingly use the direct method, which starts from profit.",
+   "x": "The direct method lists gross receipts and payments, which FASB sees as more informative; the indirect method adjusts net income for non-cash items and working-capital changes. Preparers cite the cost of gathering gross cash data.",
+   "concepts": [
+    "kt:statement-of-cash-flows"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/statement-of-cash-flows.html"
+  },
+  {
+   "id": "bz-000597",
+   "area": "accounting-and-reporting",
+   "kind": "figure",
+   "topic": "Statement of Cash Flows: Sources and Uses of Cash by Activity",
+   "t": "For the quarter ended December 27, 2025, Apple reported $53.9 billion of operating cash flow on net income of $42.1 billion.",
+   "f": "For the quarter ended December 27, 2025, Apple reported $42.1 billion of operating cash flow on net income of $53.9 billion.",
+   "x": "Adding back non-cash charges such as depreciation and share-based compensation lifted operating cash above profit. Most of that cash went back to shareholders through financing outflows, chiefly buybacks.",
+   "concepts": [
+    "kt:statement-of-cash-flows",
+    "kt:apple-inc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/statement-of-cash-flows.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "bz-000598",
+   "area": "business-history-and-cases",
+   "kind": "origin",
+   "topic": "Apple Inc.: From Personal Computers to a Platform Ecosystem",
+   "t": "Apple was founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne, working out of the Jobs family garage.",
+   "f": "Apple was founded on 1 April 1980 by Steve Jobs, Steve Wozniak and Ronald Wayne, working out of the Jobs family garage.",
+   "x": "Apple was founded in 1976, incorporated in January 1977 and released the Apple II that April. 1980 is the year of its initial public offering, the largest since Ford's in 1956.",
+   "concepts": [
+    "kt:apple-inc",
+    "kt:steve-jobs",
+    "kt:steve-wozniak"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/apple-inc.html"
+  },
+  {
+   "id": "bz-000599",
+   "area": "business-history-and-cases",
+   "kind": "evidence",
+   "topic": "Apple Inc.: From Personal Computers to a Platform Ecosystem",
+   "t": "David Yoffie argued that Apple's mind share always exceeded its market share, noting the iMac sold about 6 million units in three years as some 300 million PCs sold.",
+   "f": "David Yoffie argued that Apple's market share always exceeded its mind share, noting the iMac sold about 60 million units in three years as some 300 million PCs sold.",
+   "x": "The iMac was celebrated but sold a small fraction of the PC market, so design leadership alone did not win computers. Apple became a mass-market platform only later, once iTunes ran on Windows PCs.",
+   "concepts": [
+    "kt:apple-inc",
+    "kt:computer-industry"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/apple-inc.html"
+  },
+  {
+   "id": "bz-000600",
+   "area": "business-history-and-cases",
+   "kind": "figure",
+   "topic": "Apple Inc.: From Personal Computers to a Platform Ecosystem",
+   "t": "In fiscal 2025 Apple's Services earned a 75.4 percent gross margin, against 36.8 percent for its products.",
+   "f": "In fiscal 2025 Apple's products earned a 75.4 percent gross margin, against 36.8 percent for its Services.",
+   "x": "Services such as the App Store, AppleCare and payments brought in $109.2 billion, far less than the iPhone's $209.6 billion, but at about double the margin. That is why the platform around the devices matters so much to profits.",
+   "concepts": [
+    "kt:apple-inc",
+    "kt:platform-business-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/apple-inc.html",
+   "asOf": "FY2025"
+  },
+  {
+   "id": "bz-000601",
+   "area": "business-models",
+   "kind": "mechanism",
+   "topic": "Sharing Economy: Access-Based Peer-to-Peer Exchange",
+   "t": "Sharing-economy suppliers face low fixed costs because they reuse personal assets like cars and spare rooms, so entry is easy and supply can expand quickly.",
+   "f": "Sharing-economy suppliers face high fixed costs because they must buy dedicated assets like cars and spare rooms, so entry is hard and supply expands slowly.",
+   "x": "The FTC staff listed low supplier fixed costs among the model's core economic features. Because the asset is already owned, supply can swell on demand, which is what makes these platforms threatening to incumbents with fixed capacity.",
+   "concepts": [
+    "kt:sharing-economy"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/sharing-economy.html"
+  },
+  {
+   "id": "bz-000602",
+   "area": "business-models",
+   "kind": "evidence",
+   "topic": "Sharing Economy: Access-Based Peer-to-Peer Exchange",
+   "t": "Zervas, Proserpio and Byers found that Airbnb's growth in Texas hurt lower-priced hotels and those without conference facilities the most.",
+   "f": "Zervas, Proserpio and Byers found that Airbnb's growth in Texas hurt luxury hotels and those with conference facilities the most.",
+   "x": "Budget hotels without business-travel facilities compete most directly with peer rentals. Hotels mainly responded by pricing less aggressively at peaks like SXSW, when Airbnb supply jumped, which helps even travellers who never use it.",
+   "concepts": [
+    "kt:sharing-economy",
+    "kt:airbnb"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/sharing-economy.html"
+  },
+  {
+   "id": "bz-000603",
+   "area": "business-models",
+   "kind": "application",
+   "topic": "Sharing Economy: Access-Based Peer-to-Peer Exchange",
+   "t": "Airbnb holds a guest's payment until check-in and then recognizes its service fee, not the full booking amount, as revenue.",
+   "f": "Airbnb holds a guest's payment until check-in and then recognizes the full booking amount, not just its service fee, as revenue.",
+   "x": "As a marketplace that owns no rooms, Airbnb earns a commission for brokering the stay; the rest of the payment belongs to the host. That asset-light setup is the sharing economy's revenue model.",
+   "concepts": [
+    "kt:sharing-economy",
+    "kt:airbnb",
+    "kt:platform-business-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/sharing-economy.html"
+  },
+  {
+   "id": "bz-000604",
+   "area": "corporate-finance",
+   "kind": "origin",
+   "topic": "Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects",
+   "t": "Capital budgeting as a named top-management discipline is usually traced to Joel Dean's 1951 monograph on policy for plant, equipment and product development.",
+   "f": "Capital budgeting as a named top-management discipline is usually traced to Joel Dean's 1971 monograph on policy for plant, equipment and product development.",
+   "x": "Dean's 1951 Columbia University Press book framed investment choices as a policy question for senior management, not a string of isolated engineering approvals. Discounting itself is much older.",
+   "concepts": [
+    "kt:capital-budgeting",
+    "kt:joel-dean"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/capital-budgeting.html"
+  },
+  {
+   "id": "bz-000605",
+   "area": "corporate-finance",
+   "kind": "mechanism",
+   "topic": "Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects",
+   "t": "The profitability index always agrees with NPV on whether to accept a project, because it exceeds 1 exactly when NPV is positive.",
+   "f": "The profitability index can disagree with NPV on whether to accept a project, because it can exceed 1 even when NPV is negative.",
+   "x": "PI is the present value of inflows divided by the present value of outflows, so PI above 1 means inflows beat outflows, which is positive NPV. Where PI adds value is ranking projects when the budget is limited.",
+   "concepts": [
+    "kt:capital-budgeting",
+    "kt:net-present-value"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/capital-budgeting.html"
+  },
+  {
+   "id": "bz-000606",
+   "area": "corporate-finance",
+   "kind": "evidence",
+   "topic": "Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects",
+   "t": "Lovallo and Kahneman's remedy for optimistic project forecasts is reference-class forecasting, which pulls estimates toward the outcomes of comparable past projects.",
+   "f": "Lovallo and Kahneman's remedy for optimistic project forecasts is the inside view, which builds estimates from the project's own goals and scenarios.",
+   "x": "The inside view is the cause of the bias, not the cure. Looking outward at a reference class corrects it, and the adjustment should be stronger when past forecasts tracked actual results poorly.",
+   "concepts": [
+    "kt:capital-budgeting",
+    "kt:overconfidence-bias",
+    "kt:decision-making"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/capital-budgeting.html"
+  },
+  {
+   "id": "bz-000607",
+   "area": "government-contracting-and-public-sector",
+   "kind": "origin",
+   "topic": "Cybersecurity Maturity Model Certification (CMMC): Verifying Defense Contractors' Cyber Hygiene",
+   "t": "DoD announced CMMC in 2019 to move contractors away from self-attesting that they met NIST SP 800-171 and toward verified compliance.",
+   "f": "DoD announced CMMC in 2019 to move contractors away from third-party verification against NIST SP 800-171 and toward self-attestation.",
+   "x": "Contractors had owed the NIST controls since December 2017, but only on their own word, and a 2019 Inspector General review found uneven implementation. CMMC makes the required level a condition of award.",
+   "concepts": [
+    "kt:cybersecurity-maturity-model-certification",
+    "kt:nist-sp-800-171",
+    "kt:department-of-defense"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cybersecurity-maturity-model-certification.html"
+  },
+  {
+   "id": "bz-000608",
+   "area": "government-contracting-and-public-sector",
+   "kind": "mechanism",
+   "topic": "Cybersecurity Maturity Model Certification (CMMC): Verifying Defense Contractors' Cyber Hygiene",
+   "t": "CMMC Level 2 covers Controlled Unclassified Information using the 110 requirements of NIST SP 800-171, assessed every three years.",
+   "f": "CMMC Level 1 covers Controlled Unclassified Information using the 110 requirements of NIST SP 800-171, assessed every three years.",
+   "x": "Level 1 protects the less sensitive Federal Contract Information with 15 basic requirements and an annual self-assessment. Level 3 adds 24 NIST SP 800-172 requirements assessed by DCMA.",
+   "concepts": [
+    "kt:cybersecurity-maturity-model-certification",
+    "kt:nist-sp-800-171"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cybersecurity-maturity-model-certification.html"
+  },
+  {
+   "id": "bz-000609",
+   "area": "government-contracting-and-public-sector",
+   "kind": "figure",
+   "topic": "Cybersecurity Maturity Model Certification (CMMC): Verifying Defense Contractors' Cyber Hygiene",
+   "t": "As of December 2025, 92 CMMC third-party assessment organizations had been authorized, while DoD relied on about 200,000 companies.",
+   "f": "As of December 2025, 920 CMMC third-party assessment organizations had been authorized, while DoD relied on about 200,000 companies.",
+   "x": "The thin assessor market is CMMC's main bottleneck, since about three-quarters of the supplier base is small. Scarce assessor capacity was one reason DoD suspended Phase 2 in July 2026.",
+   "concepts": [
+    "kt:cybersecurity-maturity-model-certification",
+    "kt:defense-industrial-base"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cybersecurity-maturity-model-certification.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "bz-000610",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "origin",
+   "topic": "Venture Capital: Funds, Stages and Startup Investing",
+   "t": "Harvard Business School professor Georges Doriot became president of American Research and Development Corporation in 1946, an early model for modern venture capital.",
+   "f": "MIT president Karl Compton became president of American Research and Development Corporation in 1946, an early model for modern venture capital.",
+   "x": "Compton was among ARD's Boston founders, but Doriot ran it, backing creative people with money and managerial help and preferring long-term support to quick turnarounds. ARD supplied risk equity from outside family fortunes.",
+   "concepts": [
+    "kt:venture-capital",
+    "kt:american-research-and-development-corporation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/venture-capital.html"
+  },
+  {
+   "id": "bz-000611",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "mechanism",
+   "topic": "Venture Capital: Funds, Stages and Startup Investing",
+   "t": "A typical VC fund is a roughly ten-year limited partnership in which the general partner makes the decisions and new investments come mainly in the first five years.",
+   "f": "A typical VC fund is a roughly ten-year limited partnership in which the limited partners make the decisions and new investments come mainly in the first five years.",
+   "x": "Limited partners such as pension funds and endowments supply most of the money but stay passive; the general partner picks and manages deals, paid through management fees and carried interest. That split is itself a principal-agent setup.",
+   "concepts": [
+    "kt:venture-capital",
+    "kt:principal-agent-problem"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/venture-capital.html"
+  },
+  {
+   "id": "bz-000612",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "evidence",
+   "topic": "Venture Capital: Funds, Stages and Startup Investing",
+   "t": "In a survey of 885 venture capitalists, respondents ranked the management team above the product, market or business model as their main selection criterion.",
+   "f": "In a survey of 885 venture capitalists, respondents ranked the product above the management team, market or business model as their main selection criterion.",
+   "x": "VCs saw the team as the main driver of success or failure and rated deal selection above sourcing or post-investment help. Few used discounted cash flow, preferring cash-on-cash multiples and IRR.",
+   "concepts": [
+    "kt:venture-capital"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/venture-capital.html"
+  },
+  {
+   "id": "bz-000613",
+   "area": "marketing",
+   "kind": "mechanism",
+   "topic": "Marketing Metrics: Measuring Marketing Performance and Productivity",
+   "t": "In Rust and colleagues' chain of marketing productivity, tactical actions change customer attitudes and behaviour, which then build marketing assets such as brand equity.",
+   "f": "In Rust and colleagues' chain of marketing productivity, tactical actions build marketing assets such as brand equity, which then change customer attitudes and behaviour.",
+   "x": "The chain runs from strategy and tactics to customer impact, then to marketing assets, market position, financial results and firm value. Each link has its own metrics, from awareness and satisfaction up to Tobin's q.",
+   "concepts": [
+    "kt:marketing-metrics",
+    "kt:brand-equity",
+    "kt:customer-equity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/marketing-metrics.html"
+  },
+  {
+   "id": "bz-000614",
+   "area": "marketing",
+   "kind": "definition",
+   "topic": "Marketing Metrics: Measuring Marketing Performance and Productivity",
+   "t": "Gupta and Zeithaml class satisfaction and purchase intention as unobservable customer metrics, and acquisition, retention and cross-selling as observable ones.",
+   "f": "Gupta and Zeithaml class acquisition, retention and cross-selling as unobservable customer metrics, and satisfaction and purchase intention as observable ones.",
+   "x": "Perceptions live in customers' heads and must be surveyed, while behaviour shows up in transactions. The observable measures roll up into customer lifetime value, and stated intentions tend to overstate actual buying.",
+   "concepts": [
+    "kt:marketing-metrics",
+    "kt:customer-satisfaction",
+    "kt:customer-lifetime-value"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/marketing-metrics.html"
+  },
+  {
+   "id": "bz-000615",
+   "area": "marketing",
+   "kind": "evidence",
+   "topic": "Marketing Metrics: Measuring Marketing Performance and Productivity",
+   "t": "Ambler and Roberts argued that return on marketing investment peaks at a lower spend than profit does, so maximising it can lead to underinvestment.",
+   "f": "Ambler and Roberts argued that return on marketing investment peaks at a higher spend than profit does, so maximising it can lead to overinvestment.",
+   "x": "ROI also ignores long-term brand effects, so chasing it tends to cut spending too soon. Seeing no silver metric, they recommend a dashboard of about 8 to 10 measures, including one cash-flow measure.",
+   "concepts": [
+    "kt:marketing-metrics",
+    "kt:return-on-marketing-investment"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/marketing-metrics.html"
+  },
+  {
+   "id": "bz-000616",
+   "area": "operations-and-supply-chain",
+   "kind": "origin",
+   "topic": "Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms",
+   "t": "The term supply chain management is credited to Booz Allen Hamilton consultant Keith Oliver, and it first reached print in a 1982 Financial Times article.",
+   "f": "The term supply chain management is credited to MIT systems theorist Jay Forrester, and it first reached print in a 1982 Financial Times article.",
+   "x": "Oliver's team first called its approach integrated inventory management until a Philips manager suggested the supply chain wording. Forrester's 1958 industrial dynamics influenced the field but did not name it.",
+   "concepts": [
+    "kt:supply-chain-management",
+    "kt:keith-oliver",
+    "kt:industrial-dynamics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/supply-chain-management.html"
+  },
+  {
+   "id": "bz-000617",
+   "area": "operations-and-supply-chain",
+   "kind": "mechanism",
+   "topic": "Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms",
+   "t": "Marshall Fisher argued functional products with stable demand need physically efficient supply chains, while innovative products with volatile demand need market-responsive ones.",
+   "f": "Marshall Fisher argued innovative products with volatile demand need physically efficient supply chains, while functional products with stable demand need market-responsive ones.",
+   "x": "Soup or paper towels have thin margins, so cost matters most; fashion apparel has high margins and short lives, so speed and buffers matter more. Fisher saw many failures as innovative products pushed through cost-focused chains.",
+   "concepts": [
+    "kt:supply-chain-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/supply-chain-management.html"
+  },
+  {
+   "id": "bz-000618",
+   "area": "operations-and-supply-chain",
+   "kind": "application",
+   "topic": "Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms",
+   "t": "Campbell Soup's continuous-replenishment program, with retailers reporting demand electronically every day, cut their inventories from about four weeks to two.",
+   "f": "Campbell Soup's continuous-replenishment program, with retailers reporting demand by mail every month, cut their inventories from about four weeks to two.",
+   "x": "Sharing daily demand data roughly halved retailer stock, and sales through participating retailers grew twice as fast as elsewhere. It shows the payoff from sharing information across firms.",
+   "concepts": [
+    "kt:supply-chain-management",
+    "kt:campbell-soup-company",
+    "kt:inventory-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/supply-chain-management.html"
+  },
+  {
+   "id": "bz-000619",
+   "area": "organizational-behavior",
+   "kind": "mechanism",
+   "topic": "Decision Making in Organizations: Rational, Bounded and Intuitive Choice",
+   "t": "In Herbert Simon's satisficing model, a decision maker searches only until an option clears an aspiration level, and adjusts that level by how easy acceptable options are to find.",
+   "f": "In Herbert Simon's satisficing model, a decision maker searches only until an option clears an aspiration level, and keeps that level fixed however easy acceptable options are to find.",
+   "x": "Simon's 1955 paper built limited information and computing capacity into rationality itself. A moving aspiration level lets the chooser lower the bar when good options are scarce and raise it when they are plentiful.",
+   "concepts": [
+    "kt:decision-making",
+    "kt:bounded-rationality",
+    "kt:herbert-a-simon"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/decision-making.html"
+  },
+  {
+   "id": "bz-000620",
+   "area": "organizational-behavior",
+   "kind": "definition",
+   "topic": "Decision Making in Organizations: Rational, Bounded and Intuitive Choice",
+   "t": "The availability heuristic judges how frequent something is by how easily examples come to mind, while representativeness judges category membership by resemblance.",
+   "f": "The representativeness heuristic judges how frequent something is by how easily examples come to mind, while availability judges category membership by resemblance.",
+   "x": "Both come from Tversky and Kahneman's 1974 Science article, alongside anchoring and adjustment. The shortcuts are usually serviceable but produce systematic, predictable errors.",
+   "concepts": [
+    "kt:decision-making",
+    "kt:heuristics-and-biases"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/decision-making.html"
+  },
+  {
+   "id": "bz-000621",
+   "area": "organizational-behavior",
+   "kind": "evidence",
+   "topic": "Decision Making in Organizations: Rational, Bounded and Intuitive Choice",
+   "t": "Kahneman and Klein concluded in 2009 that intuition can be trusted only in a regular environment where the decider has had enough practice and feedback to learn its patterns.",
+   "f": "Kahneman and Klein concluded in 2009 that intuition can be trusted whenever the decider feels highly confident, whatever the environment or the decider's experience.",
+   "x": "They warned that confidence says little about accuracy. Their synthesis backs experienced managers' quick calls in stable, feedback-rich settings but urges caution about gut instinct in one-off strategic bets.",
+   "concepts": [
+    "kt:decision-making"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/decision-making.html"
+  },
+  {
+   "id": "bz-000622",
+   "area": "business-ethics-and-governance",
+   "kind": "mechanism",
+   "topic": "Whistleblowing and Whistleblower Protection",
+   "t": "Under Dodd-Frank's SEC Whistleblower Program, a tip leading to an enforcement action with sanctions over $1 million can earn 10% to 30% of the sanctions collected.",
+   "f": "Under Dodd-Frank's SEC Whistleblower Program, a tip leading to an enforcement action with sanctions over $1 million can earn 1% to 5% of the sanctions collected.",
+   "x": "Sizeable bounties are meant to draw out original information employees hold. Claimants need not report internally first, though doing so may raise their award percentage.",
+   "concepts": [
+    "kt:whistleblowing",
+    "kt:dodd-frank-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/whistleblowing.html"
+  },
+  {
+   "id": "bz-000623",
+   "area": "business-ethics-and-governance",
+   "kind": "application",
+   "topic": "Whistleblowing and Whistleblower Protection",
+   "t": "In Digital Realty Trust v. Somers (2018), the Supreme Court held that Dodd-Frank's anti-retaliation protection covers only people who have reported to the SEC.",
+   "f": "In Digital Realty Trust v. Somers (2018), the Supreme Court held that Dodd-Frank's anti-retaliation protection also covers people who report only internally.",
+   "x": "Internal-only reporters must rely on Sarbanes-Oxley or state law instead. Commentators expected the unanimous ruling to push more tipsters straight to the regulator, sharpening worries about bypassing compliance.",
+   "concepts": [
+    "kt:whistleblowing",
+    "kt:dodd-frank-act",
+    "kt:sarbanes-oxley-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/whistleblowing.html"
+  },
+  {
+   "id": "bz-000624",
+   "area": "business-ethics-and-governance",
+   "kind": "evidence",
+   "topic": "Whistleblowing and Whistleblower Protection",
+   "t": "Dyck, Morse and Zingales found that employees uncovered about 19% of frauds at large U.S. companies, more than auditors or the SEC did.",
+   "f": "Dyck, Morse and Zingales found that auditors uncovered about 19% of frauds at large U.S. companies, more than employees or the SEC did.",
+   "x": "Auditors caught about 14% and the SEC 6%, and no single actor caught more than a fifth. Seeing that rewards raised detection in government fraud, the authors urged extending them to corporate fraud.",
+   "concepts": [
+    "kt:whistleblowing",
+    "kt:accounting-fraud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/whistleblowing.html"
+  },
+  {
+   "id": "bz-000625",
+   "area": "consulting-and-problem-solving",
+   "kind": "mechanism",
+   "topic": "Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience",
+   "t": "In Mitchell, Agle and Wood's salience model, stakeholders with power, legitimacy and urgency are definitive, while those holding just one attribute are latent.",
+   "f": "In Mitchell, Agle and Wood's salience model, stakeholders with power, legitimacy and urgency are latent, while those holding just one attribute are definitive.",
+   "x": "The more attributes a stakeholder holds, the more managerial attention it commands; two attributes make it expectant. Because the attributes are socially constructed, salience can rise or fall as an issue evolves.",
+   "concepts": [
+    "kt:stakeholder-analysis",
+    "kt:stakeholder-salience-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stakeholder-analysis.html"
+  },
+  {
+   "id": "bz-000626",
+   "area": "consulting-and-problem-solving",
+   "kind": "definition",
+   "topic": "Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience",
+   "t": "On the power versus interest grid, context setters have high power but low interest, while subjects have high interest but low power.",
+   "f": "On the power versus interest grid, subjects have high power but low interest, while context setters have high interest but low power.",
+   "x": "Players are high on both and the crowd low on both. Bryson credits the grid to Colin Eden and Fran Ackermann; placing each group in a cell guides how much to engage or monitor them.",
+   "concepts": [
+    "kt:stakeholder-analysis",
+    "kt:power-interest-grid"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stakeholder-analysis.html"
+  },
+  {
+   "id": "bz-000627",
+   "area": "consulting-and-problem-solving",
+   "kind": "evidence",
+   "topic": "Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience",
+   "t": "Paul Nutt's analysis of 400 strategic decisions found about half failed, with much of the failure traced to decision makers ignoring stakeholders' interests and information.",
+   "f": "Paul Nutt's analysis of 400 strategic decisions found about half failed, with much of the failure traced to decision makers consulting too many stakeholders.",
+   "x": "Nutt's study is part of the case for stakeholder analysis. Bryson concedes, though, that there is little systematic evidence that formal analyses reliably improve outcomes or which techniques work best.",
+   "concepts": [
+    "kt:stakeholder-analysis"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stakeholder-analysis.html"
+  },
+  {
+   "id": "bz-000628",
+   "area": "leadership-and-management",
+   "kind": "origin",
+   "topic": "Transformational Leadership: Vision, Inspiration and the Four I's",
+   "t": "James MacGregor Burns distinguished transforming from transactional leaders in 1978, and Bernard Bass turned that distinction into a measurable theory in 1985.",
+   "f": "Bernard Bass distinguished transforming from transactional leaders in 1978, and James MacGregor Burns turned that distinction into a measurable theory in 1985.",
+   "x": "Burns supplied the idea; Bass made it testable, largely through his survey instrument, the Multifactor Leadership Questionnaire. Both build on Weber's earlier analysis of charismatic authority.",
+   "concepts": [
+    "kt:transformational-leadership",
+    "kt:james-macgregor-burns",
+    "kt:bernard-bass",
+    "kt:multifactor-leadership-questionnaire"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/transformational-leadership.html"
+  },
+  {
+   "id": "bz-000629",
+   "area": "leadership-and-management",
+   "kind": "definition",
+   "topic": "Transformational Leadership: Vision, Inspiration and the Four I's",
+   "t": "Among Bass's four I's, intellectual stimulation means encouraging followers to question assumptions, while individualized consideration means coaching each follower's development.",
+   "f": "Among Bass's four I's, individualized consideration means encouraging followers to question assumptions, while intellectual stimulation means coaching each follower's development.",
+   "x": "The other two I's are idealized influence, or charisma, and inspirational motivation. Stimulation targets how followers think about problems; consideration targets each person's growth through mentoring.",
+   "concepts": [
+    "kt:transformational-leadership"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/transformational-leadership.html"
+  },
+  {
+   "id": "bz-000630",
+   "area": "leadership-and-management",
+   "kind": "evidence",
+   "topic": "Transformational Leadership: Vision, Inspiration and the Four I's",
+   "t": "Judge and Piccolo's 2004 meta-analysis found transformational leadership and contingent reward correlated .80, so effective leaders tend to use both.",
+   "f": "Judge and Piccolo's 2004 meta-analysis found transformational leadership and contingent reward correlated only .10, so effective leaders tend to use one or the other.",
+   "x": "Transformational leadership's overall validity was .44, but contingent reward, a transactional style, was close at .39 and stronger for several criteria. The overlap suggests the two styles complement rather than oppose each other.",
+   "concepts": [
+    "kt:transformational-leadership",
+    "kt:transactional-leadership"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/transformational-leadership.html"
+  },
+  {
+   "id": "bz-000631",
+   "area": "managerial-economics",
+   "kind": "origin",
+   "topic": "Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices",
+   "t": "Alfred Marshall formalised consumer surplus, which he called consumers' rent, as the gap between what a buyer would be willing to pay and what they actually pay.",
+   "f": "Alfred Marshall formalised consumer surplus, which he called consumers' rent, as the gap between the price a seller receives and what the good cost to produce.",
+   "x": "Marshall measured utility in money as willingness to pay, so the surplus is the buyer's gain from paying less than the most they would. The false version describes the seller's side of a trade, not the buyer's.",
+   "concepts": [
+    "kt:microeconomics",
+    "kt:alfred-marshall"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/microeconomics.html"
+  },
+  {
+   "id": "bz-000632",
+   "area": "managerial-economics",
+   "kind": "mechanism",
+   "topic": "Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices",
+   "t": "Under the equimarginal principle, an optimal allocation equalises the return on the last unit across every use, and diminishing marginal utility ensures such an optimum exists.",
+   "f": "Under the equimarginal principle, an optimal allocation equalises the total return across every use, and increasing marginal utility ensures such an optimum exists.",
+   "x": "If the last dollar earned more in one use than another, shifting it would help, so the optimum equalises marginal returns. Britannica treats most of microeconomics as an extension of this marginal idea.",
+   "concepts": [
+    "kt:microeconomics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/microeconomics.html"
+  },
+  {
+   "id": "bz-000633",
+   "area": "managerial-economics",
+   "kind": "evidence",
+   "topic": "Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices",
+   "t": "Thaler's 2017 prize citation notes that consumers may punish firms that raise prices on a demand spike while accepting increases driven by higher costs.",
+   "f": "Thaler's 2017 prize citation notes that consumers may punish firms that raise prices driven by higher costs while accepting increases on a demand spike.",
+   "x": "Concern for fairness limits pricing in a way a pure profit-maximising model misses. That is why surge-style increases can cost goodwill even when theory says they clear the market.",
+   "concepts": [
+    "kt:microeconomics",
+    "kt:behavioral-economics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/microeconomics.html"
+  },
+  {
+   "id": "bz-000634",
+   "area": "strategy",
+   "kind": "origin",
+   "topic": "Turnaround Strategy: Retrenchment and Recovery in Declining Firms",
+   "t": "Robbins and Pearce built their 1992 two-stage turnaround model, retrenchment followed by recovery, from a study of the U.S. textile industry.",
+   "f": "Robbins and Pearce built their 1992 two-stage turnaround model, retrenchment followed by recovery, from a study of the U.S. steel industry.",
+   "x": "Their Strategic Management Journal article examined one industry to see how retrenchment fits the turnaround process. Critics later reanalysed the same 32 textile firms and questioned whether cuts drive recovery.",
+   "concepts": [
+    "kt:corporate-turnaround",
+    "kt:turnaround-retrenchment-and-recovery-1992"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-turnaround.html"
+  },
+  {
+   "id": "bz-000635",
+   "area": "strategy",
+   "kind": "mechanism",
+   "topic": "Turnaround Strategy: Retrenchment and Recovery in Declining Firms",
+   "t": "Hofer's rule of thumb holds that firms close to break-even should mainly retrench, while firms far below it need portfolio restructuring and revenue-raising moves.",
+   "f": "Hofer's rule of thumb holds that firms far below break-even should mainly retrench, while firms close to it need portfolio restructuring and revenue-raising moves.",
+   "x": "A firm near break-even can recover by cutting costs, but cuts alone cannot close a deep gap. Hofer framed this as operating turnarounds that do things right versus strategic turnarounds that do the right things.",
+   "concepts": [
+    "kt:corporate-turnaround"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-turnaround.html"
+  },
+  {
+   "id": "bz-000636",
+   "area": "strategy",
+   "kind": "evidence",
+   "topic": "Turnaround Strategy: Retrenchment and Recovery in Declining Firms",
+   "t": "Barker and Mone's reanalysis of Robbins and Pearce's textile firms found little evidence that retrenchment drives turnaround; deep cuts may just reflect steep decline.",
+   "f": "Barker and Mone's reanalysis of Robbins and Pearce's textile firms found strong evidence that retrenchment drives turnaround, rather than merely reflecting steep decline.",
+   "x": "Their point is about causality: firms in deeper trouble cut more, so cuts and decline move together. Pearce and Robbins replied that the critics misrepresented their study and relied only on secondary data.",
+   "concepts": [
+    "kt:corporate-turnaround",
+    "kt:downsizing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/corporate-turnaround.html"
+  },
+  {
+   "id": "bz-000637",
+   "area": "accounting-and-reporting",
+   "kind": "definition",
+   "topic": "Financial Statement Analysis: Ratios, Trends and Comparisons for Evaluating Firm Performance",
+   "t": "Horizontal analysis tracks one line item across periods, while vertical analysis expresses each line as a percentage of a base figure, such as net sales, in the same period.",
+   "f": "Vertical analysis tracks one line item across periods, while horizontal analysis expresses each line as a percentage of a base figure, such as net sales, in the same period.",
+   "x": "Horizontal analysis shows trends, as a dollar and percentage change from a base year; vertical, or common-size, analysis shows structure within one period. Both strip out size so firms and years can be compared.",
+   "concepts": [
+    "kt:financial-statement-analysis"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/financial-statement-analysis.html"
   }
  ]
 }

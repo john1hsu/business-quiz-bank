@@ -1,0 +1,19 @@
+id: bz-000610
+area: innovation-and-entrepreneurship
+kind: origin
+topic: 'Venture Capital: Funds, Stages and Startup Investing'
+topic_type: Practice
+true_statement: Harvard Business School professor Georges Doriot became president of American Research and Development Corporation in 1946, an early model for modern venture capital.
+false_statement: MIT president Karl Compton became president of American Research and Development Corporation in 1946, an early model for modern venture capital.
+explanation: Compton was among ARD's Boston founders, but Doriot ran it, backing creative people with money and managerial help and preferring long-term support to quick turnarounds. ARD supplied risk equity from outside family fortunes.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/venture-capital.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6901ce5b857f5095da6147686051f3da36e8269d
+concepts:
+- kt:venture-capital
+- kt:american-research-and-development-corporation
+difficulty: 2
+created: '2026-11-23'
+status: active

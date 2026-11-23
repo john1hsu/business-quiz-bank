@@ -1,0 +1,19 @@
+id: bz-000636
+area: strategy
+kind: evidence
+topic: 'Turnaround Strategy: Retrenchment and Recovery in Declining Firms'
+topic_type: Strategy
+true_statement: Barker and Mone's reanalysis of Robbins and Pearce's textile firms found little evidence that retrenchment drives turnaround; deep cuts may just reflect steep decline.
+false_statement: Barker and Mone's reanalysis of Robbins and Pearce's textile firms found strong evidence that retrenchment drives turnaround, rather than merely reflecting steep decline.
+explanation: 'Their point is about causality: firms in deeper trouble cut more, so cuts and decline move together. Pearce and Robbins replied that the critics misrepresented their study and relied only on secondary data.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/corporate-turnaround.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fcb8efbfce00da96fbf0f0381b8838920d7ad4e8
+concepts:
+- kt:corporate-turnaround
+- kt:downsizing
+difficulty: 3
+created: '2026-11-23'
+status: active

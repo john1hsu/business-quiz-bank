@@ -1,0 +1,18 @@
+id: bz-000588
+area: leadership-and-management
+kind: evidence
+topic: Max Weber
+topic_type: Person
+true_statement: Becker and Woessmann found Protestant areas of nineteenth-century Prussia were more prosperous, but higher literacy explained most of the gap.
+false_statement: Becker and Woessmann found Protestant areas of nineteenth-century Prussia were more prosperous, and a stronger work ethic explained most of the gap.
+explanation: Their county data support the prosperity link Weber observed but point to human capital, not a distinctive work ethic, as the main channel.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/max-weber.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 563aa697c7bbcfb875998c1bce6db941dd204036
+concepts:
+- kt:max-weber
+difficulty: 3
+created: '2026-11-23'
+status: active

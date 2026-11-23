@@ -1,0 +1,18 @@
+id: bz-000629
+area: leadership-and-management
+kind: definition
+topic: 'Transformational Leadership: Vision, Inspiration and the Four I''s'
+topic_type: Theory
+true_statement: Among Bass's four I's, intellectual stimulation means encouraging followers to question assumptions, while individualized consideration means coaching each follower's development.
+false_statement: Among Bass's four I's, individualized consideration means encouraging followers to question assumptions, while intellectual stimulation means coaching each follower's development.
+explanation: The other two I's are idealized influence, or charisma, and inspirational motivation. Stimulation targets how followers think about problems; consideration targets each person's growth through mentoring.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/transformational-leadership.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6013be42b2204c08cbc93899bd9133cbd4b83afe
+concepts:
+- kt:transformational-leadership
+difficulty: 1
+created: '2026-11-23'
+status: active

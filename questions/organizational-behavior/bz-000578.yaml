@@ -1,0 +1,19 @@
+id: bz-000578
+area: organizational-behavior
+kind: evidence
+topic: 'Organizational Behavior: How Individuals and Groups Act Within Organizations'
+topic_type: Field
+true_statement: When Levitt and List recovered the original Hawthorne lighting data in 2009, they found the famous story of output rising with any lighting change was unsupported.
+false_statement: When Levitt and List recovered the original Hawthorne lighting data in 2009, they found the famous story of output rising with any lighting change was confirmed.
+explanation: The data held only hints of subtler observation effects, not the dramatic pattern retold for decades. The finding shows how one of social science's best-known ideas rested on a thin, long-lost record.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/organizational-behavior.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 1a456d7ba4a88f0c8c869552d1fb0e20c4e458fa
+concepts:
+- kt:organizational-behavior
+- kt:hawthorne-studies
+difficulty: 3
+created: '2026-11-23'
+status: active

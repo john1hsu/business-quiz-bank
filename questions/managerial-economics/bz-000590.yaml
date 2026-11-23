@@ -1,0 +1,21 @@
+id: bz-000590
+area: managerial-economics
+kind: application
+topic: 'Computer Industry: Platforms, Modularity and Vertical Disintegration'
+topic_type: Industry
+true_statement: Building the 1981 IBM PC from outside parts, Intel's processor and Microsoft's operating system, let control of the platform's most valuable layers pass to those suppliers.
+false_statement: Building the 1981 IBM PC from outside parts, Intel's processor and Microsoft's operating system, let IBM keep control of the platform's most valuable layers.
+explanation: To meet a one-year deadline IBM used existing parts and published its technical references, so rivals could build compatible machines. Value migrated to the chip and operating-system layers, and IBM sold its PC unit to Lenovo in 2005.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/computer-industry.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 8ae22c680ce34ded27fa5b30dd731cc271217e9f
+concepts:
+- kt:computer-industry
+- kt:intel
+- kt:vertical-integration
+- kt:modularity
+difficulty: 2
+created: '2026-11-23'
+status: active

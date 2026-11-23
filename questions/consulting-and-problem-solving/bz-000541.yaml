@@ -1,0 +1,18 @@
+id: bz-000541
+area: consulting-and-problem-solving
+kind: origin
+topic: 'Management Consulting: The Business of Expert Advice to Client Organizations'
+topic_type: Industry
+true_statement: Christopher McKenna's history says elite U.S. management consulting firms grew rapidly after the federal regulatory changes of the 1930s.
+false_statement: Christopher McKenna's history says elite U.S. management consulting firms grew rapidly after the federal deregulation of the 1980s.
+explanation: McKenna dates the leading firms' rise to the 1920s and their fast growth to 1930s rules such as the 1933 banking legislation, which reshaped who could give companies advice. By the 1950s they were remaking corporations and the state.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/management-consulting.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 84be96705bbf3fc5507d6d72e0d88943ec17ef70
+concepts:
+- kt:management-consulting
+difficulty: 2
+created: '2026-11-23'
+status: active

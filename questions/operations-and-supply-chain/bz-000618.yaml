@@ -1,0 +1,20 @@
+id: bz-000618
+area: operations-and-supply-chain
+kind: application
+topic: 'Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms'
+topic_type: Field
+true_statement: Campbell Soup's continuous-replenishment program, with retailers reporting demand electronically every day, cut their inventories from about four weeks to two.
+false_statement: Campbell Soup's continuous-replenishment program, with retailers reporting demand by mail every month, cut their inventories from about four weeks to two.
+explanation: Sharing daily demand data roughly halved retailer stock, and sales through participating retailers grew twice as fast as elsewhere. It shows the payoff from sharing information across firms.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/supply-chain-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: f04f3755c6f119c97230b65fe1a5773b9ae76e02
+concepts:
+- kt:supply-chain-management
+- kt:campbell-soup-company
+- kt:inventory-management
+difficulty: 2
+created: '2026-11-23'
+status: active

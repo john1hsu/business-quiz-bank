@@ -1,0 +1,19 @@
+id: bz-000630
+area: leadership-and-management
+kind: evidence
+topic: 'Transformational Leadership: Vision, Inspiration and the Four I''s'
+topic_type: Theory
+true_statement: Judge and Piccolo's 2004 meta-analysis found transformational leadership and contingent reward correlated .80, so effective leaders tend to use both.
+false_statement: Judge and Piccolo's 2004 meta-analysis found transformational leadership and contingent reward correlated only .10, so effective leaders tend to use one or the other.
+explanation: Transformational leadership's overall validity was .44, but contingent reward, a transactional style, was close at .39 and stronger for several criteria. The overlap suggests the two styles complement rather than oppose each other.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/transformational-leadership.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6013be42b2204c08cbc93899bd9133cbd4b83afe
+concepts:
+- kt:transformational-leadership
+- kt:transactional-leadership
+difficulty: 3
+created: '2026-11-23'
+status: active

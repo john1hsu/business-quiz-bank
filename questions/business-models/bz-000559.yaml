@@ -1,0 +1,20 @@
+id: bz-000559
+area: business-models
+kind: origin
+topic: 'Servitization: From Selling Products to Selling Outcomes'
+topic_type: Strategy
+true_statement: Sandra Vandermerwe and Juan Rada coined the term servitization in a 1988 European Management Journal article.
+false_statement: Sandra Vandermerwe and Juan Rada coined the term servitization in a 1998 European Management Journal article.
+explanation: Their 1988 article saw firms in almost every industry offering fuller bundles of goods, services, support and knowledge, and urged managers to build services into strategy rather than treat them as an afterthought.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/servitization.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 9ecfe3fb08780278ddaaa10c9fb5eab9512caf3b
+concepts:
+- kt:servitization
+- kt:sandra-vandermerwe
+- kt:servitization-of-business-1988
+difficulty: 1
+created: '2026-11-23'
+status: active

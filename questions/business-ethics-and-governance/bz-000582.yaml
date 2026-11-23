@@ -1,0 +1,18 @@
+id: bz-000582
+area: business-ethics-and-governance
+kind: evidence
+topic: 'Business Judgment Rule: Judicial Deference to Directors'' Decisions'
+topic_type: Concept
+true_statement: Stephen Bainbridge favors reading the business judgment rule as an abstention doctrine, under which courts decline to review the merits of board decisions at all.
+false_statement: Stephen Bainbridge favors reading the business judgment rule as a standard of liability, under which courts assess the merits of board decisions.
+explanation: Bainbridge argues the liability reading lets more shareholder suits survive summary judgment, which raises their settlement value. Abstention keeps judges out of business decisions unless the presumption is rebutted.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/business-judgment-rule.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: b90017393c459f4fb59fc54db7c050bafa86732f
+concepts:
+- kt:business-judgment-rule
+difficulty: 3
+created: '2026-11-23'
+status: active

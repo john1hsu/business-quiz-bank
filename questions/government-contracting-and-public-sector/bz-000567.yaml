@@ -1,0 +1,19 @@
+id: bz-000567
+area: government-contracting-and-public-sector
+kind: evidence
+topic: 'Government Accountability Office (GAO): The Congressional Watchdog Over Federal Spending'
+topic_type: Organization
+true_statement: Selin and Moore's study of GAO documents sent to the two main oversight committees from 1999 to 2021 found the committees relied on GAO markedly less over time.
+false_statement: Selin and Moore's study of GAO documents sent to the two main oversight committees from 1999 to 2021 found the committees relied on GAO markedly more over time.
+explanation: Declining use matters because GAO's recommendations are not binding and depend on Congress to enforce them. The authors also argue requests are rarely neutral, since legislators commission reviews that suit their views.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/government-accountability-office.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c5b063c1ae37cf979c21b94986ae2d17cc32d3b1
+concepts:
+- kt:government-accountability-office
+- kt:congressional-oversight
+difficulty: 3
+created: '2026-11-23'
+status: active

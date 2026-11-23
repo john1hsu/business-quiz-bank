@@ -1,0 +1,19 @@
+id: bz-000626
+area: consulting-and-problem-solving
+kind: definition
+topic: 'Stakeholder Analysis: Identifying, Prioritizing and Mapping Stakeholders by Power, Interest and Salience'
+topic_type: Practice
+true_statement: On the power versus interest grid, context setters have high power but low interest, while subjects have high interest but low power.
+false_statement: On the power versus interest grid, subjects have high power but low interest, while context setters have high interest but low power.
+explanation: Players are high on both and the crowd low on both. Bryson credits the grid to Colin Eden and Fran Ackermann; placing each group in a cell guides how much to engage or monitor them.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/stakeholder-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6c3d4a2ea18fc1e42182176a1c12f61dcceece4f
+concepts:
+- kt:stakeholder-analysis
+- kt:power-interest-grid
+difficulty: 2
+created: '2026-11-23'
+status: active

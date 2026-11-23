@@ -1,0 +1,18 @@
+id: bz-000617
+area: operations-and-supply-chain
+kind: mechanism
+topic: 'Supply Chain Management: Integrating Sourcing, Production and Distribution Across Firms'
+topic_type: Field
+true_statement: Marshall Fisher argued functional products with stable demand need physically efficient supply chains, while innovative products with volatile demand need market-responsive ones.
+false_statement: Marshall Fisher argued innovative products with volatile demand need physically efficient supply chains, while functional products with stable demand need market-responsive ones.
+explanation: Soup or paper towels have thin margins, so cost matters most; fashion apparel has high margins and short lives, so speed and buffers matter more. Fisher saw many failures as innovative products pushed through cost-focused chains.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/supply-chain-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: f04f3755c6f119c97230b65fe1a5773b9ae76e02
+concepts:
+- kt:supply-chain-management
+difficulty: 2
+created: '2026-11-23'
+status: active

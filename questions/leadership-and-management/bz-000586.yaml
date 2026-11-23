@@ -1,0 +1,19 @@
+id: bz-000586
+area: leadership-and-management
+kind: definition
+topic: Max Weber
+topic_type: Person
+true_statement: In Weber's typology, charismatic authority rests on a leader's extraordinary personal qualities, while traditional authority rests on long-standing custom.
+false_statement: In Weber's typology, traditional authority rests on a leader's extraordinary personal qualities, while charismatic authority rests on long-standing custom.
+explanation: Weber named three grounds for accepting authority as legitimate; the third, legal-rational authority, rests on impersonal rules. His account of charisma later fed into transformational leadership theory.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/max-weber.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 563aa697c7bbcfb875998c1bce6db941dd204036
+concepts:
+- kt:max-weber
+- kt:transformational-leadership
+difficulty: 1
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000608
+area: government-contracting-and-public-sector
+kind: mechanism
+topic: 'Cybersecurity Maturity Model Certification (CMMC): Verifying Defense Contractors'' Cyber Hygiene'
+topic_type: Regulation
+true_statement: CMMC Level 2 covers Controlled Unclassified Information using the 110 requirements of NIST SP 800-171, assessed every three years.
+false_statement: CMMC Level 1 covers Controlled Unclassified Information using the 110 requirements of NIST SP 800-171, assessed every three years.
+explanation: Level 1 protects the less sensitive Federal Contract Information with 15 basic requirements and an annual self-assessment. Level 3 adds 24 NIST SP 800-172 requirements assessed by DCMA.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/cybersecurity-maturity-model-certification.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 98326854460e70af5b6770d568a536430d539e39
+concepts:
+- kt:cybersecurity-maturity-model-certification
+- kt:nist-sp-800-171
+difficulty: 2
+created: '2026-11-23'
+status: active

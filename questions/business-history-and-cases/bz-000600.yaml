@@ -1,0 +1,20 @@
+id: bz-000600
+area: business-history-and-cases
+kind: figure
+topic: 'Apple Inc.: From Personal Computers to a Platform Ecosystem'
+topic_type: Company
+true_statement: In fiscal 2025 Apple's Services earned a 75.4 percent gross margin, against 36.8 percent for its products.
+false_statement: In fiscal 2025 Apple's products earned a 75.4 percent gross margin, against 36.8 percent for its Services.
+explanation: Services such as the App Store, AppleCare and payments brought in $109.2 billion, far less than the iPhone's $209.6 billion, but at about double the margin. That is why the platform around the devices matters so much to profits.
+as_of: FY2025
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/apple-inc.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: aa75176f32a209f8ad297da54a418a5389e8b01b
+concepts:
+- kt:apple-inc
+- kt:platform-business-model
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000597
+area: accounting-and-reporting
+kind: figure
+topic: 'Statement of Cash Flows: Sources and Uses of Cash by Activity'
+topic_type: Concept
+true_statement: For the quarter ended December 27, 2025, Apple reported $53.9 billion of operating cash flow on net income of $42.1 billion.
+false_statement: For the quarter ended December 27, 2025, Apple reported $42.1 billion of operating cash flow on net income of $53.9 billion.
+explanation: Adding back non-cash charges such as depreciation and share-based compensation lifted operating cash above profit. Most of that cash went back to shareholders through financing outflows, chiefly buybacks.
+as_of: '2025'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/statement-of-cash-flows.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c75d50167b6f654cbc1630bc2010eca703c22aa6
+concepts:
+- kt:statement-of-cash-flows
+- kt:apple-inc
+difficulty: 2
+created: '2026-11-23'
+status: active

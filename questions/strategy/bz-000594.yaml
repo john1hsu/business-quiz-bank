@@ -1,0 +1,20 @@
+id: bz-000594
+area: strategy
+kind: evidence
+topic: 'Strategic Renewal: Refreshing or Replacing a Firm''s Attributes to Sustain Long-Term Prospects'
+topic_type: Concept
+true_statement: Schmitt, Raisch and Volberda argue that either/or framings of strategic renewal exaggerate differences between perspectives, and propose a both/and paradox lens instead.
+false_statement: Schmitt, Raisch and Volberda argue that both/and framings of strategic renewal blur differences between perspectives, and propose a strict either/or lens instead.
+explanation: Renewal often needs top-down and bottom-up initiative, or learning and resource reconfiguration, at once. Their review also faults the field for fragmented definitions and mostly static studies of what is a process.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/strategic-renewal.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 432557311d7f3ec49e2a57e0fc86b75402aac3cf
+concepts:
+- kt:strategic-renewal
+- kt:organizational-learning
+- kt:dynamic-capabilities
+difficulty: 3
+created: '2026-11-23'
+status: active

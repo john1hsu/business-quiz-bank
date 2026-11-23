@@ -1,0 +1,19 @@
+id: bz-000575
+area: operations-and-supply-chain
+kind: mechanism
+topic: 'Operations Management: Cost, Quality and Delivery in Producing Goods and Services'
+topic_type: Field
+true_statement: Continuous processes run for days or months on high-volume, low-variety output, while intermittent processes use short batch runs for low-volume, high-variety work.
+false_statement: Intermittent processes run for days or months on high-volume, low-variety output, while continuous processes use short batch runs for low-volume, high-variety work.
+explanation: Process choice trades variety against volume. Most service processes are intermittent, because each run may be a single appointment and the customer often takes part in it.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/operations-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 0ddec182ffcd4ae58198deaa6e075b117463fb76
+concepts:
+- kt:operations-management
+- kt:production-planning-and-control
+difficulty: 1
+created: '2026-11-23'
+status: active

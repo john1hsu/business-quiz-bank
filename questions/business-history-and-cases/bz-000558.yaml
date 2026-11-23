@@ -1,0 +1,20 @@
+id: bz-000558
+area: business-history-and-cases
+kind: figure
+topic: Hewlett-Packard
+topic_type: Company
+true_statement: In 2007 Hewlett-Packard became the first technology company to pass $100 billion in annual sales.
+false_statement: In 2007 Hewlett-Packard became the first technology company to pass $50 billion in annual sales.
+explanation: HP reached the $100 billion mark in 2007, years after diversifying from test instruments into computers and printers, with the LaserJet as its most successful line. It split into HP Inc. and Hewlett Packard Enterprise in 2015.
+as_of: '2007'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/hewlett-packard.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: d8874acbe2709200605561fdbbf30c1268e07b3e
+concepts:
+- kt:hewlett-packard
+- kt:computer-industry
+difficulty: 2
+created: '2026-11-23'
+status: active

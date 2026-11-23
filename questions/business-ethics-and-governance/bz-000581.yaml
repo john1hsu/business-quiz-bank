@@ -1,0 +1,19 @@
+id: bz-000581
+area: business-ethics-and-governance
+kind: application
+topic: 'Business Judgment Rule: Judicial Deference to Directors'' Decisions'
+topic_type: Concept
+true_statement: In Smith v. Van Gorkom, Trans Union's directors lost business judgment protection for approving a cash-out merger after a meeting of about two hours with no valuation study.
+false_statement: In Smith v. Van Gorkom, Trans Union's directors kept business judgment protection despite approving a cash-out merger after a meeting of about two hours with no valuation study.
+explanation: The court found the uninformed process grossly negligent, since most directors had no notice and the CEO set the price privately. The backlash led Delaware to let charters exculpate directors from care liability.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/business-judgment-rule.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: b90017393c459f4fb59fc54db7c050bafa86732f
+concepts:
+- kt:business-judgment-rule
+- kt:smith-v-van-gorkom
+difficulty: 2
+created: '2026-11-23'
+status: active

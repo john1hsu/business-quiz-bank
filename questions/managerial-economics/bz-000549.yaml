@@ -1,0 +1,19 @@
+id: bz-000549
+area: managerial-economics
+kind: application
+topic: 'Cost Structure: Fixed Versus Variable Costs and Operating Leverage'
+topic_type: Concept
+true_statement: Baruch Lev argued that capital projects which raise a firm's operating leverage should be evaluated at a higher cost of capital.
+false_statement: Baruch Lev argued that capital projects which raise a firm's operating leverage should be evaluated at a lower cost of capital.
+explanation: Lev's 1974 study tied higher operating leverage to greater total and systematic stock risk. Riskier cash flows deserve a higher discount rate, even if lower unit variable costs make the project look cheaper to run.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/cost-structure.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fac98c641abe3a8013f926be75e1c0bf39e1aaee
+concepts:
+- kt:cost-structure
+- kt:operating-leverage
+difficulty: 3
+created: '2026-11-23'
+status: active

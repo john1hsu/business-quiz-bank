@@ -1,0 +1,19 @@
+id: bz-000571
+area: marketing
+kind: mechanism
+topic: 'Customer Relationship Management (CRM): Building Profitable Long-Term Customer Relationships'
+topic_type: Practice
+true_statement: Reinartz, Krafft and Hoyer split CRM into relationship initiation, maintenance and termination, so firms deliberately end or downgrade unprofitable relationships.
+false_statement: Reinartz, Krafft and Hoyer split CRM into relationship acquisition, retention and win-back, so firms deliberately chase every lapsed customer.
+explanation: 'Including termination is the point of their lifecycle view: CRM is about managing customer profitability, not keeping everyone. Their survey also linked CRM processes to a moderate rise in company performance.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/customer-relationship-management.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 64ee1d81e7625a98e821d858276f86841a5ac784
+concepts:
+- kt:customer-relationship-management
+- kt:customer-lifetime-value
+difficulty: 2
+created: '2026-11-23'
+status: active

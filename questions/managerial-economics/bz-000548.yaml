@@ -1,0 +1,18 @@
+id: bz-000548
+area: managerial-economics
+kind: evidence
+topic: 'Cost Structure: Fixed Versus Variable Costs and Operating Leverage'
+topic_type: Concept
+true_statement: Anderson, Banker and Janakiraman found SG&A costs rose about 0.55% per 1% sales increase but fell only about 0.35% per 1% sales decrease.
+false_statement: Anderson, Banker and Janakiraman found SG&A costs rose about 0.35% per 1% sales increase but fell about 0.55% per 1% sales decrease.
+explanation: Costs that fall less on the way down than they rise on the way up are called sticky. The authors trace this to managers choosing to keep committed resources when demand dips, so cost structure partly reflects decisions, not just technology.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/cost-structure.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fac98c641abe3a8013f926be75e1c0bf39e1aaee
+concepts:
+- kt:cost-structure
+difficulty: 3
+created: '2026-11-23'
+status: active

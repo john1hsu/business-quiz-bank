@@ -1,0 +1,19 @@
+id: bz-000570
+area: innovation-and-entrepreneurship
+kind: evidence
+topic: 'Product-Market Fit: When Customer Demand Pulls a Startup Forward'
+topic_type: Concept
+true_statement: Lee and Kim's study of hiring at over 38,000 U.S. startups found that firms scaling early were more likely to fail, with no offsetting gain in successful exits.
+false_statement: Lee and Kim's study of hiring at over 38,000 U.S. startups found that firms scaling early were more likely to fail, but offset this with more successful exits.
+explanation: Dating scaling by first manager and sales hires, they found premature scaling carried risk without extra upside, especially for platforms. Since hiring is only a proxy, the study backs the fit-before-scale timing, not any single fit metric.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/product-market-fit.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c57b93912102256a54cc1d344bbdf93019f87a7f
+concepts:
+- kt:product-market-fit
+- kt:premature-scaling
+difficulty: 3
+created: '2026-11-23'
+status: active

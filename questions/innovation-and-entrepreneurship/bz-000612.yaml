@@ -1,0 +1,18 @@
+id: bz-000612
+area: innovation-and-entrepreneurship
+kind: evidence
+topic: 'Venture Capital: Funds, Stages and Startup Investing'
+topic_type: Practice
+true_statement: In a survey of 885 venture capitalists, respondents ranked the management team above the product, market or business model as their main selection criterion.
+false_statement: In a survey of 885 venture capitalists, respondents ranked the product above the management team, market or business model as their main selection criterion.
+explanation: VCs saw the team as the main driver of success or failure and rated deal selection above sourcing or post-investment help. Few used discounted cash flow, preferring cash-on-cash multiples and IRR.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/venture-capital.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 6901ce5b857f5095da6147686051f3da36e8269d
+concepts:
+- kt:venture-capital
+difficulty: 2
+created: '2026-11-23'
+status: active

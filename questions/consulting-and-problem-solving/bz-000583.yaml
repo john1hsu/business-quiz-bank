@@ -1,0 +1,19 @@
+id: bz-000583
+area: consulting-and-problem-solving
+kind: origin
+topic: 'Fault Tree Analysis: Deductive Top-Down Modeling of How System Failures Occur'
+topic_type: Framework
+true_statement: Fault tree analysis was devised at Bell Telephone Laboratories in the early 1960s to study the launch control system of the Minuteman missile.
+false_statement: Fault tree analysis was devised at Bell Telephone Laboratories in the early 1980s to study the launch control system of the Minuteman missile.
+explanation: FTA was in wide aerospace use by the mid-1960s. The early 1980s is when the Nuclear Regulatory Commission codified it in its 1981 Fault Tree Handbook, after Three Mile Island pushed nuclear firms toward risk assessment.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/fault-tree-analysis.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: b5cd238f9dc037344cd31da114e4b784874b5b81
+concepts:
+- kt:fault-tree-analysis
+- kt:bell-labs
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000569
+area: innovation-and-entrepreneurship
+kind: mechanism
+topic: 'Product-Market Fit: When Customer Demand Pulls a Startup Forward'
+topic_type: Concept
+true_statement: The Sean Ellis test asks active users how they would feel without the product; Ellis found startups below about 40% very disappointed generally struggled to grow.
+false_statement: The Sean Ellis test asks active users how they would feel without the product; Ellis found startups below about 10% very disappointed generally struggled to grow.
+explanation: The survey turns a felt sense of fit into a leading indicator. The 40% line is a heuristic from Ellis's own experience, not a validated research threshold, so it is a rule of thumb rather than proof of fit.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/product-market-fit.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: c57b93912102256a54cc1d344bbdf93019f87a7f
+concepts:
+- kt:product-market-fit
+- kt:sean-ellis-test
+difficulty: 2
+created: '2026-11-23'
+status: active

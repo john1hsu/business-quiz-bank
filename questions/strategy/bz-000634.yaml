@@ -1,0 +1,19 @@
+id: bz-000634
+area: strategy
+kind: origin
+topic: 'Turnaround Strategy: Retrenchment and Recovery in Declining Firms'
+topic_type: Strategy
+true_statement: Robbins and Pearce built their 1992 two-stage turnaround model, retrenchment followed by recovery, from a study of the U.S. textile industry.
+false_statement: Robbins and Pearce built their 1992 two-stage turnaround model, retrenchment followed by recovery, from a study of the U.S. steel industry.
+explanation: Their Strategic Management Journal article examined one industry to see how retrenchment fits the turnaround process. Critics later reanalysed the same 32 textile firms and questioned whether cuts drive recovery.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/corporate-turnaround.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: fcb8efbfce00da96fbf0f0381b8838920d7ad4e8
+concepts:
+- kt:corporate-turnaround
+- kt:turnaround-retrenchment-and-recovery-1992
+difficulty: 2
+created: '2026-11-23'
+status: active

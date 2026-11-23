@@ -1,0 +1,20 @@
+id: bz-000606
+area: corporate-finance
+kind: evidence
+topic: 'Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects'
+topic_type: Practice
+true_statement: Lovallo and Kahneman's remedy for optimistic project forecasts is reference-class forecasting, which pulls estimates toward the outcomes of comparable past projects.
+false_statement: Lovallo and Kahneman's remedy for optimistic project forecasts is the inside view, which builds estimates from the project's own goals and scenarios.
+explanation: The inside view is the cause of the bias, not the cure. Looking outward at a reference class corrects it, and the adjustment should be stronger when past forecasts tracked actual results poorly.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/capital-budgeting.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 09aa68861861ccf6708799a60a2d962ded8bf7b5
+concepts:
+- kt:capital-budgeting
+- kt:overconfidence-bias
+- kt:decision-making
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000589
+area: managerial-economics
+kind: origin
+topic: 'Computer Industry: Platforms, Modularity and Vertical Disintegration'
+topic_type: Industry
+true_statement: IBM's System/360, announced in 1964, unified the company's product lines under one architecture, so software for one machine would run on any in the family.
+false_statement: IBM's System/360, announced in 1981, unified the company's product lines under one architecture, so software for one machine would run on any in the family.
+explanation: System/360 came in 1964 and its open attachment interfaces seeded an industry of compatible peripherals; IBM credits it with founding a platform business. 1981 is the year of the IBM PC.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/computer-industry.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 8ae22c680ce34ded27fa5b30dd731cc271217e9f
+concepts:
+- kt:computer-industry
+- kt:ibm-system-360
+- kt:platform-business-model
+difficulty: 2
+created: '2026-11-23'
+status: active

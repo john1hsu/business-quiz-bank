@@ -1,0 +1,19 @@
+id: bz-000605
+area: corporate-finance
+kind: mechanism
+topic: 'Capital Budgeting: Evaluating and Selecting Long-Term Investment Projects'
+topic_type: Practice
+true_statement: The profitability index always agrees with NPV on whether to accept a project, because it exceeds 1 exactly when NPV is positive.
+false_statement: The profitability index can disagree with NPV on whether to accept a project, because it can exceed 1 even when NPV is negative.
+explanation: PI is the present value of inflows divided by the present value of outflows, so PI above 1 means inflows beat outflows, which is positive NPV. Where PI adds value is ranking projects when the budget is limited.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/capital-budgeting.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 09aa68861861ccf6708799a60a2d962ded8bf7b5
+concepts:
+- kt:capital-budgeting
+- kt:net-present-value
+difficulty: 2
+created: '2026-11-23'
+status: active

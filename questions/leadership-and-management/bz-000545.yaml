@@ -1,0 +1,19 @@
+id: bz-000545
+area: leadership-and-management
+kind: origin
+topic: Lyndall Urwick
+topic_type: Person
+true_statement: In 1934 Lyndall Urwick founded the London consultancy Urwick Orr & Partners, and he remained its senior partner until 1965.
+false_statement: In 1946 Lyndall Urwick founded the London consultancy Urwick Orr & Partners, and he remained its senior partner until 1965.
+explanation: Urwick started the firm in 1934, a year after the Geneva International Management Institute he directed closed for lack of money. It adapted Taylor's methods to British conditions, with joint consultation and profit-sharing.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/lyndall-urwick.md
+  commit: 10c3291143bffb519e41b895632c68326d04da0c
+  blob: 7c540997b32806e9a0719e5acd3679097b1e610b
+concepts:
+- kt:lyndall-urwick
+- kt:management-consulting
+difficulty: 2
+created: '2026-11-23'
+status: active
