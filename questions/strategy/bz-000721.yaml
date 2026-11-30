@@ -1,0 +1,19 @@
+id: bz-000721
+area: strategy
+kind: evidence
+topic: 'Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters'
+topic_type: Person
+true_statement: After Monitor Group's 2012 bankruptcy, Kellogg's Meghan Busse likened the five forces to a pilot's checklist that diagnoses threats but cannot by itself create advantage.
+false_statement: After Monitor Group's 2012 bankruptcy, Kellogg's Meghan Busse likened the five forces to an autopilot that, used properly, can by itself create advantage.
+explanation: Kellogg faculty largely rejected a Forbes attack on Porter as a straw man, noting the framework was never meant to be prescriptive. They conceded it is overused and only a starting point, since lasting advantage needs well-fitted, hard-to-copy activities.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/michael-porter.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7e14c458de2b63597ab45339b65eddab31ed0a2
+concepts:
+- kt:michael-porter
+- kt:porters-five-forces
+difficulty: 3
+created: '2026-11-30'
+status: active

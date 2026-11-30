@@ -1,0 +1,19 @@
+id: bz-000729
+area: business-models
+kind: mechanism
+topic: 'Business Model Innovation: Reinventing How Companies Make Money'
+topic_type: Concept
+true_statement: In Amit and Zott's activity-system view, governance is who performs each activity, while structure is how the activities are linked and sequenced.
+false_statement: In Amit and Zott's activity-system view, structure is who performs each activity, while governance is how the activities are linked and sequenced.
+explanation: The third design element, content, is which activities are performed at all. Innovating any of the three changes the model, and whole activity systems are harder for rivals to copy than single products.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/business-model-innovation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: bbc754a08c03117d9678e3ce7ed3222ca97a95c2
+concepts:
+- kt:business-model-innovation
+- kt:business-model
+difficulty: 2
+created: '2026-11-30'
+status: active

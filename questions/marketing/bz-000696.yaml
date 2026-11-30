@@ -1,0 +1,19 @@
+id: bz-000696
+area: marketing
+kind: mechanism
+topic: 'Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence'
+topic_type: Concept
+true_statement: In Brady and Cronin's 2001 hierarchical model, reliability, responsiveness and empathy modify each subdimension of service quality rather than standing as dimensions of their own.
+false_statement: In Brady and Cronin's 2001 hierarchical model, reliability, responsiveness and empathy stand as the three primary dimensions of service quality, replacing outcome and interaction quality.
+explanation: 'Their three primary dimensions are outcome, interaction and physical environment quality, each with three subdimensions. This reconciled the schools: outcome and interaction echo Grönroos''s technical and functional quality.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/service-quality.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: db8240e283ae18faaaa58d346031c555b1e58d8e
+concepts:
+- kt:service-quality
+- kt:servqual
+difficulty: 3
+created: '2026-11-30'
+status: active

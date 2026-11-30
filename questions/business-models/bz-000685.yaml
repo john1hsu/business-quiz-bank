@@ -1,0 +1,20 @@
+id: bz-000685
+area: business-models
+kind: figure
+topic: 'Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting'
+topic_type: BusinessModel
+true_statement: IBM completed its acquisition of Red Hat in July 2019 for $190 per share in cash, an equity value of about $34 billion.
+false_statement: IBM completed its acquisition of Red Hat in July 2019 for $19 per share in cash, an equity value of about $3.4 billion.
+explanation: The price was roughly ten times Red Hat's fiscal 2019 revenue of about $3.36 billion. It showed that a company whose core product was freely licensed could still command a large valuation through support subscriptions.
+as_of: '2019'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/open-source-business-model.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 7b6358d197441598787cb67065ab32b33b1eaa37
+concepts:
+- kt:open-source-business-model
+- kt:red-hat
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000713
+area: leadership-and-management
+kind: definition
+topic: 'The Work of Managers: Functions, Roles and Skills'
+topic_type: Field
+true_statement: In Mintzberg's scheme, monitor, disseminator and spokesperson are informational roles, while entrepreneur, resource allocator and negotiator are decisional roles.
+false_statement: In Mintzberg's scheme, monitor, disseminator and spokesperson are decisional roles, while entrepreneur, resource allocator and negotiator are informational roles.
+explanation: Mintzberg grouped ten roles into three kinds; the third, interpersonal, covers figurehead, leader and liaison. His 1975 HBR article built the scheme from observing what executives actually did rather than from textbook prescription.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/management.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: ecfcc4b5d08abaad923f0e0ef47b68493f2ad2cb
+concepts:
+- kt:management
+- kt:henry-mintzberg
+difficulty: 1
+created: '2026-11-30'
+status: active

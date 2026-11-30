@@ -1,0 +1,19 @@
+id: bz-000638
+area: business-history-and-cases
+kind: mechanism
+topic: 'Google: From Stanford Search Project to Alphabet Inc.'
+topic_type: Company
+true_statement: Edelman, Ostrovsky and Schwarz showed that in the generalized second-price auction used for search ads, bidding your true value is not an equilibrium strategy.
+false_statement: Edelman, Ostrovsky and Schwarz showed that in the generalized second-price auction used for search ads, bidding your true value is always an equilibrium strategy.
+explanation: The search-ad auction looks like the textbook Vickrey-Clarke-Groves mechanism, where truthful bidding is optimal, but it behaves differently. Because each slot's price depends on the next bid down, advertisers gain by shading their bids.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/google.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 698ff37d0dce5d505838d6fc6c85cda51c794f7f
+concepts:
+- kt:google
+- kt:digital-advertising-industry
+difficulty: 3
+created: '2026-11-30'
+status: active

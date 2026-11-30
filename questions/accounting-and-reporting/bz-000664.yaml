@@ -1,0 +1,20 @@
+id: bz-000664
+area: accounting-and-reporting
+kind: figure
+topic: 'Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification'
+topic_type: Practice
+true_statement: For its fiscal year ended January 2023, Kroger recorded a LIFO charge of $626 million, up from $197 million the year before, as food inflation surged.
+false_statement: For its fiscal year ended January 2023, Kroger recorded a LIFO charge of $197 million, down from $626 million the year before, as food inflation eased.
+explanation: Kroger valued about 89% of its inventories on LIFO, so rising food costs flowed straight into cost of goods sold. Its replacement cost exceeded the inventories' carrying amount by about $2.2 billion, the reserve an analyst adds back to compare it with a FIFO reporter.
+as_of: '2023'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/inventory-costing-methods.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7698210dca84110c5f42dd33489addfe7d52f21
+concepts:
+- kt:inventory-costing-methods
+- kt:kroger
+difficulty: 2
+created: '2026-11-30'
+status: active

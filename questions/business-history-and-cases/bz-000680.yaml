@@ -1,0 +1,20 @@
+id: bz-000680
+area: business-history-and-cases
+kind: origin
+topic: 'Hawthorne Studies: Western Electric''s Experiments on Work and Productivity'
+topic_type: Case
+true_statement: In 1928 Hawthorne superintendent George Pennock asked Harvard's Elton Mayo to interpret the relay test room results, and Mayo worked on them with his protégé Fritz Roethlisberger.
+false_statement: In 1928 Hawthorne superintendent George Pennock asked Harvard's Fritz Roethlisberger to interpret the relay test room results, and he worked on them with his protégé Elton Mayo.
+explanation: Mayo was the senior figure and Roethlisberger his protégé. Together they concluded that mental attitudes, good supervision and informal group relations were the keys to productivity, the core claim of the human relations movement.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/hawthorne-studies.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: d891a6fdbadb799d92706d8eda8c8a0c69284dd3
+concepts:
+- kt:hawthorne-studies
+- kt:elton-mayo
+- kt:fritz-roethlisberger
+difficulty: 2
+created: '2026-11-30'
+status: active

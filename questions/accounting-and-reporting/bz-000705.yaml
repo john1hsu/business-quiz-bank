@@ -1,0 +1,19 @@
+id: bz-000705
+area: accounting-and-reporting
+kind: mechanism
+topic: 'Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G'
+topic_type: Concept
+true_statement: Item 10(e) of Regulation S-K bars labelling an item non-recurring in a filing if similar items occurred in the prior two years or are reasonably likely within the next two.
+false_statement: Item 10(e) of Regulation S-K bars labelling an item non-recurring in a filing only if the identical item occurred in the prior quarter or is certain within the next quarter.
+explanation: The two-year look-back and look-forward stops firms from calling routine charges one-offs. Item 10(e) also demands equal or greater prominence for the GAAP figure and an explanation of why the non-GAAP measure is useful.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/non-gaap-financial-measures.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: bba84f16c01c2d32978d9e39a52320dfa6759793
+concepts:
+- kt:non-gaap-financial-measures
+- kt:regulation-g
+difficulty: 2
+created: '2026-11-30'
+status: active

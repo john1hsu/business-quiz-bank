@@ -1,0 +1,19 @@
+id: bz-000670
+area: consulting-and-problem-solving
+kind: evidence
+topic: 'Premortem: Prospective Hindsight for Anticipating Project Failure'
+topic_type: Practice
+true_statement: Gandhi, Duke and Schweitzer found the premortem reduced overconfidence but increased self-serving attribution, with people blaming possible failure on factors outside their control.
+false_statement: Gandhi, Duke and Schweitzer found the premortem increased overconfidence but reduced self-serving attribution, with people blaming possible failure on factors within their control.
+explanation: Their pre-registered experiments with 2,345 participants also found people were no more willing to take corrective action. The lesson for facilitators is to steer teams toward controllable causes and concrete fixes.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/premortem.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 622bb431e83d09c7cec1f5b7f55b63e26e69a5bb
+concepts:
+- kt:premortem
+- kt:overconfidence-bias
+difficulty: 3
+created: '2026-11-30'
+status: active

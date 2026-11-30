@@ -1,0 +1,19 @@
+id: bz-000657
+area: operations-and-supply-chain
+kind: mechanism
+topic: 'PDCA Cycle: Plan-Do-Check-Act Iterative Improvement'
+topic_type: Practice
+true_statement: In 1991 Moen, Nolan and Provost added an explicit prediction to the plan step, so the study step compares outcomes with expectations and each cycle tests a theory.
+false_statement: In 1991 Moen, Nolan and Provost removed the prediction from the plan step, so the study step simply records outcomes and each cycle avoids testing a theory.
+explanation: 'Making a prediction up front turns the cycle into a learning experiment: a gap between result and expectation reveals what you misunderstood. Langley and colleagues later wrapped PDSA in the Model for Improvement in 1994.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/pdca-cycle.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 4758598d78f76e3c9eba5406d19bc515726eee81
+concepts:
+- kt:pdca-cycle
+- kt:organizational-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

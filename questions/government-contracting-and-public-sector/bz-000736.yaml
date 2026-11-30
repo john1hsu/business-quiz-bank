@@ -1,0 +1,19 @@
+id: bz-000736
+area: government-contracting-and-public-sector
+kind: evidence
+topic: 'Planning, Programming, Budgeting and Execution (PPBE): The Pentagon''s Resource Allocation Process'
+topic_type: Practice
+true_statement: The Commission on PPBE Reform's 2024 final report recommended replacing PPBE with a Defense Resourcing System built on three processes rather than four.
+false_statement: The Commission on PPBE Reform's 2024 final report recommended keeping PPBE's four phases but adding a fifth, separate phase for software acquisition.
+explanation: Its 28 recommendations answered critics who call PPBE an industrial-era process needing two or more years of lead time. The proposed system's three processes are strategy, resource allocation and execution.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/planning-programming-budgeting-and-execution.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: b96255f2898761c0079e47c21d61eae7c5d6534e
+concepts:
+- kt:planning-programming-budgeting-and-execution
+- kt:defense-resourcing-system
+difficulty: 3
+created: '2026-11-30'
+status: active

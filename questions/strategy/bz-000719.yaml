@@ -1,0 +1,19 @@
+id: bz-000719
+area: strategy
+kind: definition
+topic: 'Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters'
+topic_type: Person
+true_statement: The Porter Hypothesis of the early 1990s claimed that strict environmental standards can raise both a firm's profitability and its competitiveness.
+false_statement: The Porter Hypothesis of the early 1990s claimed that strict environmental standards inevitably lower both a firm's profitability and its competitiveness.
+explanation: The hypothesis cut against the usual view of regulation as pure cost, arguing well-designed standards can spur efficiency and innovation. It fits Porter's broader move from firm strategy toward nations, clusters and society.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/michael-porter.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7e14c458de2b63597ab45339b65eddab31ed0a2
+concepts:
+- kt:michael-porter
+- kt:competitive-advantage
+difficulty: 2
+created: '2026-11-30'
+status: active

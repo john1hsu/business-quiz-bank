@@ -1,0 +1,19 @@
+id: bz-000693
+area: innovation-and-entrepreneurship
+kind: evidence
+topic: 'Stage-Gate Process: Cooper''s Idea-to-Launch System for New Product Development'
+topic_type: Practice
+true_statement: Trott and colleagues argued in 2022 that Stage-Gate suits known markets with known solutions but copes poorly with the uncertainty of discontinuous products.
+false_statement: Trott and colleagues argued in 2022 that Stage-Gate suits discontinuous products with high uncertainty but copes poorly with known markets and known solutions.
+explanation: Rigorous, sequential gate criteria make projects less flexible once a product definition is locked. They also noted that projects can pass every gate and still fail commercially; Cooper himself conceded classic gating can be too linear.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/stage-gate-process.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 38cdd66ee30ebc7cbbbb02458da389c59c02aee3
+concepts:
+- kt:stage-gate-process
+- kt:disruptive-innovation
+difficulty: 3
+created: '2026-11-30'
+status: active

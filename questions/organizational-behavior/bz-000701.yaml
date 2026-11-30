@@ -1,0 +1,19 @@
+id: bz-000701
+area: organizational-behavior
+kind: definition
+topic: 'Overconfidence Bias: Overestimation, Overplacement and Overprecision'
+topic_type: Concept
+true_statement: In Moore and Healy's typology, overplacement is believing you are better than others, while overprecision is excessive certainty that your beliefs are correct.
+false_statement: In Moore and Healy's typology, overprecision is believing you are better than others, while overplacement is excessive certainty that your beliefs are correct.
+explanation: The third type, overestimation, is thinking you did better than you did. Overprecision shows up when 90% confidence intervals contain the truth far less than 90% of the time; overplacement is the better-than-average effect.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/overconfidence-bias.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 5ecf780a5cd1ed9214df3c94378e3ff338928020
+concepts:
+- kt:overconfidence-bias
+- kt:calibration
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000661
+area: organizational-behavior
+kind: evidence
+topic: 'Employee Motivation: Content and Process Theories of Work Motivation'
+topic_type: Concept
+true_statement: Cerasoli, Nicklin and Ford's 2014 meta-analysis found intrinsic motivation predicted the quality of work more strongly, while incentives explained more of the variance in quantity.
+false_statement: Cerasoli, Nicklin and Ford's 2014 meta-analysis found intrinsic motivation predicted the quantity of work more strongly, while incentives explained more of the variance in quality.
+explanation: Across 183 samples, the two jointly predicted performance rather than competing. Incentives tied directly to performance did weaken the intrinsic-motivation link, consistent with partial crowding out.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/employee-motivation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 4739a9e638fa44d44559e87a88814b77d9c246f7
+concepts:
+- kt:employee-motivation
+- kt:self-determination-theory
+difficulty: 3
+created: '2026-11-30'
+status: active

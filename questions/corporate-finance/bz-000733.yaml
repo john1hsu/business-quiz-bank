@@ -1,0 +1,19 @@
+id: bz-000733
+area: corporate-finance
+kind: evidence
+topic: 'Internal Rate of Return: The Discount Rate That Sets NPV to Zero'
+topic_type: Metric
+true_statement: In a McKinsey case, 23 approved projects averaging a 77% IRR fell to a 16% average return once interim cash flows were assumed to earn only the cost of capital.
+false_statement: In a McKinsey case, 23 approved projects averaging a 77% IRR fell only slightly, to about 70%, once interim cash flows were assumed to earn only the cost of capital.
+explanation: The reinvestment assumption distorts most when IRRs sit far above the cost of capital, exactly the projects managers favour. The top-ranked project even slipped to tenth, so McKinsey advises pairing IRR with NPV or using MIRR.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/internal-rate-of-return.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 791152e24e6b99eb19471ef63a56cd81937f069c
+concepts:
+- kt:internal-rate-of-return
+- kt:capital-budgeting
+difficulty: 3
+created: '2026-11-30'
+status: active

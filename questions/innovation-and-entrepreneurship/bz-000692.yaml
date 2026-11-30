@@ -1,0 +1,19 @@
+id: bz-000692
+area: innovation-and-entrepreneurship
+kind: mechanism
+topic: 'Stage-Gate Process: Cooper''s Idea-to-Launch System for New Product Development'
+topic_type: Practice
+true_statement: At each Stage-Gate gate, senior managers who own the needed resources choose go, kill, hold or recycle, and a go also fixes the budget, people and next gate date.
+false_statement: At each Stage-Gate gate, the project team itself chooses go, kill, hold or recycle, and a go leaves the budget, people and next gate date to be set later.
+explanation: Gates are where resources are actually committed, so the gatekeepers must be the people who control them. Cooper recommends scoring projects against explicit criteria so go/kill decisions rest on evidence rather than advocacy.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/stage-gate-process.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 38cdd66ee30ebc7cbbbb02458da389c59c02aee3
+concepts:
+- kt:stage-gate-process
+- kt:product-portfolio-management
+difficulty: 2
+created: '2026-11-30'
+status: active

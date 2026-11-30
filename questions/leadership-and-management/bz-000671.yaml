@@ -1,0 +1,19 @@
+id: bz-000671
+area: leadership-and-management
+kind: origin
+topic: 'Frederick Winslow Taylor: Engineer and Founder of Scientific Management'
+topic_type: Person
+true_statement: At Bethlehem Steel, Taylor and metallurgist J. Maunsel White developed the Taylor-White process for heat-treating tool steel, which raised cutting capacity by 200 to 300 percent.
+false_statement: At Bethlehem Steel, Taylor and engineer Sanford E. Thompson developed the Taylor-White process for heat-treating tool steel, which raised cutting capacity by 200 to 300 percent.
+explanation: White was the metallurgist behind the process, which won an award at the 1900 Paris Exposition and the Franklin Institute's Elliott Cresson Medal in 1902. Thompson was a later collaborator Taylor paid to gather time-study data and help write books.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/frederick-winslow-taylor.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 1612b1388fec6c1b2af3ee741f97c91e1b1a240c
+concepts:
+- kt:frederick-winslow-taylor
+- kt:high-speed-steel
+difficulty: 2
+created: '2026-11-30'
+status: active

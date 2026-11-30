@@ -1,0 +1,19 @@
+id: bz-000723
+area: business-history-and-cases
+kind: application
+topic: 'Xerox: From the 914 Copier to PARC and Leadership Through Quality'
+topic_type: Company
+true_statement: The SEC charged in 2002 that Xerox shifted more of each equipment lease's value into the up-front box sale, accelerating recognition of over $3 billion in equipment revenue.
+false_statement: The SEC charged in 2002 that Xerox shifted more of each equipment lease's value into later service and financing income, deferring over $3 billion in equipment revenue.
+explanation: Pulling lease revenue forward raised 1997–2000 pre-tax earnings by about $1.5 billion and helped meet analysts' expectations. Without admitting or denying the claims, Xerox paid a $10 million penalty and restated its results.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/xerox.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 54f24c0f42498cb74244919ec1923b07f0ebb999
+concepts:
+- kt:xerox
+- kt:accounting-fraud
+difficulty: 2
+created: '2026-11-30'
+status: active

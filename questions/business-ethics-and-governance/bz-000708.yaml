@@ -1,0 +1,19 @@
+id: bz-000708
+area: business-ethics-and-governance
+kind: mechanism
+topic: 'Caremark Oversight Duty: The Board''s Duty to Monitor'
+topic_type: Concept
+true_statement: Stone v. Ritter (2006) placed the Caremark oversight duty under the duty of loyalty, treating good faith as a subsidiary element of loyalty rather than a freestanding duty.
+false_statement: Stone v. Ritter (2006) placed the Caremark oversight duty under the duty of care, treating good faith as a subsidiary element of care rather than a freestanding duty.
+explanation: Because liability requires directors to know they were failing their obligations, the claim sounds in bad faith, a loyalty breach. Merely negligent or unsuccessful oversight is not enough.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/caremark-oversight-duty.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 41c26494b77b598021263b4a2057905255946248
+concepts:
+- kt:caremark-oversight-duty
+- kt:fiduciary-duty
+difficulty: 3
+created: '2026-11-30'
+status: active

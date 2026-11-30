@@ -1,0 +1,20 @@
+id: bz-000688
+area: corporate-finance
+kind: figure
+topic: 'Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control'
+topic_type: Practice
+true_statement: Moeller, Schlingemann and Stulz estimate acquirers' shareholders lost 12 cents per dollar spent, about $240 billion, on deal announcements from 1998 to 2001.
+false_statement: Moeller, Schlingemann and Stulz estimate acquirers' shareholders lost 1.6 cents per dollar spent, about $7 billion, on deal announcements from 1998 to 2001.
+explanation: The smaller figures describe the whole of the 1980s. In the late-1990s wave, a few acquisitions by very highly valued firms drove most of the losses, which exceeded target gains by $134 billion.
+as_of: 1998-2001
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/mergers-and-acquisitions.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 5486cf118f2fd36747bb346075f9825f18b1aaec
+concepts:
+- kt:mergers-and-acquisitions
+- kt:overconfidence-bias
+difficulty: 3
+created: '2026-11-30'
+status: active

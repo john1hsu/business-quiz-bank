@@ -1,0 +1,19 @@
+id: bz-000717
+area: managerial-economics
+kind: mechanism
+topic: 'Alfred Marshall: Cambridge Economist Who Built Modern Supply-and-Demand Analysis'
+topic_type: Person
+true_statement: In Marshall's short period, output can rise with more labour but not more capital; only in the long period does the capital stock itself adjust.
+false_statement: In Marshall's short period, output can rise with more capital but not more labour; only in the long period does the labour force itself adjust.
+explanation: Marshall also defined a market period in which the stock is fixed. Bringing time into the analysis let him reconcile the classical cost-of-production view of value with the marginal-utility view.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/alfred-marshall.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 2c31dd9baa627abbd46e1b64afc9b6dc8611a384
+concepts:
+- kt:alfred-marshall
+- kt:neoclassical-economics
+difficulty: 2
+created: '2026-11-30'
+status: active

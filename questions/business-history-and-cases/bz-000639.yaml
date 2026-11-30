@@ -1,0 +1,20 @@
+id: bz-000639
+area: business-history-and-cases
+kind: origin
+topic: 'Google: From Stanford Search Project to Alphabet Inc.'
+topic_type: Company
+true_statement: Brin and Page's Stanford paper named their link-based ranking measure PageRank and modelled it as a random surfer following links.
+false_statement: Brin and Page's Stanford paper named their link-based ranking measure BackRub and modelled it as a random surfer following links.
+explanation: BackRub was the name of the founders' first search engine; PageRank was the measure it used, weighting links from heavily linked pages more. The paper computed it iteratively across the whole link graph.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/google.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 698ff37d0dce5d505838d6fc6c85cda51c794f7f
+concepts:
+- kt:google
+- kt:larry-page
+- kt:sergey-brin
+difficulty: 2
+created: '2026-11-30'
+status: active

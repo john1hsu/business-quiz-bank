@@ -1,0 +1,18 @@
+id: bz-000642
+area: business-models
+kind: mechanism
+topic: 'Value Proposition: The Promised Net Benefit That Gives Target Customers a Reason to Choose'
+topic_type: Concept
+true_statement: 'Lanning and Michaels recast the business system from "make, then sell" into three stages: choose the value, provide the value, and communicate the value.'
+false_statement: 'Lanning and Michaels recast the business system from "choose, provide, communicate the value" into two stages: make the product, then sell it.'
+explanation: Their point was to replace the production-first sequence with customer-facing stages, so every function can show which stage of the promised value its work supports. That keeps manufacturing, advertising and service reinforcing one promise.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/value-proposition.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c6db79a702f450725c473868c953c6db1ebc8b85
+concepts:
+- kt:value-proposition
+difficulty: 2
+created: '2026-11-30'
+status: active

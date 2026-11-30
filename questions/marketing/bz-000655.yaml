@@ -1,0 +1,20 @@
+id: bz-000655
+area: marketing
+kind: figure
+topic: 'Net Promoter Score: Reichheld''s Likelihood-to-Recommend Loyalty Metric'
+topic_type: Metric
+true_statement: Reichheld and his Bain colleagues reported that by 2021 about two-thirds of the Fortune 1000 used Net Promoter Score.
+false_statement: Reichheld and his Bain colleagues reported that by 2021 about one-tenth of the Fortune 1000 used Net Promoter Score.
+explanation: A single, easy-to-communicate number spread quickly into dashboards, pay plans and earnings calls. That popularity is also why Net Promoter 3.0 warned that bonuses tied to scores invite pleading and manipulation.
+as_of: '2021'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/net-promoter-score.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 47f3cdcdc71143414f9eacf001c65691a8ffd2b7
+concepts:
+- kt:net-promoter-score
+- kt:marketing-metrics
+difficulty: 2
+created: '2026-11-30'
+status: active

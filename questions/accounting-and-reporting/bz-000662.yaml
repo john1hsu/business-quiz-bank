@@ -1,0 +1,19 @@
+id: bz-000662
+area: accounting-and-reporting
+kind: mechanism
+topic: 'Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification'
+topic_type: Practice
+true_statement: When purchase prices are rising, LIFO charges the newest, costliest units to cost of goods sold, lowering reported profit and taxable income.
+false_statement: When purchase prices are rising, FIFO charges the newest, costliest units to cost of goods sold, lowering reported profit and taxable income.
+explanation: LIFO assumes the last units bought are sold first, so in inflation it matches high current costs against revenue. FIFO does the reverse, charging older, cheaper costs and leaving ending inventory nearer replacement cost.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/inventory-costing-methods.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7698210dca84110c5f42dd33489addfe7d52f21
+concepts:
+- kt:inventory-costing-methods
+- kt:matching-principle
+difficulty: 1
+created: '2026-11-30'
+status: active

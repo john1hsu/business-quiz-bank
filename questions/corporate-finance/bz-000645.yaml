@@ -1,0 +1,19 @@
+id: bz-000645
+area: corporate-finance
+kind: origin
+topic: 'Real Options: Valuing Managerial Flexibility in Capital Investment'
+topic_type: Framework
+true_statement: Trigeorgis traces the idea of growth options, early investments that open the door to later opportunities, to Stewart Myers's 1977 work on corporate borrowing.
+false_statement: Trigeorgis traces the idea of growth options, early investments that open the door to later opportunities, to Robert Pindyck's 1977 work on corporate borrowing.
+explanation: Myers's 1977 paper is where the growth-option concept is traced. Pindyck, with Avinash Dixit, came later and gave the field its economic foundation in the 1994 book Investment under Uncertainty.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/real-options.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: d00c6b2f63c1919af2bd7f3ad00a3d10a793b439
+concepts:
+- kt:real-options
+- kt:stewart-myers
+difficulty: 2
+created: '2026-11-30'
+status: active

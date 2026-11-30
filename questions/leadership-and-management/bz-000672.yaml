@@ -1,0 +1,19 @@
+id: bz-000672
+area: leadership-and-management
+kind: application
+topic: 'Frederick Winslow Taylor: Engineer and Founder of Scientific Management'
+topic_type: Person
+true_statement: In 1910 Louis Brandeis made Taylor's methods famous by invoking them before the Interstate Commerce Commission in the eastern railroad rate case.
+false_statement: In 1910 Louis Brandeis made Taylor's methods famous by invoking them before a special House committee investigating shop-management systems.
+explanation: 'Brandeis argued that efficiency, not higher rates, should fund the railroads, which brought scientific management national attention. The House committee came later: Taylor himself testified before it in January 1912, after labor conflict at the Watertown Arsenal.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/frederick-winslow-taylor.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 1612b1388fec6c1b2af3ee741f97c91e1b1a240c
+concepts:
+- kt:frederick-winslow-taylor
+- kt:scientific-management
+difficulty: 2
+created: '2026-11-30'
+status: active

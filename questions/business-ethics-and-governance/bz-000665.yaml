@@ -1,0 +1,19 @@
+id: bz-000665
+area: business-ethics-and-governance
+kind: mechanism
+topic: 'Cadbury Report: The 1992 UK Code of Best Practice and Comply or Explain'
+topic_type: Work
+true_statement: Under comply or explain, the London Stock Exchange required listed companies to state how far they followed the Cadbury Code and give reasons for any departure.
+false_statement: Under comply or explain, the London Stock Exchange required listed companies to follow every provision of the Cadbury Code, with fines for any departure.
+explanation: The Code itself stayed voluntary; the listing rule only forced disclosure. Shareholders, not regulators, were left to judge whether an explanation was acceptable, which sets it apart from statutory regimes like Sarbanes-Oxley.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/cadbury-report.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 93403e39f59f5f98943fe26f11a9cc9f4b053e07
+concepts:
+- kt:cadbury-report
+- kt:sarbanes-oxley-act
+difficulty: 2
+created: '2026-11-30'
+status: active

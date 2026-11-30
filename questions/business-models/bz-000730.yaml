@@ -1,0 +1,19 @@
+id: bz-000730
+area: business-models
+kind: application
+topic: 'Business Model Innovation: Reinventing How Companies Make Money'
+topic_type: Concept
+true_statement: Johnson, Christensen and Kagermann's iPod case shows Apple selling songs cheaply through iTunes to drive sales of high-margin devices.
+false_statement: Johnson, Christensen and Kagermann's iPod case shows Apple selling devices cheaply to drive sales of high-margin songs through iTunes.
+explanation: Earlier digital music players had capable technology; Apple's edge was the combined hardware, software and store model. The authors report it produced nearly $10 billion in revenue within three years.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/business-model-innovation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: bbc754a08c03117d9678e3ce7ed3222ca97a95c2
+concepts:
+- kt:business-model-innovation
+- kt:apple-inc
+difficulty: 2
+created: '2026-11-30'
+status: active

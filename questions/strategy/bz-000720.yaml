@@ -1,0 +1,19 @@
+id: bz-000720
+area: strategy
+kind: application
+topic: 'Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters'
+topic_type: Person
+true_statement: With Elizabeth Teisberg, Porter wrote Redefining Health Care (2006), launching value-based health care, measured as patient outcomes per dollar spent.
+false_statement: With Mark Kramer, Porter wrote Redefining Health Care (2006), launching value-based health care, measured as patient outcomes per dollar spent.
+explanation: Kramer was Porter's co-author on creating shared value in 2011, a different project. Value-based health care applied Porter's competition lens to medicine by asking what results patients get for the money.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/michael-porter.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7e14c458de2b63597ab45339b65eddab31ed0a2
+concepts:
+- kt:michael-porter
+- kt:creating-shared-value
+difficulty: 2
+created: '2026-11-30'
+status: active

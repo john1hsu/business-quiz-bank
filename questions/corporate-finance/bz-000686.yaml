@@ -1,0 +1,18 @@
+id: bz-000686
+area: corporate-finance
+kind: definition
+topic: 'Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control'
+topic_type: Practice
+true_statement: A vertical merger buys a supplier or distributor at an earlier or later stage, while a horizontal merger joins firms at the same stage of the same industry.
+false_statement: A horizontal merger buys a supplier or distributor at an earlier or later stage, while a vertical merger joins firms at the same stage of the same industry.
+explanation: 'Think of the supply chain as a vertical line: moving up or down it is vertical integration. Combining rivals side by side is horizontal, and joining unrelated businesses to spread risk is a conglomerate deal.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/mergers-and-acquisitions.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 5486cf118f2fd36747bb346075f9825f18b1aaec
+concepts:
+- kt:mergers-and-acquisitions
+difficulty: 1
+created: '2026-11-30'
+status: active

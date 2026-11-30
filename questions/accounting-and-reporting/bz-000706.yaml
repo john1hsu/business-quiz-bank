@@ -1,0 +1,19 @@
+id: bz-000706
+area: accounting-and-reporting
+kind: application
+topic: 'Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G'
+topic_type: Concept
+true_statement: In 2023 Newell Brands agreed to pay a $12.5 million penalty to settle SEC charges that its non-GAAP core sales growth figures misrepresented its sales performance.
+false_statement: In 2023 Newell Brands agreed to pay a $12.5 million penalty to settle SEC charges that its non-GAAP adjusted EBITDA figures misrepresented its profitability.
+explanation: The case covered core sales growth for 2016 and 2017 and included a violation of Regulation G's rule against misleading non-GAAP measures. The company and its former CEO settled without admitting or denying the findings.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/non-gaap-financial-measures.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: bba84f16c01c2d32978d9e39a52320dfa6759793
+concepts:
+- kt:non-gaap-financial-measures
+- kt:regulation-g
+difficulty: 2
+created: '2026-11-30'
+status: active

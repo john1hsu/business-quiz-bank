@@ -1,0 +1,19 @@
+id: bz-000677
+area: strategy
+kind: definition
+topic: 'Operational Effectiveness: Performing Similar Activities Better Than Rivals'
+topic_type: Concept
+true_statement: Porter's productivity frontier is the set of all best practices available at a given moment, and it keeps shifting outward as new technologies and management methods appear.
+false_statement: Porter's productivity frontier is the set of all best practices available at a given moment, and it stays fixed once an industry's technologies and management methods mature.
+explanation: Operational effectiveness means moving toward that frontier. Because the frontier keeps moving out, staying near it is continuous work, and since rivals chase the same frontier, it rarely gives lasting advantage on its own.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/operational-effectiveness.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 9af91b19d2e65c2653f97f596b96bc6bb22ba4e5
+concepts:
+- kt:operational-effectiveness
+- kt:michael-porter
+difficulty: 2
+created: '2026-11-30'
+status: active

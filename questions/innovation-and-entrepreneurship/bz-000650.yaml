@@ -1,0 +1,19 @@
+id: bz-000650
+area: innovation-and-entrepreneurship
+kind: definition
+topic: 'Effectuation: Sarasvathy''s Logic of Entrepreneurial Expertise'
+topic_type: Theory
+true_statement: Causation takes a desired effect as given and chooses means to reach it by prediction; effectuation takes a set of means as given and chooses among the effects they could produce.
+false_statement: Effectuation takes a desired effect as given and chooses means to reach it by prediction; causation takes a set of means as given and chooses among the effects they could produce.
+explanation: 'Effectuation is a logic of control rather than prediction: if you can shape the future, you don''t need to forecast it. Causation is the familiar goal-first planning logic of the business plan.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/effectuation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 60a07e693c6162c97d5678583e3d8c036b7e1bf3
+concepts:
+- kt:effectuation
+- kt:business-plan
+difficulty: 1
+created: '2026-11-30'
+status: active

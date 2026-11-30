@@ -1,0 +1,18 @@
+id: bz-000643
+area: business-models
+kind: evidence
+topic: 'Value Proposition: The Promised Net Benefit That Gives Target Customers a Reason to Choose'
+topic_type: Concept
+true_statement: Anderson, Narus and Van Rossum warned that listing every conceivable benefit invites benefit assertion, so B2B suppliers must demonstrate and document superior value.
+false_statement: Anderson, Narus and Van Rossum argued that listing every conceivable benefit is the safest approach, so B2B suppliers need not document superior value.
+explanation: They found most business-market propositions claim savings without proof and tout features customers may not care about. Their remedy was to focus on the benefits that matter and back them with evidence.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/value-proposition.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c6db79a702f450725c473868c953c6db1ebc8b85
+concepts:
+- kt:value-proposition
+difficulty: 3
+created: '2026-11-30'
+status: active

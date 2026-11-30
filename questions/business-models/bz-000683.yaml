@@ -1,0 +1,19 @@
+id: bz-000683
+area: business-models
+kind: origin
+topic: 'Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting'
+topic_type: BusinessModel
+true_statement: 'Lerner and Tirole''s 2002 paper explained much apparent altruism in open source through career concerns: contributors signal their skill to employers and investors.'
+false_statement: 'Lerner and Tirole''s 2002 paper explained much apparent career signaling in open source through altruism: contributors give their skill freely to the community.'
+explanation: Drawing on labor economics, they argued developers gain immediate benefits from fixing software they use and delayed benefits from showing their talent. Open source suits signaling because contributions are visible and attributable.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/open-source-business-model.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 7b6358d197441598787cb67065ab32b33b1eaa37
+concepts:
+- kt:open-source-business-model
+- kt:some-simple-economics-of-open-source-2002
+difficulty: 2
+created: '2026-11-30'
+status: active

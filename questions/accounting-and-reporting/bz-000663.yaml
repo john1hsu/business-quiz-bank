@@ -1,0 +1,19 @@
+id: bz-000663
+area: accounting-and-reporting
+kind: application
+topic: 'Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification'
+topic_type: Practice
+true_statement: Under the U.S. LIFO conformity rule, a taxpayer may use LIFO for tax only if it also uses LIFO in its reports to shareholders and lenders.
+false_statement: Under the U.S. LIFO conformity rule, a taxpayer may use LIFO for tax only if it uses FIFO in its reports to shareholders and lenders.
+explanation: Section 472(c) is an exception to the usual freedom to keep different tax and book methods. It is why LIFO's tax saving comes bundled with lower reported earnings, which may explain why managers paid on earnings often prefer FIFO.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/inventory-costing-methods.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c7698210dca84110c5f42dd33489addfe7d52f21
+concepts:
+- kt:inventory-costing-methods
+- kt:gaap
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000703
+area: organizational-behavior
+kind: evidence
+topic: 'Overconfidence Bias: Overestimation, Overplacement and Overprecision'
+topic_type: Concept
+true_statement: Malmendier and Tate found that overconfident CEOs' investment was more sensitive to cash flow, especially in equity-dependent firms, because they see outside financing as too costly.
+false_statement: Malmendier and Tate found that overconfident CEOs' investment was less sensitive to cash flow, especially in equity-dependent firms, because they see outside financing as cheap.
+explanation: Believing their projects are better than the market thinks, overconfident CEOs invest heavily when internal cash is plentiful and cut back when they must raise funds. Their Longholder measure flagged CEOs who kept deep in-the-money options until the final year.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/organizational-behavior/overconfidence-bias.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 5ecf780a5cd1ed9214df3c94378e3ff338928020
+concepts:
+- kt:overconfidence-bias
+- kt:behavioral-corporate-finance
+- kt:capital-budgeting
+difficulty: 3
+created: '2026-11-30'
+status: active

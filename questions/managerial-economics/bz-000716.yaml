@@ -1,0 +1,20 @@
+id: bz-000716
+area: managerial-economics
+kind: definition
+topic: 'Alfred Marshall: Cambridge Economist Who Built Modern Supply-and-Demand Analysis'
+topic_type: Person
+true_statement: Marshall's internal economies of scale depend on a firm's own resources, organization and management, while external economies depend on the development of the whole industry.
+false_statement: Marshall's external economies of scale depend on a firm's own resources, organization and management, while internal economies depend on the development of the whole industry.
+explanation: External economies are often gained through geographic localization, such as a pool of skilled workers and suppliers. That distinction is the root of later work on industrial districts and clusters.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/managerial-economics/alfred-marshall.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 2c31dd9baa627abbd46e1b64afc9b6dc8611a384
+concepts:
+- kt:alfred-marshall
+- kt:economies-of-scale
+- kt:industry-clusters
+difficulty: 2
+created: '2026-11-30'
+status: active

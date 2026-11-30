@@ -1,0 +1,19 @@
+id: bz-000673
+area: leadership-and-management
+kind: evidence
+topic: 'Frederick Winslow Taylor: Engineer and Founder of Scientific Management'
+topic_type: Person
+true_statement: Critics fault Taylor for a simplistic view of human motivation that led him to underrate workers' attitudes and encouraged authoritarian supervision.
+false_statement: Critics fault Taylor for an overly psychological view of motivation that led him to overrate workers' attitudes and discouraged close supervision.
+explanation: Taylor is credited with pioneering rational industrial management, but his system treated pay and measurement as the main levers. Critics argue this produced monotonous work and top-down control, and ignored how workers felt about the changes.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/frederick-winslow-taylor.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 1612b1388fec6c1b2af3ee741f97c91e1b1a240c
+concepts:
+- kt:frederick-winslow-taylor
+- kt:scientific-management
+difficulty: 2
+created: '2026-11-30'
+status: active

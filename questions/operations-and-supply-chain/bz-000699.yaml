@@ -1,0 +1,19 @@
+id: bz-000699
+area: operations-and-supply-chain
+kind: evidence
+topic: 'Six Sigma: Motorola''s DMAIC Method for Reducing Process Variation and Defects'
+topic_type: Practice
+true_statement: Schroeder and colleagues concluded in 2008 that Six Sigma's statistical tools largely resemble earlier quality methods, and its novelty lies in a parallel hierarchy of trained specialists.
+false_statement: Schroeder and colleagues concluded in 2008 that Six Sigma's organizational structure largely resembles earlier quality programs, and its novelty lies in new statistical tools.
+explanation: Their grounded-theory study found the belt hierarchy gives firms tighter control over improvement work and pulls people together across functions. That structure, not the statistics, is what sets it apart from TQM.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/six-sigma.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 35a74e19b649923dff7e44d9e05ccc66eaa41afd
+concepts:
+- kt:six-sigma
+- kt:total-quality-management
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000682
+area: business-history-and-cases
+kind: evidence
+topic: 'Hawthorne Studies: Western Electric''s Experiments on Work and Productivity'
+topic_type: Case
+true_statement: In 1978 Franke and Kaul argued that measured variables explained over 90% of output variance in the first relay experiment, leaving little room for human-relations factors.
+false_statement: In 1978 Franke and Kaul argued that human-relations factors explained over 90% of output variance in the first relay experiment, leaving little room for measured variables.
+explanation: Their regression challenged the human-relations reading of the test room. Milton Bloombaum's 1983 reanalysis blamed their result on algebraic artifacts and confounded variables, and found the original conclusions broadly supported.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/hawthorne-studies.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: d891a6fdbadb799d92706d8eda8c8a0c69284dd3
+concepts:
+- kt:hawthorne-studies
+- kt:human-relations-movement
+difficulty: 3
+created: '2026-11-30'
+status: active

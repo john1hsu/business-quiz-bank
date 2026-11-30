@@ -1,0 +1,19 @@
+id: bz-000711
+area: consulting-and-problem-solving
+kind: mechanism
+topic: 'A3 Report: Toyota''s Single-Sheet Format for Proposals, Status and Learning'
+topic_type: Practice
+true_statement: 'The A3''s one-page limit works as a forcing device: rather than urging authors to be focused and selective, it simply leaves no room for anything else.'
+false_statement: 'The A3''s one-page limit works as a loose guideline: authors are urged to be selective but may add appendix pages whenever a problem is complex.'
+explanation: The tight format pushes authors to gather facts, seek feedback and name owners before acting. Its sections follow PDCA, from background and cause analysis through countermeasures, implementation and follow-up.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/a3-report.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: a44ce4fe439ef77d8cd86b1c342f6da100975d2b
+concepts:
+- kt:a3-report
+- kt:pdca-cycle
+difficulty: 2
+created: '2026-11-30'
+status: active

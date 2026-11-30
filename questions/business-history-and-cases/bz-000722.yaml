@@ -1,0 +1,20 @@
+id: bz-000722
+area: business-history-and-cases
+kind: evidence
+topic: 'Xerox: From the 914 Copier to PARC and Leadership Through Quality'
+topic_type: Company
+true_statement: Chesbrough and Rosenbloom found that the Xerox PARC spin-offs that thrived built business models quite different from Xerox's own.
+false_statement: Chesbrough and Rosenbloom found that the Xerox PARC spin-offs that thrived closely copied the business model of Xerox's copier business.
+explanation: Their point was that Xerox's successful copier model shaped how it judged new inventions, filtering out ones that didn't fit. Spin-offs that failed showed little search for or learning about a workable model.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-history-and-cases/xerox.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 54f24c0f42498cb74244919ec1923b07f0ebb999
+concepts:
+- kt:xerox
+- kt:business-model
+- kt:open-innovation
+difficulty: 3
+created: '2026-11-30'
+status: active

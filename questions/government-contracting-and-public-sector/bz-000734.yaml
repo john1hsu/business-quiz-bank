@@ -1,0 +1,20 @@
+id: bz-000734
+area: government-contracting-and-public-sector
+kind: origin
+topic: 'Planning, Programming, Budgeting and Execution (PPBE): The Pentagon''s Resource Allocation Process'
+topic_type: Practice
+true_statement: Robert McNamara and his comptroller Charles Hitch introduced the Planning, Programming, and Budgeting System at the Pentagon in 1961, replacing service-by-service budgets.
+false_statement: Robert McNamara and his comptroller Charles Hitch introduced the Planning, Programming, and Budgeting System at the Pentagon in 1971, replacing service-by-service budgets.
+explanation: Before 1961 each service built its own budget with little overall guidance. Hitch brought RAND's economics of efficient allocation, grouping spending into mission categories and looking across several years; the 1970s instead saw Melvin Laird loosen the system.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/planning-programming-budgeting-and-execution.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: b96255f2898761c0079e47c21d61eae7c5d6534e
+concepts:
+- kt:planning-programming-budgeting-and-execution
+- kt:robert-mcnamara
+- kt:charles-hitch
+difficulty: 2
+created: '2026-11-30'
+status: active

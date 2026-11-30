@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 636,
- "active": 636,
+ "count": 736,
+ "active": 736,
  "questions": [
   {
    "id": "bz-000001",
@@ -10357,6 +10357,1623 @@
    "difficulty": 1,
    "status": "active",
    "source": "https://john1hsu.github.io/business-knowledge-graph/articles/financial-statement-analysis.html"
+  },
+  {
+   "id": "bz-000638",
+   "area": "business-history-and-cases",
+   "kind": "mechanism",
+   "topic": "Google: From Stanford Search Project to Alphabet Inc.",
+   "t": "Edelman, Ostrovsky and Schwarz showed that in the generalized second-price auction used for search ads, bidding your true value is not an equilibrium strategy.",
+   "f": "Edelman, Ostrovsky and Schwarz showed that in the generalized second-price auction used for search ads, bidding your true value is always an equilibrium strategy.",
+   "x": "The search-ad auction looks like the textbook Vickrey-Clarke-Groves mechanism, where truthful bidding is optimal, but it behaves differently. Because each slot's price depends on the next bid down, advertisers gain by shading their bids.",
+   "concepts": [
+    "kt:google",
+    "kt:digital-advertising-industry"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/google.html"
+  },
+  {
+   "id": "bz-000639",
+   "area": "business-history-and-cases",
+   "kind": "origin",
+   "topic": "Google: From Stanford Search Project to Alphabet Inc.",
+   "t": "Brin and Page's Stanford paper named their link-based ranking measure PageRank and modelled it as a random surfer following links.",
+   "f": "Brin and Page's Stanford paper named their link-based ranking measure BackRub and modelled it as a random surfer following links.",
+   "x": "BackRub was the name of the founders' first search engine; PageRank was the measure it used, weighting links from heavily linked pages more. The paper computed it iteratively across the whole link graph.",
+   "concepts": [
+    "kt:google",
+    "kt:larry-page",
+    "kt:sergey-brin"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/google.html"
+  },
+  {
+   "id": "bz-000640",
+   "area": "business-history-and-cases",
+   "kind": "figure",
+   "topic": "Google: From Stanford Search Project to Alphabet Inc.",
+   "t": "In fiscal 2025 Google Search & other brought in $224.5 billion of Alphabet's $402.8 billion in revenues.",
+   "f": "In fiscal 2025 Google Search & other brought in $294.7 billion of Alphabet's $402.8 billion in revenues.",
+   "x": "$294.7 billion was all Google advertising, which also includes YouTube and network ads; search alone was $224.5 billion. Advertising overall still made up more than 70% of Alphabet's revenue, which is why it is studied as an ad-funded two-sided market.",
+   "concepts": [
+    "kt:google",
+    "kt:two-sided-market"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/google.html",
+   "asOf": "FY2025"
+  },
+  {
+   "id": "bz-000641",
+   "area": "business-models",
+   "kind": "origin",
+   "topic": "Value Proposition: The Promised Net Benefit That Gives Target Customers a Reason to Choose",
+   "t": "Michael Lanning and Edward Michaels coined the term value proposition in a 1988 McKinsey staff paper titled \"A business is a value delivery system.\"",
+   "f": "Michael Lanning and Edward Michaels coined the term value proposition in a 1998 McKinsey staff paper titled \"A business is a value delivery system.\"",
+   "x": "The staff paper dates to June 1988. 1998 is the year Lanning published his book Delivering Profitable Value, which developed the idea further; he traced the underlying thinking back to about 1983.",
+   "concepts": [
+    "kt:value-proposition",
+    "kt:michael-lanning",
+    "kt:edward-michaels"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/value-proposition.html"
+  },
+  {
+   "id": "bz-000642",
+   "area": "business-models",
+   "kind": "mechanism",
+   "topic": "Value Proposition: The Promised Net Benefit That Gives Target Customers a Reason to Choose",
+   "t": "Lanning and Michaels recast the business system from \"make, then sell\" into three stages: choose the value, provide the value, and communicate the value.",
+   "f": "Lanning and Michaels recast the business system from \"choose, provide, communicate the value\" into two stages: make the product, then sell it.",
+   "x": "Their point was to replace the production-first sequence with customer-facing stages, so every function can show which stage of the promised value its work supports. That keeps manufacturing, advertising and service reinforcing one promise.",
+   "concepts": [
+    "kt:value-proposition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/value-proposition.html"
+  },
+  {
+   "id": "bz-000643",
+   "area": "business-models",
+   "kind": "evidence",
+   "topic": "Value Proposition: The Promised Net Benefit That Gives Target Customers a Reason to Choose",
+   "t": "Anderson, Narus and Van Rossum warned that listing every conceivable benefit invites benefit assertion, so B2B suppliers must demonstrate and document superior value.",
+   "f": "Anderson, Narus and Van Rossum argued that listing every conceivable benefit is the safest approach, so B2B suppliers need not document superior value.",
+   "x": "They found most business-market propositions claim savings without proof and tout features customers may not care about. Their remedy was to focus on the benefits that matter and back them with evidence.",
+   "concepts": [
+    "kt:value-proposition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/value-proposition.html"
+  },
+  {
+   "id": "bz-000644",
+   "area": "corporate-finance",
+   "kind": "mechanism",
+   "topic": "Real Options: Valuing Managerial Flexibility in Capital Investment",
+   "t": "Dixit and Pindyck show that when an investment is irreversible and the firm can wait, the threshold for investing sits above the point where NPV equals zero.",
+   "f": "Dixit and Pindyck show that when an investment is irreversible and the firm can wait, the threshold for investing sits below the point where NPV equals zero.",
+   "x": "Investing now kills the option to wait for better information, and that lost option is a cost the simple NPV rule ignores. So a firm should demand a cushion above zero NPV before committing irreversible capital.",
+   "concepts": [
+    "kt:real-options",
+    "kt:net-present-value",
+    "kt:sunk-cost"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/real-options.html"
+  },
+  {
+   "id": "bz-000645",
+   "area": "corporate-finance",
+   "kind": "origin",
+   "topic": "Real Options: Valuing Managerial Flexibility in Capital Investment",
+   "t": "Trigeorgis traces the idea of growth options, early investments that open the door to later opportunities, to Stewart Myers's 1977 work on corporate borrowing.",
+   "f": "Trigeorgis traces the idea of growth options, early investments that open the door to later opportunities, to Robert Pindyck's 1977 work on corporate borrowing.",
+   "x": "Myers's 1977 paper is where the growth-option concept is traced. Pindyck, with Avinash Dixit, came later and gave the field its economic foundation in the 1994 book Investment under Uncertainty.",
+   "concepts": [
+    "kt:real-options",
+    "kt:stewart-myers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/real-options.html"
+  },
+  {
+   "id": "bz-000646",
+   "area": "corporate-finance",
+   "kind": "application",
+   "topic": "Real Options: Valuing Managerial Flexibility in Capital Investment",
+   "t": "In Luehrman's Franklin Chemical example, a plant proposal with a conventional NPV of about $0.1 million was worth roughly $64.9 million once its expansion was valued as a call option.",
+   "f": "In Luehrman's Franklin Chemical example, a plant proposal with a conventional NPV of about $64.9 million was worth only $0.1 million once its expansion was valued as a call option.",
+   "x": "Treating the year-3 expansion as a three-year call, rather than a fixed commitment, valued it at about $48.6 million. Added to phase 1's $16.3 million NPV, flexibility turned a marginal project into a clearly valuable one.",
+   "concepts": [
+    "kt:real-options",
+    "kt:black-scholes-model",
+    "kt:capital-budgeting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/real-options.html"
+  },
+  {
+   "id": "bz-000647",
+   "area": "government-contracting-and-public-sector",
+   "kind": "origin",
+   "topic": "Public Administration: Implementing Public Policy Through Government Agencies",
+   "t": "American public administration as a field is usually dated to Woodrow Wilson's essay \"The Study of Administration\" in Political Science Quarterly in 1887.",
+   "f": "American public administration as a field is usually dated to Woodrow Wilson's essay \"The Study of Administration\" in Political Science Quarterly in 1883.",
+   "x": "Wilson's essay appeared in 1887 and cast administration as the business-like execution of public law. 1883 is the year of the Pendleton Act, which created the merit-based federal civil service.",
+   "concepts": [
+    "kt:public-administration",
+    "kt:the-study-of-administration-1887"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/public-administration.html"
+  },
+  {
+   "id": "bz-000648",
+   "area": "government-contracting-and-public-sector",
+   "kind": "evidence",
+   "topic": "Public Administration: Implementing Public Policy Through Government Agencies",
+   "t": "Tansu Demir's 2009 survey of city managers supported a complementarity view in which elected officials and administrators share responsibilities, rather than a strict politics-administration split.",
+   "f": "Tansu Demir's 2009 survey of city managers supported a strict politics-administration split, in which administrators leave policymaking entirely to elected officials.",
+   "x": "Wilson's separation of politics from administration became the field's founding doctrine, but Demir found politics, policy and administration sit on a continuum. Administrators in his data carried substantial policymaking roles.",
+   "concepts": [
+    "kt:public-administration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/public-administration.html"
+  },
+  {
+   "id": "bz-000649",
+   "area": "government-contracting-and-public-sector",
+   "kind": "definition",
+   "topic": "Public Administration: Implementing Public Policy Through Government Agencies",
+   "t": "Christopher Hood's 1991 label New Public Management named reforms adopted from the early 1980s, mainly in English-speaking countries, that combined managerialism with economic rationalism.",
+   "f": "Christopher Hood's 1991 label New Public Management named reforms adopted from the early 1980s, mainly in continental European countries, that combined managerialism with economic rationalism.",
+   "x": "Hood's seven doctrines, such as explicit performance standards, output controls, disaggregated units and more competition, were a reaction against Weberian bureaucracy. The movement was strongest in Anglophone countries.",
+   "concepts": [
+    "kt:public-administration",
+    "kt:new-public-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/public-administration.html"
+  },
+  {
+   "id": "bz-000650",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "definition",
+   "topic": "Effectuation: Sarasvathy's Logic of Entrepreneurial Expertise",
+   "t": "Causation takes a desired effect as given and chooses means to reach it by prediction; effectuation takes a set of means as given and chooses among the effects they could produce.",
+   "f": "Effectuation takes a desired effect as given and chooses means to reach it by prediction; causation takes a set of means as given and chooses among the effects they could produce.",
+   "x": "Effectuation is a logic of control rather than prediction: if you can shape the future, you don't need to forecast it. Causation is the familiar goal-first planning logic of the business plan.",
+   "concepts": [
+    "kt:effectuation",
+    "kt:business-plan"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/effectuation.html"
+  },
+  {
+   "id": "bz-000651",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "mechanism",
+   "topic": "Effectuation: Sarasvathy's Logic of Entrepreneurial Expertise",
+   "t": "Effectuation's affordable-loss principle tells founders to commit only what they can afford to lose, rather than choosing projects by forecast returns.",
+   "f": "Effectuation's bird-in-hand principle tells founders to commit only what they can afford to lose, rather than choosing projects by forecast returns.",
+   "x": "Affordable loss caps the downside instead of maximizing expected return, which makes it resemble real-options thinking. Bird in hand is a different principle: start from who you are, what you know and whom you know.",
+   "concepts": [
+    "kt:effectuation",
+    "kt:real-options"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/effectuation.html"
+  },
+  {
+   "id": "bz-000652",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "origin",
+   "topic": "Effectuation: Sarasvathy's Logic of Entrepreneurial Expertise",
+   "t": "Sarasvathy built effectuation from think-aloud protocols in which expert entrepreneurs, each with at least 15 years of founding ventures, reasoned through a hypothetical startup case.",
+   "f": "Sarasvathy built effectuation from a large survey of first-time founders, each with under five years of experience, who rated how they planned their own startups.",
+   "x": "Her late-1990s doctoral work at Carnegie Mellon, under Herbert Simon, recorded experts reasoning aloud through ten decisions. She concluded their expertise lay not in better forecasting but in a different, non-predictive logic.",
+   "concepts": [
+    "kt:effectuation",
+    "kt:saras-sarasvathy",
+    "kt:herbert-simon"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/effectuation.html"
+  },
+  {
+   "id": "bz-000653",
+   "area": "marketing",
+   "kind": "mechanism",
+   "topic": "Net Promoter Score: Reichheld's Likelihood-to-Recommend Loyalty Metric",
+   "t": "Net Promoter Score counts customers rating 9 or 10 as promoters and 0 to 6 as detractors, then subtracts the detractor share from the promoter share.",
+   "f": "Net Promoter Score counts customers rating 7 to 10 as promoters and 0 to 6 as detractors, then subtracts the detractor share from the promoter share.",
+   "x": "Ratings of 7 or 8 are passives and count in neither group, so they only dilute the score. Because it is a difference of percentages, NPS can run from −100 to +100.",
+   "concepts": [
+    "kt:net-promoter-score"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/net-promoter-score.html"
+  },
+  {
+   "id": "bz-000654",
+   "area": "marketing",
+   "kind": "evidence",
+   "topic": "Net Promoter Score: Reichheld's Likelihood-to-Recommend Loyalty Metric",
+   "t": "Keiningham and colleagues' 2007 study, using Norwegian Customer Satisfaction Barometer data on 21 firms, could not replicate the claim that NPS predicts growth better than other loyalty measures.",
+   "f": "Keiningham and colleagues' 2007 study, using Norwegian Customer Satisfaction Barometer data on 21 firms, confirmed that NPS predicts growth better than other loyalty measures.",
+   "x": "Drawing on more than 15,500 interviews and a comparison with the ACSI, they found no clear superiority for NPS, even in Reichheld's exemplar industries. Later studies find NPS and satisfaction about equally predictive.",
+   "concepts": [
+    "kt:net-promoter-score",
+    "kt:american-customer-satisfaction-index"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/net-promoter-score.html"
+  },
+  {
+   "id": "bz-000655",
+   "area": "marketing",
+   "kind": "figure",
+   "topic": "Net Promoter Score: Reichheld's Likelihood-to-Recommend Loyalty Metric",
+   "t": "Reichheld and his Bain colleagues reported that by 2021 about two-thirds of the Fortune 1000 used Net Promoter Score.",
+   "f": "Reichheld and his Bain colleagues reported that by 2021 about one-tenth of the Fortune 1000 used Net Promoter Score.",
+   "x": "A single, easy-to-communicate number spread quickly into dashboards, pay plans and earnings calls. That popularity is also why Net Promoter 3.0 warned that bonuses tied to scores invite pleading and manipulation.",
+   "concepts": [
+    "kt:net-promoter-score",
+    "kt:marketing-metrics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/net-promoter-score.html",
+   "asOf": "2021"
+  },
+  {
+   "id": "bz-000656",
+   "area": "operations-and-supply-chain",
+   "kind": "origin",
+   "topic": "PDCA Cycle: Plan-Do-Check-Act Iterative Improvement",
+   "t": "Deming disliked the word \"check\" and, in a 1990 letter, urged that the cycle be called plan-do-study-act rather than plan-do-check-act.",
+   "f": "Deming disliked the word \"study\" and, in a 1990 letter, urged that the cycle be called plan-do-check-act rather than plan-do-study-act.",
+   "x": "Deming felt \"check\" suggested inspection or holding back, not learning. PDCA was a Japanese recasting of his 1950 wheel around 1951; he called PDCA a corruption and later labelled it the Shewhart Cycle for Learning and Improvement.",
+   "concepts": [
+    "kt:pdca-cycle",
+    "kt:w-edwards-deming"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/pdca-cycle.html"
+  },
+  {
+   "id": "bz-000657",
+   "area": "operations-and-supply-chain",
+   "kind": "mechanism",
+   "topic": "PDCA Cycle: Plan-Do-Check-Act Iterative Improvement",
+   "t": "In 1991 Moen, Nolan and Provost added an explicit prediction to the plan step, so the study step compares outcomes with expectations and each cycle tests a theory.",
+   "f": "In 1991 Moen, Nolan and Provost removed the prediction from the plan step, so the study step simply records outcomes and each cycle avoids testing a theory.",
+   "x": "Making a prediction up front turns the cycle into a learning experiment: a gap between result and expectation reveals what you misunderstood. Langley and colleagues later wrapped PDSA in the Model for Improvement in 1994.",
+   "concepts": [
+    "kt:pdca-cycle",
+    "kt:organizational-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/pdca-cycle.html"
+  },
+  {
+   "id": "bz-000658",
+   "area": "operations-and-supply-chain",
+   "kind": "evidence",
+   "topic": "PDCA Cycle: Plan-Do-Check-Act Iterative Improvement",
+   "t": "Taylor and colleagues' 2014 review of 73 healthcare studies using PDSA found only 19.2% ran linked iterative cycles and just 2 met all five fidelity principles.",
+   "f": "Taylor and colleagues' 2014 review of 73 healthcare studies using PDSA found 92% ran linked iterative cycles and most met all five fidelity principles.",
+   "x": "The review showed the method is easy to name but often applied loosely, with few explicit predictions or frequent data. The authors warned against judging quality improvement as a black box without checking how faithfully PDSA was used.",
+   "concepts": [
+    "kt:pdca-cycle"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/pdca-cycle.html"
+  },
+  {
+   "id": "bz-000659",
+   "area": "organizational-behavior",
+   "kind": "definition",
+   "topic": "Employee Motivation: Content and Process Theories of Work Motivation",
+   "t": "Content theories of motivation ask what people need, while process theories ask how people decide on the direction and intensity of their effort.",
+   "f": "Process theories of motivation ask what people need, while content theories ask how people decide on the direction and intensity of their effort.",
+   "x": "Maslow, Alderfer, McClelland and Herzberg are content theorists, focused on the needs that drive behaviour. Expectancy and equity theory are process theories, which fill the gap content theories leave about how effort is chosen.",
+   "concepts": [
+    "kt:employee-motivation",
+    "kt:maslows-hierarchy-of-needs",
+    "kt:expectancy-theory"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/employee-motivation.html"
+  },
+  {
+   "id": "bz-000660",
+   "area": "organizational-behavior",
+   "kind": "mechanism",
+   "topic": "Employee Motivation: Content and Process Theories of Work Motivation",
+   "t": "Expectancy theory multiplies the belief that effort leads to performance by instrumentality and valence, so a weak link anywhere in the chain depresses effort.",
+   "f": "Expectancy theory adds the belief that effort leads to performance to instrumentality and valence, so a strong link can make up for a weak one elsewhere.",
+   "x": "Because the terms multiply, a near-zero value on any of them drives motivation toward zero. That is why managers are told to tie rewards to measured performance, build self-efficacy and offer rewards people value.",
+   "concepts": [
+    "kt:employee-motivation",
+    "kt:expectancy-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/employee-motivation.html"
+  },
+  {
+   "id": "bz-000661",
+   "area": "organizational-behavior",
+   "kind": "evidence",
+   "topic": "Employee Motivation: Content and Process Theories of Work Motivation",
+   "t": "Cerasoli, Nicklin and Ford's 2014 meta-analysis found intrinsic motivation predicted the quality of work more strongly, while incentives explained more of the variance in quantity.",
+   "f": "Cerasoli, Nicklin and Ford's 2014 meta-analysis found intrinsic motivation predicted the quantity of work more strongly, while incentives explained more of the variance in quality.",
+   "x": "Across 183 samples, the two jointly predicted performance rather than competing. Incentives tied directly to performance did weaken the intrinsic-motivation link, consistent with partial crowding out.",
+   "concepts": [
+    "kt:employee-motivation",
+    "kt:self-determination-theory"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/employee-motivation.html"
+  },
+  {
+   "id": "bz-000662",
+   "area": "accounting-and-reporting",
+   "kind": "mechanism",
+   "topic": "Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification",
+   "t": "When purchase prices are rising, LIFO charges the newest, costliest units to cost of goods sold, lowering reported profit and taxable income.",
+   "f": "When purchase prices are rising, FIFO charges the newest, costliest units to cost of goods sold, lowering reported profit and taxable income.",
+   "x": "LIFO assumes the last units bought are sold first, so in inflation it matches high current costs against revenue. FIFO does the reverse, charging older, cheaper costs and leaving ending inventory nearer replacement cost.",
+   "concepts": [
+    "kt:inventory-costing-methods",
+    "kt:matching-principle"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/inventory-costing-methods.html"
+  },
+  {
+   "id": "bz-000663",
+   "area": "accounting-and-reporting",
+   "kind": "application",
+   "topic": "Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification",
+   "t": "Under the U.S. LIFO conformity rule, a taxpayer may use LIFO for tax only if it also uses LIFO in its reports to shareholders and lenders.",
+   "f": "Under the U.S. LIFO conformity rule, a taxpayer may use LIFO for tax only if it uses FIFO in its reports to shareholders and lenders.",
+   "x": "Section 472(c) is an exception to the usual freedom to keep different tax and book methods. It is why LIFO's tax saving comes bundled with lower reported earnings, which may explain why managers paid on earnings often prefer FIFO.",
+   "concepts": [
+    "kt:inventory-costing-methods",
+    "kt:gaap"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/inventory-costing-methods.html"
+  },
+  {
+   "id": "bz-000664",
+   "area": "accounting-and-reporting",
+   "kind": "figure",
+   "topic": "Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification",
+   "t": "For its fiscal year ended January 2023, Kroger recorded a LIFO charge of $626 million, up from $197 million the year before, as food inflation surged.",
+   "f": "For its fiscal year ended January 2023, Kroger recorded a LIFO charge of $197 million, down from $626 million the year before, as food inflation eased.",
+   "x": "Kroger valued about 89% of its inventories on LIFO, so rising food costs flowed straight into cost of goods sold. Its replacement cost exceeded the inventories' carrying amount by about $2.2 billion, the reserve an analyst adds back to compare it with a FIFO reporter.",
+   "concepts": [
+    "kt:inventory-costing-methods",
+    "kt:kroger"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/inventory-costing-methods.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "bz-000665",
+   "area": "business-ethics-and-governance",
+   "kind": "mechanism",
+   "topic": "Cadbury Report: The 1992 UK Code of Best Practice and Comply or Explain",
+   "t": "Under comply or explain, the London Stock Exchange required listed companies to state how far they followed the Cadbury Code and give reasons for any departure.",
+   "f": "Under comply or explain, the London Stock Exchange required listed companies to follow every provision of the Cadbury Code, with fines for any departure.",
+   "x": "The Code itself stayed voluntary; the listing rule only forced disclosure. Shareholders, not regulators, were left to judge whether an explanation was acceptable, which sets it apart from statutory regimes like Sarbanes-Oxley.",
+   "concepts": [
+    "kt:cadbury-report",
+    "kt:sarbanes-oxley-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cadbury-report.html"
+  },
+  {
+   "id": "bz-000666",
+   "area": "business-ethics-and-governance",
+   "kind": "evidence",
+   "topic": "Cadbury Report: The 1992 UK Code of Best Practice and Comply or Explain",
+   "t": "Dahya, McConnell and Travlos found that after the Cadbury Code, CEO turnover rose and became more sensitive to poor performance, mainly among firms that adopted it.",
+   "f": "Dahya, McConnell and Travlos found that after the Cadbury Code, CEO turnover fell and became less sensitive to poor performance, mainly among firms that adopted it.",
+   "x": "Their 2002 Journal of Finance study tested whether more outside board monitoring made weak CEOs likelier to be replaced, a direct check on agency costs. The authors cautioned that more turnover alone does not prove better performance.",
+   "concepts": [
+    "kt:cadbury-report",
+    "kt:agency-costs"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cadbury-report.html"
+  },
+  {
+   "id": "bz-000667",
+   "area": "business-ethics-and-governance",
+   "kind": "application",
+   "topic": "Cadbury Report: The 1992 UK Code of Best Practice and Comply or Explain",
+   "t": "The Cadbury Code recommended that every board have at least three non-executive directors, a majority of them independent of management.",
+   "f": "The Cadbury Code recommended that every board have at least three executive directors, a majority of them independent of the non-executives.",
+   "x": "Independent non-executives were meant to monitor management. The Code also wanted the chairman and chief executive roles separated in principle, and audit and remuneration committees made up of non-executives.",
+   "concepts": [
+    "kt:cadbury-report",
+    "kt:independent-director",
+    "kt:board-of-directors"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/cadbury-report.html"
+  },
+  {
+   "id": "bz-000668",
+   "area": "consulting-and-problem-solving",
+   "kind": "origin",
+   "topic": "Premortem: Prospective Hindsight for Anticipating Project Failure",
+   "t": "Gary Klein grounded the premortem in a 1989 study finding that imagining an event has already happened raises people's ability to identify reasons for outcomes by about 30%.",
+   "f": "Gary Klein grounded the premortem in a 1989 study finding that imagining an event might happen raises people's ability to identify reasons for outcomes by about 30%.",
+   "x": "The effect, called prospective hindsight, comes from treating failure as a certainty rather than a possibility. That shifts people from defending the plan to explaining an outcome, which makes concrete causes easier to generate.",
+   "concepts": [
+    "kt:premortem",
+    "kt:gary-klein",
+    "kt:prospective-hindsight"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/premortem.html"
+  },
+  {
+   "id": "bz-000669",
+   "area": "consulting-and-problem-solving",
+   "kind": "mechanism",
+   "topic": "Premortem: Prospective Hindsight for Anticipating Project Failure",
+   "t": "In Klein's premortem, the leader announces the plan has failed and each person first writes down reasons silently before anyone reads them aloud.",
+   "f": "In Klein's premortem, the leader announces the plan has failed and the group first discusses reasons openly before anyone writes them down.",
+   "x": "The silent, independent writing step, borrowed from the nominal group technique, keeps people from anchoring on the most senior voice. Reasons are then read out one at a time, starting with the project manager.",
+   "concepts": [
+    "kt:premortem",
+    "kt:nominal-group-technique"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/premortem.html"
+  },
+  {
+   "id": "bz-000670",
+   "area": "consulting-and-problem-solving",
+   "kind": "evidence",
+   "topic": "Premortem: Prospective Hindsight for Anticipating Project Failure",
+   "t": "Gandhi, Duke and Schweitzer found the premortem reduced overconfidence but increased self-serving attribution, with people blaming possible failure on factors outside their control.",
+   "f": "Gandhi, Duke and Schweitzer found the premortem increased overconfidence but reduced self-serving attribution, with people blaming possible failure on factors within their control.",
+   "x": "Their pre-registered experiments with 2,345 participants also found people were no more willing to take corrective action. The lesson for facilitators is to steer teams toward controllable causes and concrete fixes.",
+   "concepts": [
+    "kt:premortem",
+    "kt:overconfidence-bias"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/premortem.html"
+  },
+  {
+   "id": "bz-000671",
+   "area": "leadership-and-management",
+   "kind": "origin",
+   "topic": "Frederick Winslow Taylor: Engineer and Founder of Scientific Management",
+   "t": "At Bethlehem Steel, Taylor and metallurgist J. Maunsel White developed the Taylor-White process for heat-treating tool steel, which raised cutting capacity by 200 to 300 percent.",
+   "f": "At Bethlehem Steel, Taylor and engineer Sanford E. Thompson developed the Taylor-White process for heat-treating tool steel, which raised cutting capacity by 200 to 300 percent.",
+   "x": "White was the metallurgist behind the process, which won an award at the 1900 Paris Exposition and the Franklin Institute's Elliott Cresson Medal in 1902. Thompson was a later collaborator Taylor paid to gather time-study data and help write books.",
+   "concepts": [
+    "kt:frederick-winslow-taylor",
+    "kt:high-speed-steel"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/frederick-winslow-taylor.html"
+  },
+  {
+   "id": "bz-000672",
+   "area": "leadership-and-management",
+   "kind": "application",
+   "topic": "Frederick Winslow Taylor: Engineer and Founder of Scientific Management",
+   "t": "In 1910 Louis Brandeis made Taylor's methods famous by invoking them before the Interstate Commerce Commission in the eastern railroad rate case.",
+   "f": "In 1910 Louis Brandeis made Taylor's methods famous by invoking them before a special House committee investigating shop-management systems.",
+   "x": "Brandeis argued that efficiency, not higher rates, should fund the railroads, which brought scientific management national attention. The House committee came later: Taylor himself testified before it in January 1912, after labor conflict at the Watertown Arsenal.",
+   "concepts": [
+    "kt:frederick-winslow-taylor",
+    "kt:scientific-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/frederick-winslow-taylor.html"
+  },
+  {
+   "id": "bz-000673",
+   "area": "leadership-and-management",
+   "kind": "evidence",
+   "topic": "Frederick Winslow Taylor: Engineer and Founder of Scientific Management",
+   "t": "Critics fault Taylor for a simplistic view of human motivation that led him to underrate workers' attitudes and encouraged authoritarian supervision.",
+   "f": "Critics fault Taylor for an overly psychological view of motivation that led him to overrate workers' attitudes and discouraged close supervision.",
+   "x": "Taylor is credited with pioneering rational industrial management, but his system treated pay and measurement as the main levers. Critics argue this produced monotonous work and top-down control, and ignored how workers felt about the changes.",
+   "concepts": [
+    "kt:frederick-winslow-taylor",
+    "kt:scientific-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/frederick-winslow-taylor.html"
+  },
+  {
+   "id": "bz-000674",
+   "area": "managerial-economics",
+   "kind": "definition",
+   "topic": "Price Discrimination: Charging Different Customers Different Prices for the Same Good",
+   "t": "In Pigou's taxonomy, third-degree price discrimination splits buyers into groups with a visible mark, each paying its own monopoly price, while first degree sells each unit at the buyer's maximum valuation.",
+   "f": "In Pigou's taxonomy, first-degree price discrimination splits buyers into groups with a visible mark, each paying its own monopoly price, while third degree sells each unit at the buyer's maximum valuation.",
+   "x": "Pigou's 1920 Economics of Welfare treated first degree, which leaves buyers no surplus, as largely theoretical, and third degree as the form found in practice. Second degree uses a few price tiers that buyers sort themselves into.",
+   "concepts": [
+    "kt:price-discrimination",
+    "kt:arthur-cecil-pigou",
+    "kt:the-economics-of-welfare"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/price-discrimination.html"
+  },
+  {
+   "id": "bz-000675",
+   "area": "managerial-economics",
+   "kind": "mechanism",
+   "topic": "Price Discrimination: Charging Different Customers Different Prices for the Same Good",
+   "t": "Robinson, Schmalensee and Varian showed that with a fixed set of equally efficient firms, third-degree price discrimination can raise total welfare only if it increases total output.",
+   "f": "Robinson, Schmalensee and Varian showed that with a fixed set of equally efficient firms, third-degree price discrimination always raises total welfare even if total output is unchanged.",
+   "x": "If output stays the same, discrimination just reshuffles a given quantity toward lower-value uses, which cannot raise welfare. Only when it opens up sales that uniform pricing would have missed can it come out ahead.",
+   "concepts": [
+    "kt:price-discrimination",
+    "kt:industrial-organization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/price-discrimination.html"
+  },
+  {
+   "id": "bz-000676",
+   "area": "managerial-economics",
+   "kind": "application",
+   "topic": "Price Discrimination: Charging Different Customers Different Prices for the Same Good",
+   "t": "The Robinson-Patman Act limits charging competing buyers different prices for commodities of like grade and quality, but it does not cover services.",
+   "f": "The Robinson-Patman Act limits charging competing buyers different prices for services of like quality, but it does not cover commodities.",
+   "x": "The act targets price differences on goods that may injure competition among the buyers. Sellers can defend a difference as cost-justified or as a good-faith response to a competitor's price.",
+   "concepts": [
+    "kt:price-discrimination",
+    "kt:robinson-patman-act",
+    "kt:antitrust-law"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/price-discrimination.html"
+  },
+  {
+   "id": "bz-000677",
+   "area": "strategy",
+   "kind": "definition",
+   "topic": "Operational Effectiveness: Performing Similar Activities Better Than Rivals",
+   "t": "Porter's productivity frontier is the set of all best practices available at a given moment, and it keeps shifting outward as new technologies and management methods appear.",
+   "f": "Porter's productivity frontier is the set of all best practices available at a given moment, and it stays fixed once an industry's technologies and management methods mature.",
+   "x": "Operational effectiveness means moving toward that frontier. Because the frontier keeps moving out, staying near it is continuous work, and since rivals chase the same frontier, it rarely gives lasting advantage on its own.",
+   "concepts": [
+    "kt:operational-effectiveness",
+    "kt:michael-porter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operational-effectiveness.html"
+  },
+  {
+   "id": "bz-000678",
+   "area": "strategy",
+   "kind": "evidence",
+   "topic": "Operational Effectiveness: Performing Similar Activities Better Than Rivals",
+   "t": "Bloom, Sadun and Van Reenen's survey of over 11,000 manufacturers found about 77% of the variation in management practices lay within the same country and industry.",
+   "f": "Bloom, Sadun and Van Reenen's survey of over 11,000 manufacturers found about 77% of the variation in management practices lay between countries and industries.",
+   "x": "Wide, lasting gaps among similar firms in the same market are hard to square with Porter's view that best practice diffuses quickly. Better-managed firms were also more productive, profitable and likely to survive.",
+   "concepts": [
+    "kt:operational-effectiveness",
+    "kt:competitive-advantage"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operational-effectiveness.html"
+  },
+  {
+   "id": "bz-000679",
+   "area": "strategy",
+   "kind": "application",
+   "topic": "Operational Effectiveness: Performing Similar Activities Better Than Rivals",
+   "t": "Porter's Continental Lite example shows that copying Southwest's low-cost practices while staying a full-service airline produced neither low cost nor a distinctive position.",
+   "f": "Porter's Continental Lite example shows that copying Southwest's low-cost practices while staying a full-service airline produced both low cost and a distinctive position.",
+   "x": "Continental Lite lost hundreds of millions of dollars because it adopted a rival's practices without making the trade-offs behind them. Porter uses it to show that strategic positioning requires choosing what not to do.",
+   "concepts": [
+    "kt:operational-effectiveness",
+    "kt:strategic-positioning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/operational-effectiveness.html"
+  },
+  {
+   "id": "bz-000680",
+   "area": "business-history-and-cases",
+   "kind": "origin",
+   "topic": "Hawthorne Studies: Western Electric's Experiments on Work and Productivity",
+   "t": "In 1928 Hawthorne superintendent George Pennock asked Harvard's Elton Mayo to interpret the relay test room results, and Mayo worked on them with his protégé Fritz Roethlisberger.",
+   "f": "In 1928 Hawthorne superintendent George Pennock asked Harvard's Fritz Roethlisberger to interpret the relay test room results, and he worked on them with his protégé Elton Mayo.",
+   "x": "Mayo was the senior figure and Roethlisberger his protégé. Together they concluded that mental attitudes, good supervision and informal group relations were the keys to productivity, the core claim of the human relations movement.",
+   "concepts": [
+    "kt:hawthorne-studies",
+    "kt:elton-mayo",
+    "kt:fritz-roethlisberger"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hawthorne-studies.html"
+  },
+  {
+   "id": "bz-000681",
+   "area": "business-history-and-cases",
+   "kind": "mechanism",
+   "topic": "Hawthorne Studies: Western Electric's Experiments on Work and Productivity",
+   "t": "In the Hawthorne Bank Wiring Observation Room, output did not rise, partly because the men held an informal understanding not to exceed a fair day's work.",
+   "f": "In the Hawthorne Bank Wiring Observation Room, output rose sharply, partly because the men held an informal understanding to compete to exceed a fair day's work.",
+   "x": "Unlike the relay test room, the fourteen bank wiremen showed how a group norm can cap output regardless of management's goals. The finding is a classic illustration of informal group norms at work.",
+   "concepts": [
+    "kt:hawthorne-studies",
+    "kt:group-norms"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hawthorne-studies.html"
+  },
+  {
+   "id": "bz-000682",
+   "area": "business-history-and-cases",
+   "kind": "evidence",
+   "topic": "Hawthorne Studies: Western Electric's Experiments on Work and Productivity",
+   "t": "In 1978 Franke and Kaul argued that measured variables explained over 90% of output variance in the first relay experiment, leaving little room for human-relations factors.",
+   "f": "In 1978 Franke and Kaul argued that human-relations factors explained over 90% of output variance in the first relay experiment, leaving little room for measured variables.",
+   "x": "Their regression challenged the human-relations reading of the test room. Milton Bloombaum's 1983 reanalysis blamed their result on algebraic artifacts and confounded variables, and found the original conclusions broadly supported.",
+   "concepts": [
+    "kt:hawthorne-studies",
+    "kt:human-relations-movement"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/hawthorne-studies.html"
+  },
+  {
+   "id": "bz-000683",
+   "area": "business-models",
+   "kind": "origin",
+   "topic": "Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting",
+   "t": "Lerner and Tirole's 2002 paper explained much apparent altruism in open source through career concerns: contributors signal their skill to employers and investors.",
+   "f": "Lerner and Tirole's 2002 paper explained much apparent career signaling in open source through altruism: contributors give their skill freely to the community.",
+   "x": "Drawing on labor economics, they argued developers gain immediate benefits from fixing software they use and delayed benefits from showing their talent. Open source suits signaling because contributions are visible and attributable.",
+   "concepts": [
+    "kt:open-source-business-model",
+    "kt:some-simple-economics-of-open-source-2002"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/open-source-business-model.html"
+  },
+  {
+   "id": "bz-000684",
+   "area": "business-models",
+   "kind": "mechanism",
+   "topic": "Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting",
+   "t": "In dual licensing, software ships under a reciprocal license such as the GPL, and customers who cannot accept its terms buy a commercial license instead.",
+   "f": "In open core, software ships under a reciprocal license such as the GPL, and customers who cannot accept its terms buy a commercial license instead.",
+   "x": "Open core is different: a free core is paired with withheld paid features, which Riehle calls dual licensing plus freemium. Both depend on the firm owning the copyright, which is why it often requires contributors to assign theirs.",
+   "concepts": [
+    "kt:open-source-business-model",
+    "kt:freemium"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/open-source-business-model.html"
+  },
+  {
+   "id": "bz-000685",
+   "area": "business-models",
+   "kind": "figure",
+   "topic": "Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting",
+   "t": "IBM completed its acquisition of Red Hat in July 2019 for $190 per share in cash, an equity value of about $34 billion.",
+   "f": "IBM completed its acquisition of Red Hat in July 2019 for $19 per share in cash, an equity value of about $3.4 billion.",
+   "x": "The price was roughly ten times Red Hat's fiscal 2019 revenue of about $3.36 billion. It showed that a company whose core product was freely licensed could still command a large valuation through support subscriptions.",
+   "concepts": [
+    "kt:open-source-business-model",
+    "kt:red-hat"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/open-source-business-model.html",
+   "asOf": "2019"
+  },
+  {
+   "id": "bz-000686",
+   "area": "corporate-finance",
+   "kind": "definition",
+   "topic": "Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control",
+   "t": "A vertical merger buys a supplier or distributor at an earlier or later stage, while a horizontal merger joins firms at the same stage of the same industry.",
+   "f": "A horizontal merger buys a supplier or distributor at an earlier or later stage, while a vertical merger joins firms at the same stage of the same industry.",
+   "x": "Think of the supply chain as a vertical line: moving up or down it is vertical integration. Combining rivals side by side is horizontal, and joining unrelated businesses to spread risk is a conglomerate deal.",
+   "concepts": [
+    "kt:mergers-and-acquisitions"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/mergers-and-acquisitions.html"
+  },
+  {
+   "id": "bz-000687",
+   "area": "corporate-finance",
+   "kind": "evidence",
+   "topic": "Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control",
+   "t": "Event studies find target shareholders typically earn 15 to 30 percent abnormal returns when a deal is announced, while bidder returns cluster around zero.",
+   "f": "Event studies find bidder shareholders typically earn 15 to 30 percent abnormal returns when a deal is announced, while target returns cluster around zero.",
+   "x": "Bidder returns range from about +5 to −5 percent and studies disagree on their sign, while combined returns are small but positive. So M&A tends to create some value but hands most of it to the target's owners, putting the onus on acquirers not to overpay.",
+   "concepts": [
+    "kt:mergers-and-acquisitions",
+    "kt:business-valuation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/mergers-and-acquisitions.html"
+  },
+  {
+   "id": "bz-000688",
+   "area": "corporate-finance",
+   "kind": "figure",
+   "topic": "Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control",
+   "t": "Moeller, Schlingemann and Stulz estimate acquirers' shareholders lost 12 cents per dollar spent, about $240 billion, on deal announcements from 1998 to 2001.",
+   "f": "Moeller, Schlingemann and Stulz estimate acquirers' shareholders lost 1.6 cents per dollar spent, about $7 billion, on deal announcements from 1998 to 2001.",
+   "x": "The smaller figures describe the whole of the 1980s. In the late-1990s wave, a few acquisitions by very highly valued firms drove most of the losses, which exceeded target gains by $134 billion.",
+   "concepts": [
+    "kt:mergers-and-acquisitions",
+    "kt:overconfidence-bias"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/mergers-and-acquisitions.html",
+   "asOf": "1998-2001"
+  },
+  {
+   "id": "bz-000689",
+   "area": "government-contracting-and-public-sector",
+   "kind": "origin",
+   "topic": "Competition in Contracting Act (CICA): Full and Open Competition in Federal Procurement",
+   "t": "Before the 1984 Competition in Contracting Act, the main federal procurement statutes from 1947 and 1949 asked for competition only \"whenever practicable.\"",
+   "f": "Before the 1984 Competition in Contracting Act, the main federal procurement statutes from 1947 and 1949 already required full and open competition for every award.",
+   "x": "Senate reports blamed unnecessary sole-source awards on year-end spending rushes, poor planning and overly detailed specifications. CICA replaced the old preference for sealed bids with a single full-and-open competition standard.",
+   "concepts": [
+    "kt:competition-in-contracting-act",
+    "kt:sole-source-contracting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/competition-in-contracting-act.html"
+  },
+  {
+   "id": "bz-000690",
+   "area": "government-contracting-and-public-sector",
+   "kind": "mechanism",
+   "topic": "Competition in Contracting Act (CICA): Full and Open Competition in Federal Procurement",
+   "t": "Under CICA, sealed bids fit when award turns on price, discussions are unnecessary and more than one bid is expected; otherwise agencies use competitive proposals.",
+   "f": "Under CICA, competitive proposals fit when award turns on price, discussions are unnecessary and more than one bid is expected; otherwise agencies use sealed bids.",
+   "x": "Sealed bidding is the simple, price-only route. When an agency needs to weigh technical merit or hold discussions with offerors, the statute points it to competitive proposals instead.",
+   "concepts": [
+    "kt:competition-in-contracting-act",
+    "kt:federal-acquisition-regulation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/competition-in-contracting-act.html"
+  },
+  {
+   "id": "bz-000691",
+   "area": "government-contracting-and-public-sector",
+   "kind": "evidence",
+   "topic": "Competition in Contracting Act (CICA): Full and Open Competition in Federal Procurement",
+   "t": "GAO found that from FY2005 to FY2009, competed federal contracts that drew only one offer stayed at roughly 13% of obligations each year.",
+   "f": "GAO found that from FY2005 to FY2009, competed federal contracts that drew only one offer fell from roughly 13% of obligations to near zero.",
+   "x": "Noncompetitive contracts did fall over the period, from about 35.6% to 31.2% of obligations, but one-offer competitions did not. That gap is why critics say CICA polices the form of competition better than its substance.",
+   "concepts": [
+    "kt:competition-in-contracting-act",
+    "kt:government-accountability-office"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/competition-in-contracting-act.html"
+  },
+  {
+   "id": "bz-000692",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "mechanism",
+   "topic": "Stage-Gate Process: Cooper's Idea-to-Launch System for New Product Development",
+   "t": "At each Stage-Gate gate, senior managers who own the needed resources choose go, kill, hold or recycle, and a go also fixes the budget, people and next gate date.",
+   "f": "At each Stage-Gate gate, the project team itself chooses go, kill, hold or recycle, and a go leaves the budget, people and next gate date to be set later.",
+   "x": "Gates are where resources are actually committed, so the gatekeepers must be the people who control them. Cooper recommends scoring projects against explicit criteria so go/kill decisions rest on evidence rather than advocacy.",
+   "concepts": [
+    "kt:stage-gate-process",
+    "kt:product-portfolio-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stage-gate-process.html"
+  },
+  {
+   "id": "bz-000693",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "evidence",
+   "topic": "Stage-Gate Process: Cooper's Idea-to-Launch System for New Product Development",
+   "t": "Trott and colleagues argued in 2022 that Stage-Gate suits known markets with known solutions but copes poorly with the uncertainty of discontinuous products.",
+   "f": "Trott and colleagues argued in 2022 that Stage-Gate suits discontinuous products with high uncertainty but copes poorly with known markets and known solutions.",
+   "x": "Rigorous, sequential gate criteria make projects less flexible once a product definition is locked. They also noted that projects can pass every gate and still fail commercially; Cooper himself conceded classic gating can be too linear.",
+   "concepts": [
+    "kt:stage-gate-process",
+    "kt:disruptive-innovation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stage-gate-process.html"
+  },
+  {
+   "id": "bz-000694",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "application",
+   "topic": "Stage-Gate Process: Cooper's Idea-to-Launch System for New Product Development",
+   "t": "In Cooper and Sommer's Agile-Stage-Gate study, manufacturers kept the gates but ran each stage as time-boxed sprints of about two to four weeks.",
+   "f": "In Cooper and Sommer's Agile-Stage-Gate study, manufacturers kept the sprints but dropped the gates, running projects as one continuous agile backlog.",
+   "x": "The hybrid grafted agile's iterations onto the gate structure, and gate deliverables shifted from reports toward working prototypes. Firms such as Danfoss and LEGO Education usually reserved it for their larger, riskier projects.",
+   "concepts": [
+    "kt:stage-gate-process",
+    "kt:agile-software-development"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/stage-gate-process.html"
+  },
+  {
+   "id": "bz-000695",
+   "area": "marketing",
+   "kind": "origin",
+   "topic": "Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence",
+   "t": "Christian Grönroos's 1984 model split perceived service quality into technical quality, what the customer receives, and functional quality, how it is delivered.",
+   "f": "Christian Grönroos's 1984 model split perceived service quality into functional quality, what the customer receives, and technical quality, how it is delivered.",
+   "x": "Grönroos's Nordic school stressed the buyer-seller interaction, and his key managerial point was that the manner of delivery matters a great deal. Both dimensions are filtered through the firm's corporate image.",
+   "concepts": [
+    "kt:service-quality",
+    "kt:christian-gronroos"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/service-quality.html"
+  },
+  {
+   "id": "bz-000696",
+   "area": "marketing",
+   "kind": "mechanism",
+   "topic": "Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence",
+   "t": "In Brady and Cronin's 2001 hierarchical model, reliability, responsiveness and empathy modify each subdimension of service quality rather than standing as dimensions of their own.",
+   "f": "In Brady and Cronin's 2001 hierarchical model, reliability, responsiveness and empathy stand as the three primary dimensions of service quality, replacing outcome and interaction quality.",
+   "x": "Their three primary dimensions are outcome, interaction and physical environment quality, each with three subdimensions. This reconciled the schools: outcome and interaction echo Grönroos's technical and functional quality.",
+   "concepts": [
+    "kt:service-quality",
+    "kt:servqual"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/service-quality.html"
+  },
+  {
+   "id": "bz-000697",
+   "area": "marketing",
+   "kind": "application",
+   "topic": "Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence",
+   "t": "In OpenStax's service-profit chain example, Taco Bell's low-turnover restaurants had twice the sales and 55 percent higher profits than its high-turnover stores.",
+   "f": "In OpenStax's service-profit chain example, Taco Bell's high-turnover restaurants had twice the sales and 55 percent higher profits than its low-turnover stores.",
+   "x": "The service-profit chain holds that internal service quality drives employee satisfaction, which then feeds customer satisfaction, loyalty and profit. Stable, satisfied staff are the first link, which is why lower turnover paid off.",
+   "concepts": [
+    "kt:service-quality",
+    "kt:internal-service-quality",
+    "kt:customer-loyalty"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/service-quality.html"
+  },
+  {
+   "id": "bz-000698",
+   "area": "operations-and-supply-chain",
+   "kind": "definition",
+   "topic": "Six Sigma: Motorola's DMAIC Method for Reducing Process Variation and Defects",
+   "t": "Lean, derived from the Toyota Production System, removes non-value-added waste, while Six Sigma focuses on reducing process variation.",
+   "f": "Six Sigma, derived from the Toyota Production System, removes non-value-added waste, while lean focuses on reducing process variation.",
+   "x": "The two are often deployed together precisely because they attack different problems. Six Sigma came from Motorola in the 1980s and uses statistics to cut the variation that produces defects.",
+   "concepts": [
+    "kt:six-sigma",
+    "kt:lean-manufacturing"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/six-sigma.html"
+  },
+  {
+   "id": "bz-000699",
+   "area": "operations-and-supply-chain",
+   "kind": "evidence",
+   "topic": "Six Sigma: Motorola's DMAIC Method for Reducing Process Variation and Defects",
+   "t": "Schroeder and colleagues concluded in 2008 that Six Sigma's statistical tools largely resemble earlier quality methods, and its novelty lies in a parallel hierarchy of trained specialists.",
+   "f": "Schroeder and colleagues concluded in 2008 that Six Sigma's organizational structure largely resembles earlier quality programs, and its novelty lies in new statistical tools.",
+   "x": "Their grounded-theory study found the belt hierarchy gives firms tighter control over improvement work and pulls people together across functions. That structure, not the statistics, is what sets it apart from TQM.",
+   "concepts": [
+    "kt:six-sigma",
+    "kt:total-quality-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/six-sigma.html"
+  },
+  {
+   "id": "bz-000700",
+   "area": "operations-and-supply-chain",
+   "kind": "evidence",
+   "topic": "Six Sigma: Motorola's DMAIC Method for Reducing Process Variation and Defects",
+   "t": "Benner and Tushman found that more process-management activity in photography and paint firms went with fewer patents built on knowledge new to the firm.",
+   "f": "Benner and Tushman found that more process-management activity in photography and paint firms went with more patents built on knowledge new to the firm.",
+   "x": "Programs like Six Sigma tilted patenting toward incremental work on existing knowledge. Their remedy was ambidexterity: apply process discipline to routine work and shield exploratory units from it.",
+   "concepts": [
+    "kt:six-sigma",
+    "kt:organizational-ambidexterity"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/six-sigma.html"
+  },
+  {
+   "id": "bz-000701",
+   "area": "organizational-behavior",
+   "kind": "definition",
+   "topic": "Overconfidence Bias: Overestimation, Overplacement and Overprecision",
+   "t": "In Moore and Healy's typology, overplacement is believing you are better than others, while overprecision is excessive certainty that your beliefs are correct.",
+   "f": "In Moore and Healy's typology, overprecision is believing you are better than others, while overplacement is excessive certainty that your beliefs are correct.",
+   "x": "The third type, overestimation, is thinking you did better than you did. Overprecision shows up when 90% confidence intervals contain the truth far less than 90% of the time; overplacement is the better-than-average effect.",
+   "concepts": [
+    "kt:overconfidence-bias",
+    "kt:calibration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/overconfidence-bias.html"
+  },
+  {
+   "id": "bz-000702",
+   "area": "organizational-behavior",
+   "kind": "mechanism",
+   "topic": "Overconfidence Bias: Overestimation, Overplacement and Overprecision",
+   "t": "Moore and Healy's hard-easy effect: on hard tasks people overestimate their own scores yet underplace themselves relative to others, and the reverse on easy tasks.",
+   "f": "Moore and Healy's hard-easy effect: on hard tasks people underestimate their own scores yet overplace themselves relative to others, and the reverse on easy tasks.",
+   "x": "People know their own performance only roughly and others' even less, so both estimates regress toward prior expectations, and estimates of others regress further. That is why the types of overconfidence can move in opposite directions.",
+   "concepts": [
+    "kt:overconfidence-bias"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/overconfidence-bias.html"
+  },
+  {
+   "id": "bz-000703",
+   "area": "organizational-behavior",
+   "kind": "evidence",
+   "topic": "Overconfidence Bias: Overestimation, Overplacement and Overprecision",
+   "t": "Malmendier and Tate found that overconfident CEOs' investment was more sensitive to cash flow, especially in equity-dependent firms, because they see outside financing as too costly.",
+   "f": "Malmendier and Tate found that overconfident CEOs' investment was less sensitive to cash flow, especially in equity-dependent firms, because they see outside financing as cheap.",
+   "x": "Believing their projects are better than the market thinks, overconfident CEOs invest heavily when internal cash is plentiful and cut back when they must raise funds. Their Longholder measure flagged CEOs who kept deep in-the-money options until the final year.",
+   "concepts": [
+    "kt:overconfidence-bias",
+    "kt:behavioral-corporate-finance",
+    "kt:capital-budgeting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/overconfidence-bias.html"
+  },
+  {
+   "id": "bz-000704",
+   "area": "accounting-and-reporting",
+   "kind": "evidence",
+   "topic": "Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G",
+   "t": "Doyle, Lundholm and Soliman found that larger exclusions from pro forma earnings predicted lower future cash flows, and investors did not fully price this at announcement.",
+   "f": "Doyle, Lundholm and Soliman found that larger exclusions from pro forma earnings predicted higher future cash flows, and investors overreacted to this at announcement.",
+   "x": "Many excluded expenses turned out to be real, recurring costs rather than one-offs. A trading strategy based on the size of exclusions earned large abnormal returns in later years, a sign the market was slow to see through them.",
+   "concepts": [
+    "kt:non-gaap-financial-measures",
+    "kt:earnings-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/non-gaap-financial-measures.html"
+  },
+  {
+   "id": "bz-000705",
+   "area": "accounting-and-reporting",
+   "kind": "mechanism",
+   "topic": "Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G",
+   "t": "Item 10(e) of Regulation S-K bars labelling an item non-recurring in a filing if similar items occurred in the prior two years or are reasonably likely within the next two.",
+   "f": "Item 10(e) of Regulation S-K bars labelling an item non-recurring in a filing only if the identical item occurred in the prior quarter or is certain within the next quarter.",
+   "x": "The two-year look-back and look-forward stops firms from calling routine charges one-offs. Item 10(e) also demands equal or greater prominence for the GAAP figure and an explanation of why the non-GAAP measure is useful.",
+   "concepts": [
+    "kt:non-gaap-financial-measures",
+    "kt:regulation-g"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/non-gaap-financial-measures.html"
+  },
+  {
+   "id": "bz-000706",
+   "area": "accounting-and-reporting",
+   "kind": "application",
+   "topic": "Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G",
+   "t": "In 2023 Newell Brands agreed to pay a $12.5 million penalty to settle SEC charges that its non-GAAP core sales growth figures misrepresented its sales performance.",
+   "f": "In 2023 Newell Brands agreed to pay a $12.5 million penalty to settle SEC charges that its non-GAAP adjusted EBITDA figures misrepresented its profitability.",
+   "x": "The case covered core sales growth for 2016 and 2017 and included a violation of Regulation G's rule against misleading non-GAAP measures. The company and its former CEO settled without admitting or denying the findings.",
+   "concepts": [
+    "kt:non-gaap-financial-measures",
+    "kt:regulation-g"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/non-gaap-financial-measures.html"
+  },
+  {
+   "id": "bz-000707",
+   "area": "business-ethics-and-governance",
+   "kind": "origin",
+   "topic": "Caremark Oversight Duty: The Board's Duty to Monitor",
+   "t": "In Caremark (1996), Chancellor William Allen held that an oversight plaintiff must show a sustained or systematic failure, calling it possibly the hardest theory in corporation law to win.",
+   "f": "In Caremark (1996), Chancellor William Allen held that an oversight plaintiff need only show a single lapse in monitoring, calling it one of the easiest theories in corporation law to win.",
+   "x": "Allen said directors need not run a corporate espionage system, but cannot ignore the need for reporting systems altogether. The high bar meant that for two decades few such claims got past a motion to dismiss.",
+   "concepts": [
+    "kt:caremark-oversight-duty",
+    "kt:william-t-allen"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/caremark-oversight-duty.html"
+  },
+  {
+   "id": "bz-000708",
+   "area": "business-ethics-and-governance",
+   "kind": "mechanism",
+   "topic": "Caremark Oversight Duty: The Board's Duty to Monitor",
+   "t": "Stone v. Ritter (2006) placed the Caremark oversight duty under the duty of loyalty, treating good faith as a subsidiary element of loyalty rather than a freestanding duty.",
+   "f": "Stone v. Ritter (2006) placed the Caremark oversight duty under the duty of care, treating good faith as a subsidiary element of care rather than a freestanding duty.",
+   "x": "Because liability requires directors to know they were failing their obligations, the claim sounds in bad faith, a loyalty breach. Merely negligent or unsuccessful oversight is not enough.",
+   "concepts": [
+    "kt:caremark-oversight-duty",
+    "kt:fiduciary-duty"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/caremark-oversight-duty.html"
+  },
+  {
+   "id": "bz-000709",
+   "area": "business-ethics-and-governance",
+   "kind": "application",
+   "topic": "Caremark Oversight Duty: The Board's Duty to Monitor",
+   "t": "In In re McDonald's Corp. (2023), Delaware's Court of Chancery extended the oversight duty to corporate officers, each generally limited to his or her own area of responsibility.",
+   "f": "In In re McDonald's Corp. (2023), Delaware's Court of Chancery extended the oversight duty to corporate officers, each responsible for overseeing every risk across the whole company.",
+   "x": "Vice Chancellor Laster's ruling means officers, not just directors, can face Caremark claims, but only for their own domains. Boards have responded by creating committees for mission-critical risks and documenting how they handle red flags.",
+   "concepts": [
+    "kt:caremark-oversight-duty",
+    "kt:corporate-law"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/caremark-oversight-duty.html"
+  },
+  {
+   "id": "bz-000710",
+   "area": "consulting-and-problem-solving",
+   "kind": "origin",
+   "topic": "A3 Report: Toyota's Single-Sheet Format for Proposals, Status and Learning",
+   "t": "In the 1970s, worried that fast growth left younger staff under-developed, Toyota ran a two-year cross-functional manager programme that used A3s as learning documents.",
+   "f": "In the 1990s, worried that fast growth left younger staff under-developed, Toyota ran a two-year cross-functional manager programme that used A3s as learning documents.",
+   "x": "The A3 grew out of Toyota's 1960s total quality control routines, and parts of the 1970s programme were later folded into standard manager training and annual hoshin planning. John Shook later popularised the method in the West.",
+   "concepts": [
+    "kt:a3-report",
+    "kt:toyota-motor-corporation",
+    "kt:hoshin-kanri"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/a3-report.html"
+  },
+  {
+   "id": "bz-000711",
+   "area": "consulting-and-problem-solving",
+   "kind": "mechanism",
+   "topic": "A3 Report: Toyota's Single-Sheet Format for Proposals, Status and Learning",
+   "t": "The A3's one-page limit works as a forcing device: rather than urging authors to be focused and selective, it simply leaves no room for anything else.",
+   "f": "The A3's one-page limit works as a loose guideline: authors are urged to be selective but may add appendix pages whenever a problem is complex.",
+   "x": "The tight format pushes authors to gather facts, seek feedback and name owners before acting. Its sections follow PDCA, from background and cause analysis through countermeasures, implementation and follow-up.",
+   "concepts": [
+    "kt:a3-report",
+    "kt:pdca-cycle"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/a3-report.html"
+  },
+  {
+   "id": "bz-000712",
+   "area": "consulting-and-problem-solving",
+   "kind": "evidence",
+   "topic": "A3 Report: Toyota's Single-Sheet Format for Proposals, Status and Learning",
+   "t": "In Sobek and Jimmerson's review of 18 hospital A3 cases, teams that completed every step consistently got strong results, while skipping even one step markedly lowered the odds of success.",
+   "f": "In Sobek and Jimmerson's review of 18 hospital A3 cases, teams that skipped a step or two did about as well as those that completed every step.",
+   "x": "The evidence is case-based and written by advocates, without control groups. Their recurring warning is that copying the template without direct observation, coaching and stakeholder input yields little.",
+   "concepts": [
+    "kt:a3-report",
+    "kt:patient-safety"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/a3-report.html"
+  },
+  {
+   "id": "bz-000713",
+   "area": "leadership-and-management",
+   "kind": "definition",
+   "topic": "The Work of Managers: Functions, Roles and Skills",
+   "t": "In Mintzberg's scheme, monitor, disseminator and spokesperson are informational roles, while entrepreneur, resource allocator and negotiator are decisional roles.",
+   "f": "In Mintzberg's scheme, monitor, disseminator and spokesperson are decisional roles, while entrepreneur, resource allocator and negotiator are informational roles.",
+   "x": "Mintzberg grouped ten roles into three kinds; the third, interpersonal, covers figurehead, leader and liaison. His 1975 HBR article built the scheme from observing what executives actually did rather than from textbook prescription.",
+   "concepts": [
+    "kt:management",
+    "kt:henry-mintzberg"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management.html"
+  },
+  {
+   "id": "bz-000714",
+   "area": "leadership-and-management",
+   "kind": "mechanism",
+   "topic": "The Work of Managers: Functions, Roles and Skills",
+   "t": "Conceptual skills matter most for top managers, while technical skills matter most for first-line supervisors who work alongside the employees producing goods or services.",
+   "f": "Technical skills matter most for top managers, while conceptual skills matter most for first-line supervisors who work alongside the employees producing goods or services.",
+   "x": "Top managers must see the organization as a whole and its place in its environment. Supervisors are closest to the work itself, so specialized know-how counts most there; human relations skills matter at every level.",
+   "concepts": [
+    "kt:management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management.html"
+  },
+  {
+   "id": "bz-000715",
+   "area": "leadership-and-management",
+   "kind": "evidence",
+   "topic": "The Work of Managers: Functions, Roles and Skills",
+   "t": "Bloom and Van Reenen found a long tail of badly managed firms in every country, more common where competition was weak and where family firms passed control to the eldest son.",
+   "f": "Bloom and Van Reenen found a long tail of badly managed firms in every country, more common where competition was intense and where family firms hired outside professional managers.",
+   "x": "Their 2006 study of 732 manufacturers linked better management scores to productivity, profitability and survival. Weak competition lets poorly run firms survive, and primogeniture picks leaders by birth order rather than ability.",
+   "concepts": [
+    "kt:management",
+    "kt:world-management-survey"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/management.html"
+  },
+  {
+   "id": "bz-000716",
+   "area": "managerial-economics",
+   "kind": "definition",
+   "topic": "Alfred Marshall: Cambridge Economist Who Built Modern Supply-and-Demand Analysis",
+   "t": "Marshall's internal economies of scale depend on a firm's own resources, organization and management, while external economies depend on the development of the whole industry.",
+   "f": "Marshall's external economies of scale depend on a firm's own resources, organization and management, while internal economies depend on the development of the whole industry.",
+   "x": "External economies are often gained through geographic localization, such as a pool of skilled workers and suppliers. That distinction is the root of later work on industrial districts and clusters.",
+   "concepts": [
+    "kt:alfred-marshall",
+    "kt:economies-of-scale",
+    "kt:industry-clusters"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/alfred-marshall.html"
+  },
+  {
+   "id": "bz-000717",
+   "area": "managerial-economics",
+   "kind": "mechanism",
+   "topic": "Alfred Marshall: Cambridge Economist Who Built Modern Supply-and-Demand Analysis",
+   "t": "In Marshall's short period, output can rise with more labour but not more capital; only in the long period does the capital stock itself adjust.",
+   "f": "In Marshall's short period, output can rise with more capital but not more labour; only in the long period does the labour force itself adjust.",
+   "x": "Marshall also defined a market period in which the stock is fixed. Bringing time into the analysis let him reconcile the classical cost-of-production view of value with the marginal-utility view.",
+   "concepts": [
+    "kt:alfred-marshall",
+    "kt:neoclassical-economics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/alfred-marshall.html"
+  },
+  {
+   "id": "bz-000718",
+   "area": "managerial-economics",
+   "kind": "evidence",
+   "topic": "Alfred Marshall: Cambridge Economist Who Built Modern Supply-and-Demand Analysis",
+   "t": "Piero Sraffa argued in 1926 that Marshall's partial-equilibrium treatment of increasing and decreasing returns could not be both logically consistent and empirically relevant.",
+   "f": "Piero Sraffa argued in 1926 that Marshall's general-equilibrium treatment of increasing and decreasing returns was both logically consistent and empirically relevant.",
+   "x": "Sraffa's critique is the best known challenge to Marshall's method of analysing one market at a time. Historians of economic thought still debate how far it reaches.",
+   "concepts": [
+    "kt:alfred-marshall",
+    "kt:microeconomics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/alfred-marshall.html"
+  },
+  {
+   "id": "bz-000719",
+   "area": "strategy",
+   "kind": "definition",
+   "topic": "Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters",
+   "t": "The Porter Hypothesis of the early 1990s claimed that strict environmental standards can raise both a firm's profitability and its competitiveness.",
+   "f": "The Porter Hypothesis of the early 1990s claimed that strict environmental standards inevitably lower both a firm's profitability and its competitiveness.",
+   "x": "The hypothesis cut against the usual view of regulation as pure cost, arguing well-designed standards can spur efficiency and innovation. It fits Porter's broader move from firm strategy toward nations, clusters and society.",
+   "concepts": [
+    "kt:michael-porter",
+    "kt:competitive-advantage"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/michael-porter.html"
+  },
+  {
+   "id": "bz-000720",
+   "area": "strategy",
+   "kind": "application",
+   "topic": "Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters",
+   "t": "With Elizabeth Teisberg, Porter wrote Redefining Health Care (2006), launching value-based health care, measured as patient outcomes per dollar spent.",
+   "f": "With Mark Kramer, Porter wrote Redefining Health Care (2006), launching value-based health care, measured as patient outcomes per dollar spent.",
+   "x": "Kramer was Porter's co-author on creating shared value in 2011, a different project. Value-based health care applied Porter's competition lens to medicine by asking what results patients get for the money.",
+   "concepts": [
+    "kt:michael-porter",
+    "kt:creating-shared-value"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/michael-porter.html"
+  },
+  {
+   "id": "bz-000721",
+   "area": "strategy",
+   "kind": "evidence",
+   "topic": "Michael E. Porter: Harvard Scholar of Industry Structure, Positioning and Clusters",
+   "t": "After Monitor Group's 2012 bankruptcy, Kellogg's Meghan Busse likened the five forces to a pilot's checklist that diagnoses threats but cannot by itself create advantage.",
+   "f": "After Monitor Group's 2012 bankruptcy, Kellogg's Meghan Busse likened the five forces to an autopilot that, used properly, can by itself create advantage.",
+   "x": "Kellogg faculty largely rejected a Forbes attack on Porter as a straw man, noting the framework was never meant to be prescriptive. They conceded it is overused and only a starting point, since lasting advantage needs well-fitted, hard-to-copy activities.",
+   "concepts": [
+    "kt:michael-porter",
+    "kt:porters-five-forces"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/michael-porter.html"
+  },
+  {
+   "id": "bz-000722",
+   "area": "business-history-and-cases",
+   "kind": "evidence",
+   "topic": "Xerox: From the 914 Copier to PARC and Leadership Through Quality",
+   "t": "Chesbrough and Rosenbloom found that the Xerox PARC spin-offs that thrived built business models quite different from Xerox's own.",
+   "f": "Chesbrough and Rosenbloom found that the Xerox PARC spin-offs that thrived closely copied the business model of Xerox's copier business.",
+   "x": "Their point was that Xerox's successful copier model shaped how it judged new inventions, filtering out ones that didn't fit. Spin-offs that failed showed little search for or learning about a workable model.",
+   "concepts": [
+    "kt:xerox",
+    "kt:business-model",
+    "kt:open-innovation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/xerox.html"
+  },
+  {
+   "id": "bz-000723",
+   "area": "business-history-and-cases",
+   "kind": "application",
+   "topic": "Xerox: From the 914 Copier to PARC and Leadership Through Quality",
+   "t": "The SEC charged in 2002 that Xerox shifted more of each equipment lease's value into the up-front box sale, accelerating recognition of over $3 billion in equipment revenue.",
+   "f": "The SEC charged in 2002 that Xerox shifted more of each equipment lease's value into later service and financing income, deferring over $3 billion in equipment revenue.",
+   "x": "Pulling lease revenue forward raised 1997–2000 pre-tax earnings by about $1.5 billion and helped meet analysts' expectations. Without admitting or denying the claims, Xerox paid a $10 million penalty and restated its results.",
+   "concepts": [
+    "kt:xerox",
+    "kt:accounting-fraud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/xerox.html"
+  },
+  {
+   "id": "bz-000724",
+   "area": "business-history-and-cases",
+   "kind": "figure",
+   "topic": "Xerox: From the 914 Copier to PARC and Leadership Through Quality",
+   "t": "In fiscal 2025 Xerox's revenue rose 12.9 percent to $7.02 billion because of the Lexmark acquisition, but fell 7.6 percent on a pro forma basis.",
+   "f": "In fiscal 2025 Xerox's revenue rose 12.9 percent to $7.02 billion because of the Lexmark acquisition, and grew a further 7.6 percent on a pro forma basis.",
+   "x": "Pro forma figures treat Lexmark as if it had been owned all along, stripping out acquired growth. The decline, alongside a $1.03 billion GAAP net loss, shows a mature business still looking for a growth model.",
+   "concepts": [
+    "kt:xerox",
+    "kt:office-equipment-industry"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/xerox.html",
+   "asOf": "FY2025"
+  },
+  {
+   "id": "bz-000725",
+   "area": "operations-and-supply-chain",
+   "kind": "definition",
+   "topic": "W. Edwards Deming: Statistician of Quality and the Fourteen Points",
+   "t": "Deming held that most problems in an organization come from the system management designs, not the workers inside it, so the fix is to change the system rather than blame people.",
+   "f": "Deming held that most problems in an organization come from the workers inside it, not the system management designs, so the fix is to hold individuals accountable.",
+   "x": "His metaphor: when a performance goes badly, rewrite the score rather than fault the singers. That view underlies points such as driving out fear and eliminating slogans and quotas for the workforce.",
+   "concepts": [
+    "kt:w-edwards-deming",
+    "kt:total-quality-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/w-edwards-deming.html"
+  },
+  {
+   "id": "bz-000726",
+   "area": "operations-and-supply-chain",
+   "kind": "origin",
+   "topic": "W. Edwards Deming: Statistician of Quality and the Fourteen Points",
+   "t": "In 1950 the Union of Japanese Scientists and Engineers invited Deming to lecture on statistical quality methods, and within a decade he had trained roughly 20,000 Japanese engineers.",
+   "f": "In 1950 the Union of Japanese Scientists and Engineers invited Deming to lecture on statistical quality methods, and within a decade he had trained roughly 200 Japanese engineers.",
+   "x": "Deming had first gone to Japan in 1947 to help prepare its 1951 census. Japan created the Deming Prize in 1951, yet he stayed little known in the United States until NBC's 1980 documentary If Japan Can, Why Can't We?",
+   "concepts": [
+    "kt:w-edwards-deming",
+    "kt:deming-prize"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/w-edwards-deming.html"
+  },
+  {
+   "id": "bz-000727",
+   "area": "operations-and-supply-chain",
+   "kind": "evidence",
+   "topic": "W. Edwards Deming: Statistician of Quality and the Fourteen Points",
+   "t": "A 2005 retest of the Deming management model on over 100 North American firms strongly supported it except for one construct, employee fulfilment.",
+   "f": "A 2005 retest of the Deming management model on over 100 North American firms strongly supported it except for one construct, visionary leadership.",
+   "x": "The study concluded that improvement drives launched without visionary leadership, cooperation, learning and process management are likely to fail. It tested a theory distilled from the method, not each of the Fourteen Points.",
+   "concepts": [
+    "kt:w-edwards-deming",
+    "kt:total-quality-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/w-edwards-deming.html"
+  },
+  {
+   "id": "bz-000728",
+   "area": "business-models",
+   "kind": "definition",
+   "topic": "Business Model Innovation: Reinventing How Companies Make Money",
+   "t": "Foss and Saebi define business model innovation as designed, novel and nontrivial change, conditions that exclude simple imitation of a rival's model and minor tweaks.",
+   "f": "Foss and Saebi define business model innovation as any change to a business model, explicitly including simple imitation of a rival's model and minor tweaks.",
+   "x": "The change can hit the model's key elements or the architecture linking them. Requiring novelty and nontriviality separates real reinvention of how a firm creates and captures value from routine adjustment.",
+   "concepts": [
+    "kt:business-model-innovation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-model-innovation.html"
+  },
+  {
+   "id": "bz-000729",
+   "area": "business-models",
+   "kind": "mechanism",
+   "topic": "Business Model Innovation: Reinventing How Companies Make Money",
+   "t": "In Amit and Zott's activity-system view, governance is who performs each activity, while structure is how the activities are linked and sequenced.",
+   "f": "In Amit and Zott's activity-system view, structure is who performs each activity, while governance is how the activities are linked and sequenced.",
+   "x": "The third design element, content, is which activities are performed at all. Innovating any of the three changes the model, and whole activity systems are harder for rivals to copy than single products.",
+   "concepts": [
+    "kt:business-model-innovation",
+    "kt:business-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-model-innovation.html"
+  },
+  {
+   "id": "bz-000730",
+   "area": "business-models",
+   "kind": "application",
+   "topic": "Business Model Innovation: Reinventing How Companies Make Money",
+   "t": "Johnson, Christensen and Kagermann's iPod case shows Apple selling songs cheaply through iTunes to drive sales of high-margin devices.",
+   "f": "Johnson, Christensen and Kagermann's iPod case shows Apple selling devices cheaply to drive sales of high-margin songs through iTunes.",
+   "x": "Earlier digital music players had capable technology; Apple's edge was the combined hardware, software and store model. The authors report it produced nearly $10 billion in revenue within three years.",
+   "concepts": [
+    "kt:business-model-innovation",
+    "kt:apple-inc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/business-model-innovation.html"
+  },
+  {
+   "id": "bz-000731",
+   "area": "corporate-finance",
+   "kind": "definition",
+   "topic": "Internal Rate of Return: The Discount Rate That Sets NPV to Zero",
+   "t": "A project's internal rate of return is the discount rate that sets its NPV to zero, and the IRR rule accepts it when that rate exceeds the cost of capital.",
+   "f": "A project's internal rate of return is the discount rate that sets its NPV to zero, and the IRR rule accepts it when that rate falls below the cost of capital.",
+   "x": "If a project earns more per year than the capital costs, it adds value. Graphically, the IRR is where the NPV profile crosses the horizontal axis; there is no general formula, so it is found by iterative search.",
+   "concepts": [
+    "kt:internal-rate-of-return",
+    "kt:net-present-value",
+    "kt:weighted-average-cost-of-capital"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/internal-rate-of-return.html"
+  },
+  {
+   "id": "bz-000732",
+   "area": "corporate-finance",
+   "kind": "mechanism",
+   "topic": "Internal Rate of Return: The Discount Rate That Sets NPV to Zero",
+   "t": "IRR implicitly assumes a project's interim cash flows are reinvested at the IRR itself, while modified IRR compounds them at the cost of capital.",
+   "f": "IRR implicitly assumes a project's interim cash flows are reinvested at the cost of capital, while modified IRR compounds them at the IRR itself.",
+   "x": "Reinvesting at a very high IRR is often unrealistic, which inflates the rates of the most attractive-looking projects. MIRR gives a more realistic rate and removes multiple answers, but it is still a percentage that ignores scale.",
+   "concepts": [
+    "kt:internal-rate-of-return",
+    "kt:modified-internal-rate-of-return"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/internal-rate-of-return.html"
+  },
+  {
+   "id": "bz-000733",
+   "area": "corporate-finance",
+   "kind": "evidence",
+   "topic": "Internal Rate of Return: The Discount Rate That Sets NPV to Zero",
+   "t": "In a McKinsey case, 23 approved projects averaging a 77% IRR fell to a 16% average return once interim cash flows were assumed to earn only the cost of capital.",
+   "f": "In a McKinsey case, 23 approved projects averaging a 77% IRR fell only slightly, to about 70%, once interim cash flows were assumed to earn only the cost of capital.",
+   "x": "The reinvestment assumption distorts most when IRRs sit far above the cost of capital, exactly the projects managers favour. The top-ranked project even slipped to tenth, so McKinsey advises pairing IRR with NPV or using MIRR.",
+   "concepts": [
+    "kt:internal-rate-of-return",
+    "kt:capital-budgeting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/internal-rate-of-return.html"
+  },
+  {
+   "id": "bz-000734",
+   "area": "government-contracting-and-public-sector",
+   "kind": "origin",
+   "topic": "Planning, Programming, Budgeting and Execution (PPBE): The Pentagon's Resource Allocation Process",
+   "t": "Robert McNamara and his comptroller Charles Hitch introduced the Planning, Programming, and Budgeting System at the Pentagon in 1961, replacing service-by-service budgets.",
+   "f": "Robert McNamara and his comptroller Charles Hitch introduced the Planning, Programming, and Budgeting System at the Pentagon in 1971, replacing service-by-service budgets.",
+   "x": "Before 1961 each service built its own budget with little overall guidance. Hitch brought RAND's economics of efficient allocation, grouping spending into mission categories and looking across several years; the 1970s instead saw Melvin Laird loosen the system.",
+   "concepts": [
+    "kt:planning-programming-budgeting-and-execution",
+    "kt:robert-mcnamara",
+    "kt:charles-hitch"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/planning-programming-budgeting-and-execution.html"
+  },
+  {
+   "id": "bz-000735",
+   "area": "government-contracting-and-public-sector",
+   "kind": "mechanism",
+   "topic": "Planning, Programming, Budgeting and Execution (PPBE): The Pentagon's Resource Allocation Process",
+   "t": "In PPBE's programming phase, each component submits a Program Objective Memorandum recommending five years of resources, which updates the Future Years Defense Program.",
+   "f": "In PPBE's budgeting phase, each component submits a Program Objective Memorandum recommending five years of resources, which updates the Future Years Defense Program.",
+   "x": "Budgeting comes next: components convert the first FYDP year into a Budget Estimate Submission under the Comptroller. A program left out of a service's POM rarely reaches the budget request at all.",
+   "concepts": [
+    "kt:planning-programming-budgeting-and-execution",
+    "kt:public-budgeting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/planning-programming-budgeting-and-execution.html"
+  },
+  {
+   "id": "bz-000736",
+   "area": "government-contracting-and-public-sector",
+   "kind": "evidence",
+   "topic": "Planning, Programming, Budgeting and Execution (PPBE): The Pentagon's Resource Allocation Process",
+   "t": "The Commission on PPBE Reform's 2024 final report recommended replacing PPBE with a Defense Resourcing System built on three processes rather than four.",
+   "f": "The Commission on PPBE Reform's 2024 final report recommended keeping PPBE's four phases but adding a fifth, separate phase for software acquisition.",
+   "x": "Its 28 recommendations answered critics who call PPBE an industrial-era process needing two or more years of lead time. The proposed system's three processes are strategy, resource allocation and execution.",
+   "concepts": [
+    "kt:planning-programming-budgeting-and-execution",
+    "kt:defense-resourcing-system"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/planning-programming-budgeting-and-execution.html"
+  },
+  {
+   "id": "bz-000737",
+   "area": "innovation-and-entrepreneurship",
+   "kind": "origin",
+   "topic": "Absorptive Capacity: A Firm's Ability to Recognize, Assimilate and Apply External Knowledge",
+   "t": "Cohen and Levinthal's 1989 two faces of R&D argument showed that knowledge spillovers to rivals can encourage R&D, because a firm must invest to use what others discover.",
+   "f": "Cohen and Levinthal's 1989 two faces of R&D argument showed that knowledge spillovers to rivals always discourage R&D, because others capture what a firm discovers.",
+   "x": "R&D both creates innovations and builds the ability to learn from outside sources. That second face reverses the standard view that free spillovers weaken incentives to invest, since absorbing others' discoveries itself takes R&D.",
+   "concepts": [
+    "kt:absorptive-capacity",
+    "kt:wesley-cohen",
+    "kt:daniel-levinthal",
+    "kt:research-and-development"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/business-knowledge-graph/articles/absorptive-capacity.html"
   }
  ]
 }

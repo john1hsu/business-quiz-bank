@@ -1,0 +1,19 @@
+id: bz-000695
+area: marketing
+kind: origin
+topic: 'Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence'
+topic_type: Concept
+true_statement: Christian Grönroos's 1984 model split perceived service quality into technical quality, what the customer receives, and functional quality, how it is delivered.
+false_statement: Christian Grönroos's 1984 model split perceived service quality into functional quality, what the customer receives, and technical quality, how it is delivered.
+explanation: Grönroos's Nordic school stressed the buyer-seller interaction, and his key managerial point was that the manner of delivery matters a great deal. Both dimensions are filtered through the firm's corporate image.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/service-quality.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: db8240e283ae18faaaa58d346031c555b1e58d8e
+concepts:
+- kt:service-quality
+- kt:christian-gronroos
+difficulty: 2
+created: '2026-11-30'
+status: active

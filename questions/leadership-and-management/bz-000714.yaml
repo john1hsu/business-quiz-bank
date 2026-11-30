@@ -1,0 +1,18 @@
+id: bz-000714
+area: leadership-and-management
+kind: mechanism
+topic: 'The Work of Managers: Functions, Roles and Skills'
+topic_type: Field
+true_statement: Conceptual skills matter most for top managers, while technical skills matter most for first-line supervisors who work alongside the employees producing goods or services.
+false_statement: Technical skills matter most for top managers, while conceptual skills matter most for first-line supervisors who work alongside the employees producing goods or services.
+explanation: Top managers must see the organization as a whole and its place in its environment. Supervisors are closest to the work itself, so specialized know-how counts most there; human relations skills matter at every level.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/leadership-and-management/management.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: ecfcc4b5d08abaad923f0e0ef47b68493f2ad2cb
+concepts:
+- kt:management
+difficulty: 1
+created: '2026-11-30'
+status: active

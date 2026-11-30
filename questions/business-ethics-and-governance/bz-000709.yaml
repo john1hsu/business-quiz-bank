@@ -1,0 +1,19 @@
+id: bz-000709
+area: business-ethics-and-governance
+kind: application
+topic: 'Caremark Oversight Duty: The Board''s Duty to Monitor'
+topic_type: Concept
+true_statement: In In re McDonald's Corp. (2023), Delaware's Court of Chancery extended the oversight duty to corporate officers, each generally limited to his or her own area of responsibility.
+false_statement: In In re McDonald's Corp. (2023), Delaware's Court of Chancery extended the oversight duty to corporate officers, each responsible for overseeing every risk across the whole company.
+explanation: Vice Chancellor Laster's ruling means officers, not just directors, can face Caremark claims, but only for their own domains. Boards have responded by creating committees for mission-critical risks and documenting how they handle red flags.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/caremark-oversight-duty.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 41c26494b77b598021263b4a2057905255946248
+concepts:
+- kt:caremark-oversight-duty
+- kt:corporate-law
+difficulty: 2
+created: '2026-11-30'
+status: active

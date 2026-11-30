@@ -1,0 +1,19 @@
+id: bz-000666
+area: business-ethics-and-governance
+kind: evidence
+topic: 'Cadbury Report: The 1992 UK Code of Best Practice and Comply or Explain'
+topic_type: Work
+true_statement: Dahya, McConnell and Travlos found that after the Cadbury Code, CEO turnover rose and became more sensitive to poor performance, mainly among firms that adopted it.
+false_statement: Dahya, McConnell and Travlos found that after the Cadbury Code, CEO turnover fell and became less sensitive to poor performance, mainly among firms that adopted it.
+explanation: Their 2002 Journal of Finance study tested whether more outside board monitoring made weak CEOs likelier to be replaced, a direct check on agency costs. The authors cautioned that more turnover alone does not prove better performance.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-ethics-and-governance/cadbury-report.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 93403e39f59f5f98943fe26f11a9cc9f4b053e07
+concepts:
+- kt:cadbury-report
+- kt:agency-costs
+difficulty: 3
+created: '2026-11-30'
+status: active

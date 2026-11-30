@@ -1,0 +1,20 @@
+id: bz-000668
+area: consulting-and-problem-solving
+kind: origin
+topic: 'Premortem: Prospective Hindsight for Anticipating Project Failure'
+topic_type: Practice
+true_statement: Gary Klein grounded the premortem in a 1989 study finding that imagining an event has already happened raises people's ability to identify reasons for outcomes by about 30%.
+false_statement: Gary Klein grounded the premortem in a 1989 study finding that imagining an event might happen raises people's ability to identify reasons for outcomes by about 30%.
+explanation: The effect, called prospective hindsight, comes from treating failure as a certainty rather than a possibility. That shifts people from defending the plan to explaining an outcome, which makes concrete causes easier to generate.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/consulting-and-problem-solving/premortem.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 622bb431e83d09c7cec1f5b7f55b63e26e69a5bb
+concepts:
+- kt:premortem
+- kt:gary-klein
+- kt:prospective-hindsight
+difficulty: 2
+created: '2026-11-30'
+status: active

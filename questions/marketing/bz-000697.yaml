@@ -1,0 +1,20 @@
+id: bz-000697
+area: marketing
+kind: application
+topic: 'Service Quality: Customer Perceptions of Technical, Functional and Environmental Excellence'
+topic_type: Concept
+true_statement: In OpenStax's service-profit chain example, Taco Bell's low-turnover restaurants had twice the sales and 55 percent higher profits than its high-turnover stores.
+false_statement: In OpenStax's service-profit chain example, Taco Bell's high-turnover restaurants had twice the sales and 55 percent higher profits than its low-turnover stores.
+explanation: The service-profit chain holds that internal service quality drives employee satisfaction, which then feeds customer satisfaction, loyalty and profit. Stable, satisfied staff are the first link, which is why lower turnover paid off.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/marketing/service-quality.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: db8240e283ae18faaaa58d346031c555b1e58d8e
+concepts:
+- kt:service-quality
+- kt:internal-service-quality
+- kt:customer-loyalty
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: bz-000644
+area: corporate-finance
+kind: mechanism
+topic: 'Real Options: Valuing Managerial Flexibility in Capital Investment'
+topic_type: Framework
+true_statement: Dixit and Pindyck show that when an investment is irreversible and the firm can wait, the threshold for investing sits above the point where NPV equals zero.
+false_statement: Dixit and Pindyck show that when an investment is irreversible and the firm can wait, the threshold for investing sits below the point where NPV equals zero.
+explanation: Investing now kills the option to wait for better information, and that lost option is a cost the simple NPV rule ignores. So a firm should demand a cushion above zero NPV before committing irreversible capital.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/real-options.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: d00c6b2f63c1919af2bd7f3ad00a3d10a793b439
+concepts:
+- kt:real-options
+- kt:net-present-value
+- kt:sunk-cost
+difficulty: 3
+created: '2026-11-30'
+status: active

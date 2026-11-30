@@ -1,0 +1,19 @@
+id: bz-000687
+area: corporate-finance
+kind: evidence
+topic: 'Mergers and Acquisitions: Takeovers, Synergies and the Market for Corporate Control'
+topic_type: Practice
+true_statement: Event studies find target shareholders typically earn 15 to 30 percent abnormal returns when a deal is announced, while bidder returns cluster around zero.
+false_statement: Event studies find bidder shareholders typically earn 15 to 30 percent abnormal returns when a deal is announced, while target returns cluster around zero.
+explanation: Bidder returns range from about +5 to −5 percent and studies disagree on their sign, while combined returns are small but positive. So M&A tends to create some value but hands most of it to the target's owners, putting the onus on acquirers not to overpay.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/corporate-finance/mergers-and-acquisitions.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 5486cf118f2fd36747bb346075f9825f18b1aaec
+concepts:
+- kt:mergers-and-acquisitions
+- kt:business-valuation
+difficulty: 2
+created: '2026-11-30'
+status: active

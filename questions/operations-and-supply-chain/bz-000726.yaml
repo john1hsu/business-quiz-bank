@@ -1,0 +1,19 @@
+id: bz-000726
+area: operations-and-supply-chain
+kind: origin
+topic: 'W. Edwards Deming: Statistician of Quality and the Fourteen Points'
+topic_type: Person
+true_statement: In 1950 the Union of Japanese Scientists and Engineers invited Deming to lecture on statistical quality methods, and within a decade he had trained roughly 20,000 Japanese engineers.
+false_statement: In 1950 the Union of Japanese Scientists and Engineers invited Deming to lecture on statistical quality methods, and within a decade he had trained roughly 200 Japanese engineers.
+explanation: Deming had first gone to Japan in 1947 to help prepare its 1951 census. Japan created the Deming Prize in 1951, yet he stayed little known in the United States until NBC's 1980 documentary If Japan Can, Why Can't We?
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/w-edwards-deming.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 0261e36a7342ff02c366acead5aa27eb253963ce
+concepts:
+- kt:w-edwards-deming
+- kt:deming-prize
+difficulty: 2
+created: '2026-11-30'
+status: active

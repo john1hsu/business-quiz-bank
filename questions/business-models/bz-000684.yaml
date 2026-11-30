@@ -1,0 +1,19 @@
+id: bz-000684
+area: business-models
+kind: mechanism
+topic: 'Open-Source Business Model: Monetizing Freely Licensed Software Through Services, Open Core and Hosting'
+topic_type: BusinessModel
+true_statement: In dual licensing, software ships under a reciprocal license such as the GPL, and customers who cannot accept its terms buy a commercial license instead.
+false_statement: In open core, software ships under a reciprocal license such as the GPL, and customers who cannot accept its terms buy a commercial license instead.
+explanation: 'Open core is different: a free core is paired with withheld paid features, which Riehle calls dual licensing plus freemium. Both depend on the firm owning the copyright, which is why it often requires contributors to assign theirs.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/business-models/open-source-business-model.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 7b6358d197441598787cb67065ab32b33b1eaa37
+concepts:
+- kt:open-source-business-model
+- kt:freemium
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000691
+area: government-contracting-and-public-sector
+kind: evidence
+topic: 'Competition in Contracting Act (CICA): Full and Open Competition in Federal Procurement'
+topic_type: Regulation
+true_statement: GAO found that from FY2005 to FY2009, competed federal contracts that drew only one offer stayed at roughly 13% of obligations each year.
+false_statement: GAO found that from FY2005 to FY2009, competed federal contracts that drew only one offer fell from roughly 13% of obligations to near zero.
+explanation: Noncompetitive contracts did fall over the period, from about 35.6% to 31.2% of obligations, but one-offer competitions did not. That gap is why critics say CICA polices the form of competition better than its substance.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/government-contracting-and-public-sector/competition-in-contracting-act.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: c40deebe0555ef17cf93c9c4d9757ab6bd3f066a
+concepts:
+- kt:competition-in-contracting-act
+- kt:government-accountability-office
+difficulty: 3
+created: '2026-11-30'
+status: active

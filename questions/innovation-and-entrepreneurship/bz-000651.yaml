@@ -1,0 +1,19 @@
+id: bz-000651
+area: innovation-and-entrepreneurship
+kind: mechanism
+topic: 'Effectuation: Sarasvathy''s Logic of Entrepreneurial Expertise'
+topic_type: Theory
+true_statement: Effectuation's affordable-loss principle tells founders to commit only what they can afford to lose, rather than choosing projects by forecast returns.
+false_statement: Effectuation's bird-in-hand principle tells founders to commit only what they can afford to lose, rather than choosing projects by forecast returns.
+explanation: 'Affordable loss caps the downside instead of maximizing expected return, which makes it resemble real-options thinking. Bird in hand is a different principle: start from who you are, what you know and whom you know.'
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/effectuation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 60a07e693c6162c97d5678583e3d8c036b7e1bf3
+concepts:
+- kt:effectuation
+- kt:real-options
+difficulty: 2
+created: '2026-11-30'
+status: active

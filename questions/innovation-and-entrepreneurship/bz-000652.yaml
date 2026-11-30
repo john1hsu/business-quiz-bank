@@ -1,0 +1,20 @@
+id: bz-000652
+area: innovation-and-entrepreneurship
+kind: origin
+topic: 'Effectuation: Sarasvathy''s Logic of Entrepreneurial Expertise'
+topic_type: Theory
+true_statement: Sarasvathy built effectuation from think-aloud protocols in which expert entrepreneurs, each with at least 15 years of founding ventures, reasoned through a hypothetical startup case.
+false_statement: Sarasvathy built effectuation from a large survey of first-time founders, each with under five years of experience, who rated how they planned their own startups.
+explanation: Her late-1990s doctoral work at Carnegie Mellon, under Herbert Simon, recorded experts reasoning aloud through ten decisions. She concluded their expertise lay not in better forecasting but in a different, non-predictive logic.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/innovation-and-entrepreneurship/effectuation.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 60a07e693c6162c97d5678583e3d8c036b7e1bf3
+concepts:
+- kt:effectuation
+- kt:saras-sarasvathy
+- kt:herbert-simon
+difficulty: 2
+created: '2026-11-30'
+status: active

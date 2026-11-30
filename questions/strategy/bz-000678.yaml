@@ -1,0 +1,19 @@
+id: bz-000678
+area: strategy
+kind: evidence
+topic: 'Operational Effectiveness: Performing Similar Activities Better Than Rivals'
+topic_type: Concept
+true_statement: Bloom, Sadun and Van Reenen's survey of over 11,000 manufacturers found about 77% of the variation in management practices lay within the same country and industry.
+false_statement: Bloom, Sadun and Van Reenen's survey of over 11,000 manufacturers found about 77% of the variation in management practices lay between countries and industries.
+explanation: Wide, lasting gaps among similar firms in the same market are hard to square with Porter's view that best practice diffuses quickly. Better-managed firms were also more productive, profitable and likely to survive.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/strategy/operational-effectiveness.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 9af91b19d2e65c2653f97f596b96bc6bb22ba4e5
+concepts:
+- kt:operational-effectiveness
+- kt:competitive-advantage
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: bz-000704
+area: accounting-and-reporting
+kind: evidence
+topic: 'Non-GAAP Financial Measures: Pro Forma and Adjusted Earnings Under Regulation G'
+topic_type: Concept
+true_statement: Doyle, Lundholm and Soliman found that larger exclusions from pro forma earnings predicted lower future cash flows, and investors did not fully price this at announcement.
+false_statement: Doyle, Lundholm and Soliman found that larger exclusions from pro forma earnings predicted higher future cash flows, and investors overreacted to this at announcement.
+explanation: Many excluded expenses turned out to be real, recurring costs rather than one-offs. A trading strategy based on the size of exclusions earned large abnormal returns in later years, a sign the market was slow to see through them.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/accounting-and-reporting/non-gaap-financial-measures.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: bba84f16c01c2d32978d9e39a52320dfa6759793
+concepts:
+- kt:non-gaap-financial-measures
+- kt:earnings-management
+difficulty: 3
+created: '2026-11-30'
+status: active

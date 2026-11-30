@@ -1,0 +1,19 @@
+id: bz-000656
+area: operations-and-supply-chain
+kind: origin
+topic: 'PDCA Cycle: Plan-Do-Check-Act Iterative Improvement'
+topic_type: Practice
+true_statement: Deming disliked the word "check" and, in a 1990 letter, urged that the cycle be called plan-do-study-act rather than plan-do-check-act.
+false_statement: Deming disliked the word "study" and, in a 1990 letter, urged that the cycle be called plan-do-check-act rather than plan-do-study-act.
+explanation: Deming felt "check" suggested inspection or holding back, not learning. PDCA was a Japanese recasting of his 1950 wheel around 1951; he called PDCA a corruption and later labelled it the Shewhart Cycle for Learning and Improvement.
+source:
+  repo: john1hsu/business-knowledge-graph
+  path: articles/operations-and-supply-chain/pdca-cycle.md
+  commit: 771f20ee2f454681ae0dcdaa5341f0fff7eef1c6
+  blob: 4758598d78f76e3c9eba5406d19bc515726eee81
+concepts:
+- kt:pdca-cycle
+- kt:w-edwards-deming
+difficulty: 2
+created: '2026-11-30'
+status: active
